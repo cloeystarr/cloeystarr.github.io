@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-11-19",
+  "updated": "2026-11-29",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "im-betting-on-worlds",
     "eight-months-for-an-ai-ad",
     "two-hearts-to-go",
     "ai-will-replace-you-please-save-our-ceo",
@@ -1546,6 +1547,76 @@
       "source": "https://www.youtube.com/watch?v=deQsLCgNn50",
       "reviewed": "2026-11-19",
       "method": "Credited excerpt of KERNEL × Parallel Studios commissioned animation; title and credit from approved film",
+      "width": 1280,
+      "height": 720
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/rippling-receipt-safe.png": {
+      "kind": "quoted_source",
+      "sha256": "b7ff6a6be89837cbe6b35a6effbe11179cc158ec351b28f52712fce00514a042",
+      "source": "Author-supplied cropped Rippling eGift email, October 22, 2026. Retailer/pitch connection from author; no secret code or redemption link included.",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Exact quoted source view, preserved for direct commentary",
+      "width": 1046,
+      "height": 660
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/anthropic-agent-negotiation.png": {
+      "kind": "quoted_source",
+      "sha256": "0ebd0c86490c0045aeb238f31b6b1b54c574b02f2cc7c3fd9a4f036c33b02543",
+      "source": "https://www.anthropic.com/research/project-swap",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Exact quoted source view, preserved for direct commentary",
+      "width": 840,
+      "height": 580
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/colah-site.png": {
+      "kind": "quoted_source",
+      "sha256": "99858ce939274dbfff613c1d79236b123e08c06e1501e59637de9aa2338bcb45",
+      "source": "https://colah.github.io/",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Exact quoted source view, preserved for direct commentary",
+      "width": 65536,
+      "height": 4292542531
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/askell-site.png": {
+      "kind": "quoted_source",
+      "sha256": "f04f1db6477190cb1a36306da20c1f4422fe65900aeaeb266f01dfbe069a53eb",
+      "source": "https://askell.io/",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Exact quoted source view, preserved for direct commentary",
+      "width": 65536,
+      "height": 4292542531
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/brockman-site.png": {
+      "kind": "quoted_source",
+      "sha256": "9c203e6bd4a27ae95601d625263505e219dfed4dd6479fd63de166d5b39c07c3",
+      "source": "https://gregbrockman.com/",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Exact quoted source view, preserved for direct commentary",
+      "width": 65536,
+      "height": 4292542531
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/altman-essay.png": {
+      "kind": "quoted_source",
+      "sha256": "16f6f4672e693981765fa39858d33cdae9c902b79389f603031a6221f451231f",
+      "source": "https://blog.samaltman.com/how-to-be-successful",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Exact quoted source view, preserved for direct commentary",
+      "width": 65536,
+      "height": 4292542531
+    },
+    "/assets/editorial/worlds-portal-2026-11-29/episode-poster.png": {
+      "kind": "ai_art",
+      "sha256": "e208d166439329a91b292c226861c31b3f0331b1bd411ef131fd0607832cacd1",
+      "source": "/assets/editorial/i-wanted-to-make-it/episode-poster.webp",
+      "reviewed": "2026-11-25",
+      "publication_approved": "2026-11-28",
+      "method": "Established approved podcast artwork; title and footer bands updated only; drawing retained",
       "width": 1280,
       "height": 720
     }
