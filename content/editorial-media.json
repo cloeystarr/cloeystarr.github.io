@@ -3,6 +3,7 @@
   "updated": "2026-11-29",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "not-only-my-current-face",
     "im-betting-on-worlds",
     "eight-months-for-an-ai-ad",
     "two-hearts-to-go",
@@ -1619,6 +1620,96 @@
       "method": "Established approved podcast artwork; title and footer bands updated only; drawing retained",
       "width": 1280,
       "height": 720
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/shell-beauty.jpg": {
+      "kind": "ai_art",
+      "sha256": "012c7aa58399a72c7c2a9dd8ff703f52d6322ffa7bf083fab5090f33e7354c9a",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/shell-beauty.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/soap-fashion.jpg": {
+      "kind": "ai_art",
+      "sha256": "434f64a699638002a985462643b0e0ed10989596e6195618f7ca020b5a0f16c6",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/soap-fashion.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/moon-beauty.jpg": {
+      "kind": "ai_art",
+      "sha256": "4eb08b9db2cad602c27c24ee5bb9384b340c5173e7880dd6d2e8750fe7f50493",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/moon-beauty.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/lips-beauty.jpg": {
+      "kind": "ai_art",
+      "sha256": "aa4de38e6a89f311895333baea8d32d5ab6f3f08b157b3d40f19e8e91e6fa4e1",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/lips-beauty.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/film-poster.jpg": {
+      "kind": "ai_art",
+      "sha256": "1aef89167345d28a7646ae31b72968e97892991ec5535a142f3e35eed12c9a73",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/film-poster.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/soap-beauty.jpg": {
+      "kind": "ai_art",
+      "sha256": "894bd73f419c0d0c04701f325704413f3aaecd186291a509d45e54faab6d568f",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/soap-beauty.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/moon-fashion.jpg": {
+      "kind": "ai_art",
+      "sha256": "6788f5e501c2ee1052514466003ca8774bcdc7b729d8e3211c7fa4b1fa1052ec",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/moon-fashion.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/lips-fashion.jpg": {
+      "kind": "ai_art",
+      "sha256": "ca96bb9ad640b5c176b9845e966bf1322121638270055178c69af57ea8db8f5f",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/lips-fashion.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/shell-fashion.jpg": {
+      "kind": "ai_art",
+      "sha256": "bd95aaa76a3f22f510b3101147327feb80f5518f83758a10d960a41e3c8499f1",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/shell-fashion.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Approved authored editorial self-portrait from original identity photographs and credited source prompt adaptation",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/original-magenta.jpg": {
+      "kind": "source_record",
+      "sha256": "95a096e4a579c776b5eef38d10d15f26961508ad4566d477f846dd9393727472",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-magenta.jpg",
+      "reviewed": "2026-11-29",
+      "method": "Original 2019 David T. Pang photograph, preserved unchanged as quoted source evidence",
+      "width": 1066,
+      "height": 1600
     }
   }
 }
