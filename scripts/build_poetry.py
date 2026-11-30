@@ -1,7 +1,9 @@
 """Build public poetry from preserved text, with independent presentation and media state."""
 from pathlib import Path
 from brand_system import HEADER as NAV
-import json,re,html,hashlib
+import json,re,html,hashlib,sys
+from poetry_film_page import render as render_film_page
+SELECTED=set(sys.argv[sys.argv.index("--only")+1:]) if "--only" in sys.argv else None
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda x:html.escape(str(x),quote=True)
 s=(ROOT/'script.js').read_text()
@@ -27,6 +29,11 @@ def label(r):
 links=[]
 for i,r in enumerate(records):
  if r['visibility']=='draft':continue
+ if SELECTED is not None and r['slug'] not in SELECTED:continue
+ if r['presentation'].get('layout')=='vertical-film':
+  out=ROOT/'poetry'/r['slug']/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(render_film_page(r,records))
+  links.append('<a id="poem-'+str(i)+'" href="/poetry/'+r['slug']+'/"><span class="eyebrow">'+E(r.get('display_number',r['historical_number']))+'</span><span>'+E(label(r))+'</span></a>')
+  continue
  path='/poetry/'+r['slug']+'/'
  main='<main id="main" class="poetry-work"><h1 class="eyebrow poem-identifier">Poem '+E(r.get('display_number',r['historical_number']))+' · Chloe Starr</h1><article aria-label="Poem by Chloe Starr" class="poem-composition '+r['presentation']['scale']+'"><div class="poem-original">'+E(r['text'])+'</div></article>'
  if r['film']['state']=='finished' and re.fullmatch(r'[\w-]{11}',r['film'].get('youtube_id','')):
@@ -38,6 +45,8 @@ for i,r in enumerate(records):
  main+='<nav class="story-neighbours" aria-label="Other poems">'+''.join('<a href="/poetry/'+p['slug']+'/">'+E(label(p))+'</a>'for p in near)+'</nav></main>'
  out=ROOT/path.strip('/')/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(shell(label(r),path,main,r['presentation']['tone']))
  if r['visibility'] in {'featured','public'}:links.append('<a id="poem-'+str(i)+'" href="'+path+'"><span class="eyebrow">'+E(r.get('display_number',r['historical_number']))+'</span><span>'+E(label(r))+'</span></a>')
+if SELECTED is not None:
+ print('Built selected authored poems:', ', '.join(sorted(SELECTED)), '; exact source text checks passed.');sys.exit(0)
 featured=sorted([r for r in records if r['visibility']=='featured' and r['writing_state']=='published' and r['film']['state']=='finished' and re.fullmatch(r'[\w-]{11}',r['film'].get('youtube_id',''))],key=lambda r:r['presentation'].get('feature_priority',100))
 feature=''
 if featured:

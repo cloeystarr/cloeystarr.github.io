@@ -1710,6 +1710,24 @@
       "method": "Original 2019 David T. Pang photograph, preserved unchanged as quoted source evidence",
       "width": 1066,
       "height": 1600
+    },
+    "/assets/poetry/mirror/floating-mirror.jpg": {
+      "kind": "ai_art",
+      "sha256": "a38856efb3bc75c7fecce1310a9698c38bb6462f947a5cd051dd2e28dfdd997a",
+      "source": "https://www.instagram.com/p/DgWpJazG790/",
+      "reviewed": "2026-11-29",
+      "method": "Exact already published and author-selected artwork; copied unchanged for its own poem-film page.",
+      "width": 1080,
+      "height": 1350
+    },
+    "/assets/poetry/mirror/blue-gloves.jpg": {
+      "kind": "ai_art",
+      "sha256": "6b5f67f70245982e327aea69a362c2fb0f4c2e2cd5a007154e17c4ad962042e6",
+      "source": "https://www.instagram.com/p/DgWpJazG790/",
+      "reviewed": "2026-11-29",
+      "method": "Exact already published and author-selected artwork; copied unchanged for its own poem-film page.",
+      "width": 1080,
+      "height": 1350
     }
   }
 }

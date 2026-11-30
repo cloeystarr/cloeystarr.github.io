@@ -400,7 +400,8 @@
         "the smell of coffee roast",
         "lines my nose",
         "while I wait on this post"
-      ]
+      ],
+      "layout": "vertical-film"
     },
     "source_entry_index": 12,
     "source_text_sha256": "c437cb2012baca592a3e75b861470143963a347ebd5a525acd6441ffd2c3be05",
@@ -412,7 +413,73 @@
         "date": null
       }
     ],
-    "display_number": "14"
+    "display_number": "14",
+    "film_page": {
+      "title": "Coffee",
+      "description": "A poem and film by Chloe Starr, with original photography by Katy Shayne. Watch the complete film and explore its making.",
+      "runtime": "53 seconds",
+      "aspect": "2 / 3",
+      "width_factor": ".6666667",
+      "poster_width": 640,
+      "poster_height": 832,
+      "making_title": "Inside the photographs",
+      "journal_title": "The photographs were already a world. I wanted to move through it.",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "I wanted coffee to have a physical presence. Pouring, spilling, smelling, tasting. I wanted to touch the things in these pictures. The fruit, the cotton candy, the doll.",
+            "The original photographs are by Katy Shayne. Her work gave this film its objects, colors and strange rooms. Those things mattered before any animation happened."
+          ]
+        },
+        {
+          "type": "sequence",
+          "src": "/assets/editorial/treatments-2026-11/coffee-actions-film-v2.jpg",
+          "width": 2138,
+          "height": 735,
+          "items": [
+            {
+              "title": "Spill",
+              "alt": "Coffee pouring past a gold-framed mirror into a patterned cup"
+            },
+            {
+              "title": "Lift",
+              "alt": "Chloe holding a cup and reaching toward the fruit"
+            },
+            {
+              "title": "Stretch",
+              "alt": "Pink cotton candy stretching beside Chloe’s mouth"
+            },
+            {
+              "title": "Turn",
+              "alt": "A hand touching the doll’s head beside a stack of books"
+            }
+          ],
+          "caption": "Four actions from the film. Original photography: Katy Shayne."
+        },
+        {
+          "type": "prose",
+          "title": "A curtain into another room",
+          "paragraphs": [
+            "The curtain also solved a problem with the two looks. I could disappear behind it, then appear in the flower-crown room. The transition lives in the edit. It doesn’t need to turn my face into somebody else’s.",
+            "I recorded three readings with different inflections. This cut selects from two of them at their original speed. The written poem appears before the rolling credits."
+          ]
+        },
+        {
+          "type": "tweet",
+          "label": "From the first release · October 22, 2026",
+          "date": "October 22, 2026",
+          "url": "https://x.com/cloeystarr/status/2113348937910505740",
+          "text": "Coffee, poem 14. My photographs with Katy Shayne became a small film: spilling coffee, stretching cotton candy, a curtain into another room. My poem, my voice, Wan animation. This is my favorite of our poetry-film attempts so far."
+        }
+      ],
+      "notes": [
+        "Poem, performance, voice and direction: Chloe Starr. Original photography: Katy Shayne.",
+        "The player shows the current <a href=\"https://www.youtube.com/watch?v=q_ddqO_WuOE\">YouTube edition</a>. The October 22 post comes from the first release; its linked thread contains an earlier film edition.",
+        "The poem’s source text is preserved in the poetry collection. Presentation line breaks follow its existing featured layout.",
+        "For the complete story, scene decisions and sources, read <a href=\"/journal/coffee-photographs-become-a-film/\">the production essay</a>."
+      ]
+    }
   },
   {
     "id": "poetry-14",
@@ -489,11 +556,18 @@
     "visibility": "public",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "youtube_id": "M9zNAQdnR50",
+      "production_url": "/journal/not-only-my-current-face/",
+      "credits": "Poem, recorded voice, self-portrait and art direction: Chloe Starr. Production edit and sound assembly: Codex.",
+      "preview_image": "/assets/editorial/mirror-parallel-universes-2026-11-29/film-poster.jpg",
+      "preview_alt": "Chloe in a magenta dress on a floating mirror, inside the film’s painted world",
+      "published_date": "2026-11-29"
     },
     "presentation": {
       "tone": "paper",
-      "scale": "reading"
+      "scale": "reading",
+      "layout": "vertical-film"
     },
     "source_entry_index": 15,
     "source_text_sha256": "63c9b968abb452f948e5437bc23b0ed4da5aea3d402c0df995f7550eb6047d4d",
@@ -505,7 +579,82 @@
         "date": null
       }
     ],
-    "display_number": "37"
+    "display_number": "37",
+    "film_page": {
+      "title": "Mirror parallel universes",
+      "description": "Mirror parallel universes. A poem-film, five painted worlds, and the fashion stories around them. Poem, recorded voice and art direction by Chloe Starr.",
+      "runtime": "52 seconds",
+      "aspect": "4 / 5",
+      "width_factor": ".8",
+      "poster_width": 1080,
+      "poster_height": 1350,
+      "making_title": "Not only my current face",
+      "journal_title": "Not only my current face.",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "I went back to photographs David T. Pang took of me in 2019. There’s the magenta patterned dress, the warm light across my face, the flowers and carved furniture insisting on being in the picture. I wanted to revisit the light and backdrops. The clothes and face were already there.",
+            "So the face entering these worlds comes from old photographs, while the voice in the soundtrack belongs to me making the film now. I’m using a younger image of myself to say that I see myself getting older."
+          ]
+        },
+        {
+          "type": "tweet",
+          "label": "A thought from making the film",
+          "date": "November 29, 2026",
+          "url": "https://x.com/cloeystarr/status/2127273611778228579",
+          "text": "Some of the photographs I used to make a film about getting older are from 2019. So I’m looking at my younger face while my current voice says, “i see myself getting older.” Mirror parallel universes."
+        },
+        {
+          "type": "prose",
+          "title": "The mirror becomes a place to stand",
+          "paragraphs": [
+            "The reflection holds more than my present face. Here, it becomes something I can stand on.",
+            "For the fashion photograph, I adapted <a href=\"https://www.instagram.com/vssn.ai/\">@vssn.ai</a>’s “The Mirror” prompt: a floating vintage mirror, raw concrete and quiet daylight. I kept my own face and this look, with a silver frame to carry the poem’s silver haze."
+          ]
+        },
+        {
+          "type": "pair",
+          "images": [
+            {
+              "src": "/assets/poetry/mirror/floating-mirror.jpg",
+              "width": 1080,
+              "height": 1350,
+              "alt": "Chloe in the magenta dress and blue gloves standing on a floating silver mirror",
+              "caption": "Mirror, fashion portrait. Editorial prompt adapted from <a href=\"https://www.instagram.com/vssn.ai/\">@vssn.ai</a>."
+            },
+            {
+              "src": "/assets/poetry/mirror/blue-gloves.jpg",
+              "width": 1080,
+              "height": 1350,
+              "alt": "Chloe’s blue gloves frame her face, with silver-blue and magenta makeup and looped hair",
+              "caption": "The companion beauty portrait. Hair and makeup references: Julien d’Ys and Inge Grognard."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "title": "Five worlds, five wardrobes",
+          "paragraphs": [
+            "A flying mirror. An enormous eye. A man made of soap. A silver mouth. A clamshell. Each part of the poem found a place for me to be.",
+            "The complete fashion story moves through the film’s looks, their companion portraits and the original photographs."
+          ]
+        },
+        {
+          "type": "tweet",
+          "label": "The poem finds another form",
+          "date": "November 29, 2026",
+          "url": "https://x.com/cloeystarr/status/2127274365276569646",
+          "text": "In my poem, a love affair gets washed down the sink. In the film, I lean over a man made of soap. In the fashion portrait, there’s a horse beside me. The crystal tears stayed."
+        }
+      ],
+      "notes": [
+        "Poem, recorded voice, self-portrait and art direction: Chloe Starr. Production edit and sound assembly: Codex.",
+        "Source photographs: David T. Pang, 2019. Fashion editorial prompt reference for the new Mirror portrait: <a href=\"https://www.instagram.com/vssn.ai/\">@vssn.ai</a>, “The Mirror.” Hair and makeup references: Julien d’Ys and Inge Grognard.",
+        "The complete film is <a href=\"https://www.youtube.com/watch?v=M9zNAQdnR50\">public on YouTube</a>. The selected Mirror portrait pair is also <a href=\"https://www.instagram.com/p/DgWpJazG790/\">published on Instagram</a>.",
+        "The original poem and its line breaks are preserved. Full fashion credits, the other worlds and the source story are in <a href=\"/journal/not-only-my-current-face/\">Not only my current face</a>."
+      ]
+    }
   },
   {
     "id": "poetry-17",
