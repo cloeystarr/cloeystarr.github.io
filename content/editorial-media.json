@@ -1703,7 +1703,7 @@
       "height": 1350
     },
     "/assets/editorial/mirror-parallel-universes-2026-11-29/original-magenta.jpg": {
-      "kind": "source_record",
+      "kind": "quoted_source",
       "sha256": "95a096e4a579c776b5eef38d10d15f26961508ad4566d477f846dd9393727472",
       "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-magenta.jpg",
       "reviewed": "2026-11-29",
