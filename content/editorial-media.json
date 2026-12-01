@@ -1702,15 +1702,6 @@
       "width": 1080,
       "height": 1350
     },
-    "/assets/editorial/mirror-parallel-universes-2026-11-29/original-magenta.jpg": {
-      "kind": "quoted_source",
-      "sha256": "95a096e4a579c776b5eef38d10d15f26961508ad4566d477f846dd9393727472",
-      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-magenta.jpg",
-      "reviewed": "2026-11-29",
-      "method": "Original 2019 David T. Pang photograph, preserved unchanged as quoted source evidence",
-      "width": 1066,
-      "height": 1600
-    },
     "/assets/poetry/mirror/floating-mirror.jpg": {
       "kind": "ai_art",
       "sha256": "a38856efb3bc75c7fecce1310a9698c38bb6462f947a5cd051dd2e28dfdd997a",
@@ -1728,6 +1719,15 @@
       "method": "Exact already published and author-selected artwork; copied unchanged for its own poem-film page.",
       "width": 1080,
       "height": 1350
+    },
+    "/assets/editorial/mirror-parallel-universes-2026-11-29/original-green-floral.jpg": {
+      "kind": "quoted_source",
+      "sha256": "014147dffd61481f4fa268805013e5a902910ef4c92afed4bb07cb27b6933f11",
+      "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-green-floral.jpg",
+      "reviewed": "2026-12-01",
+      "method": "Exact original photograph expressly identity-confirmed and selected by Chloe December 1, 2026; preserve unchanged. User selection supersedes treatment requirement for this specific original.",
+      "width": 1066,
+      "height": 1600
     }
   }
 }
