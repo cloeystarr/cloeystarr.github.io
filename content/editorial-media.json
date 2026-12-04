@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "the-next-version-is-hungry",
     "not-only-my-current-face",
     "im-betting-on-worlds",
     "eight-months-for-an-ai-ad",
@@ -1728,6 +1729,78 @@
       "method": "Exact original courtyard photograph with Chloe’s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
       "width": 1066,
       "height": 1600
+    },
+    "/journal/the-next-version-is-hungry/assets/whole-drawing.png": {
+      "kind": "ai_art",
+      "sha256": "fe95bd6b31efe219478f41cd4f4a06528317b75b3a66f45c435dab8a5a33379a",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr approved film look-development or new manga artwork",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 565,
+      "height": 539
+    },
+    "/journal/the-next-version-is-hungry/assets/pang-green-tara-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "a27ef971ddc9e33c7ac2eed336d3a53db8addbf8e1b475cb1cb367a22fa81e30",
+      "reviewed": "2026-12-04",
+      "source": "David T. Pang original photograph",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 1066,
+      "height": 1600
+    },
+    "/journal/the-next-version-is-hungry/assets/white-film-v11.png": {
+      "kind": "ai_art",
+      "sha256": "ffce9fdf9e9c0ee982ceecb79a6f27e6b27a2708c5246003f36c8930c7fe66d3",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr approved film look-development or new manga artwork",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 1086,
+      "height": 1448
+    },
+    "/journal/the-next-version-is-hungry/assets/offcut.png": {
+      "kind": "ai_art",
+      "sha256": "195bcb44e230cfd4daa7068df2cc3965920c7cc89e35d50fada513c9c52a6855",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr approved film look-development or new manga artwork",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 513,
+      "height": 467
+    },
+    "/journal/the-next-version-is-hungry/assets/jade-film-v10.png": {
+      "kind": "ai_art",
+      "sha256": "cf09f27f43a79732f0adeed4ff53ff24412695fbefdeccdc179c364cdd20046a",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr approved film look-development or new manga artwork",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 1024,
+      "height": 1536
+    },
+    "/journal/the-next-version-is-hungry/assets/pang-white-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "384ffd10726a21b0922adf4a20948bd1b4e19265daa5eb8d1cc240e78488e9b3",
+      "reviewed": "2026-12-04",
+      "source": "David T. Pang original photograph",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 1066,
+      "height": 1600
+    },
+    "/journal/the-next-version-is-hungry/assets/elder-sword-reference.jpg": {
+      "kind": "quoted_source",
+      "sha256": "0dbcf9e7fe2249f8e61dd181d02d83960f591c3973fa149ea05f5c44790b34a2",
+      "reviewed": "2026-12-04",
+      "source": "Elizabeth Elder / @emackphoto; linked reference",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "width": 3113,
+      "height": 4096
+    },
+    "/journal/the-next-version-is-hungry/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "31d4761c2ac59569301b81572e0eb11a124395d2270e89d83945ff2b8b772fbf",
+      "source": "Established Chloe and Ancient Witch series portraits; separate podcast cover",
+      "reviewed": "2026-12-04",
+      "method": "Separate reviewed 1280x720 podcast thumbnail with existing approved hosts; blog image comparisons untouched.",
+      "width": 1280,
+      "height": 720
     }
   }
 }
