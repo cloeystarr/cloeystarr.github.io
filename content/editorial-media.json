@@ -46,7 +46,8 @@
     "the-author-first-cut",
     "waffles-before-the-week",
     "i-wanted-to-make-it",
-    "i-want-my-world-to-answer-back"
+    "i-want-my-world-to-answer-back",
+    "my-stylist-is-a-file"
   ],
   "assets": {
     "/assets/editorial/box-episode03/episode-poster.webp": {
@@ -1548,7 +1549,7 @@
       "sha256": "a0cd0846969ba97cbc2de9d5f0dc5d5c46269633c278e04e03593bf5b05df1f0",
       "source": "https://www.youtube.com/watch?v=deQsLCgNn50",
       "reviewed": "2026-11-19",
-      "method": "Credited excerpt of KERNEL × Parallel Studios commissioned animation; title and credit from approved film",
+      "method": "Credited excerpt of KERNEL \u00d7 Parallel Studios commissioned animation; title and credit from approved film",
       "width": 1280,
       "height": 720
     },
@@ -1726,7 +1727,7 @@
       "sha256": "7288ab269245672bfb44e2e43d108350def8e5dd05d3bc88558a4613a5c1e582",
       "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-courtyard-paintings.jpg",
       "reviewed": "2026-12-01",
-      "method": "Exact original courtyard photograph with Chloe’s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
+      "method": "Exact original courtyard photograph with Chloe\u2019s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
       "width": 1066,
       "height": 1600
     },
@@ -1735,7 +1736,7 @@
       "sha256": "fe95bd6b31efe219478f41cd4f4a06528317b75b3a66f45c435dab8a5a33379a",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 565,
       "height": 539
     },
@@ -1744,7 +1745,7 @@
       "sha256": "a27ef971ddc9e33c7ac2eed336d3a53db8addbf8e1b475cb1cb367a22fa81e30",
       "reviewed": "2026-12-04",
       "source": "David T. Pang original photograph",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1066,
       "height": 1600
     },
@@ -1753,7 +1754,7 @@
       "sha256": "ffce9fdf9e9c0ee982ceecb79a6f27e6b27a2708c5246003f36c8930c7fe66d3",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1086,
       "height": 1448
     },
@@ -1762,7 +1763,7 @@
       "sha256": "195bcb44e230cfd4daa7068df2cc3965920c7cc89e35d50fada513c9c52a6855",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 513,
       "height": 467
     },
@@ -1771,7 +1772,7 @@
       "sha256": "cf09f27f43a79732f0adeed4ff53ff24412695fbefdeccdc179c364cdd20046a",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1024,
       "height": 1536
     },
@@ -1780,7 +1781,7 @@
       "sha256": "384ffd10726a21b0922adf4a20948bd1b4e19265daa5eb8d1cc240e78488e9b3",
       "reviewed": "2026-12-04",
       "source": "David T. Pang original photograph",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1066,
       "height": 1600
     },
@@ -1789,7 +1790,7 @@
       "sha256": "0dbcf9e7fe2249f8e61dd181d02d83960f591c3973fa149ea05f5c44790b34a2",
       "reviewed": "2026-12-04",
       "source": "Elizabeth Elder / @emackphoto; linked reference",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 3113,
       "height": 4096
     },
@@ -1799,6 +1800,46 @@
       "source": "Established Chloe and Ancient Witch series portraits; separate podcast cover",
       "reviewed": "2026-12-04",
       "method": "Separate reviewed 1280x720 podcast thumbnail with existing approved hosts; blog image comparisons untouched.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/my-stylist-is-a-file/assets/pebblebed-outfit-editorial-v2.jpg": {
+      "kind": "ai_photo",
+      "sha256": "e90f4490756f8cbed043134556c7711a1f70ad7f778142218f69d1b9d4746a3a",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr selected editorial treatment; intentional approved reuse",
+      "treatment": "style-approved-pebblebed-outfit-editorial-v2",
+      "method": "Executed editorial image treatment, visually reviewed and explicitly selected by Chloe; exact selected bytes preserved.",
+      "width": 1086,
+      "height": 1448
+    },
+    "/journal/my-stylist-is-a-file/assets/awards-arrival-film-v2.jpg": {
+      "kind": "ai_photo",
+      "sha256": "47568979090b8c0bd40a56b7cff1021337fdda18b15699b9a14eefda6bd16e96",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr selected editorial treatment; intentional approved reuse",
+      "treatment": "style-approved-awards-arrival-film-v2",
+      "method": "Executed editorial image treatment, visually reviewed and explicitly selected by Chloe; exact selected bytes preserved.",
+      "width": 1122,
+      "height": 1402
+    },
+    "/journal/my-stylist-is-a-file/assets/olive-bomber-editorial-v1.jpg": {
+      "kind": "ai_photo",
+      "sha256": "2cd69bcc47093ad19b7e6cf2fad3d07bceabe4d628e8e5714bc7dab138284483",
+      "reviewed": "2026-12-04",
+      "source": "Chloe Starr selected editorial treatment; intentional approved reuse",
+      "treatment": "style-approved-olive-bomber-editorial-v1",
+      "method": "Executed editorial image treatment, visually reviewed and explicitly selected by Chloe; exact selected bytes preserved.",
+      "width": 1536,
+      "height": 1024
+    },
+    "/journal/my-stylist-is-a-file/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "174f09b6e69599b5de6ca1c139ee614da6f0592ecc255791fc35f7d7d66e4e39",
+      "reviewed": "2026-12-04",
+      "source": "Established Chloe and Ancient Witch series artwork",
+      "treatment": "style-approved-podcast-cover",
+      "method": "Executed editorial image treatment, visually reviewed and explicitly selected by Chloe; exact selected bytes preserved.",
       "width": 1280,
       "height": 720
     }
