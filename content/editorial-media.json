@@ -3,6 +3,7 @@
   "updated": "2026-12-04",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "david-pang-after-the-photograph",
     "the-next-version-is-hungry",
     "not-only-my-current-face",
     "im-betting-on-worlds",
@@ -1549,7 +1550,7 @@
       "sha256": "a0cd0846969ba97cbc2de9d5f0dc5d5c46269633c278e04e03593bf5b05df1f0",
       "source": "https://www.youtube.com/watch?v=deQsLCgNn50",
       "reviewed": "2026-11-19",
-      "method": "Credited excerpt of KERNEL \u00d7 Parallel Studios commissioned animation; title and credit from approved film",
+      "method": "Credited excerpt of KERNEL × Parallel Studios commissioned animation; title and credit from approved film",
       "width": 1280,
       "height": 720
     },
@@ -1727,7 +1728,7 @@
       "sha256": "7288ab269245672bfb44e2e43d108350def8e5dd05d3bc88558a4613a5c1e582",
       "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-courtyard-paintings.jpg",
       "reviewed": "2026-12-01",
-      "method": "Exact original courtyard photograph with Chloe\u2019s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
+      "method": "Exact original courtyard photograph with Chloe’s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
       "width": 1066,
       "height": 1600
     },
@@ -1736,7 +1737,7 @@
       "sha256": "fe95bd6b31efe219478f41cd4f4a06528317b75b3a66f45c435dab8a5a33379a",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 565,
       "height": 539
     },
@@ -1745,7 +1746,7 @@
       "sha256": "a27ef971ddc9e33c7ac2eed336d3a53db8addbf8e1b475cb1cb367a22fa81e30",
       "reviewed": "2026-12-04",
       "source": "David T. Pang original photograph",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1066,
       "height": 1600
     },
@@ -1754,7 +1755,7 @@
       "sha256": "ffce9fdf9e9c0ee982ceecb79a6f27e6b27a2708c5246003f36c8930c7fe66d3",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1086,
       "height": 1448
     },
@@ -1763,7 +1764,7 @@
       "sha256": "195bcb44e230cfd4daa7068df2cc3965920c7cc89e35d50fada513c9c52a6855",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 513,
       "height": 467
     },
@@ -1772,7 +1773,7 @@
       "sha256": "cf09f27f43a79732f0adeed4ff53ff24412695fbefdeccdc179c364cdd20046a",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1024,
       "height": 1536
     },
@@ -1781,7 +1782,7 @@
       "sha256": "384ffd10726a21b0922adf4a20948bd1b4e19265daa5eb8d1cc240e78488e9b3",
       "reviewed": "2026-12-04",
       "source": "David T. Pang original photograph",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1066,
       "height": 1600
     },
@@ -1790,7 +1791,7 @@
       "sha256": "0dbcf9e7fe2249f8e61dd181d02d83960f591c3973fa149ea05f5c44790b34a2",
       "reviewed": "2026-12-04",
       "source": "Elizabeth Elder / @emackphoto; linked reference",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 3113,
       "height": 4096
     },
@@ -1842,6 +1843,258 @@
       "method": "Executed editorial image treatment, visually reviewed and explicitly selected by Chloe; exact selected bytes preserved.",
       "width": 1280,
       "height": 720
+    },
+    "/assets/editorial/david-pang-after-the-photograph/lips.png": {
+      "kind": "ai_art",
+      "sha256": "16b7654d13dbdefb1803c68cf8b63c3dc721c0650ef20107f440d1bac4d66c95",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 832,
+      "height": 1104,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/protest.jpg": {
+      "kind": "quoted_source",
+      "sha256": "2847d0c8bf40364dcec493ceeaf98482b33ee80df557f1db8bd4ef414ead2483",
+      "source": "Rachel Bujalski / The AI Protest media kit, July11,2026.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 2400,
+      "height": 1600,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/david-portrait-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "a4630efe482ae0b9293d1f48308abd3897dfc9727f732748c58ba92c38dd0614",
+      "source": "Editorial portrait from Tea Roots’ David Pang source photograph, with source likeness retained.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1122,
+      "height": 1402,
+      "method": "Executed ImageGen editorial treatment and full-size review.",
+      "treatment": "pang-identity-editorial-v1"
+    },
+    "/assets/editorial/david-pang-after-the-photograph/green-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "7288ab269245672bfb44e2e43d108350def8e5dd05d3bc88558a4613a5c1e582",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1066,
+      "height": 1600,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/olympia-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ecb90c8616796e1de80686acf74315b2abcaea4319b4b4b87a9435cf563723a0",
+      "source": "Brandon Caffey source photograph and Chloe Starr 2022 Procreate study, quoted as historical artwork.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1440,
+      "height": 959,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/brandon-typewriter-editorial-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "603c632d741592a2ddba3ba5a3018ec5fe037e88e8274eafa7ed3d1679ae19d8",
+      "source": "Brandon Caffey living-room source photograph, with Chloe’s direct shared-home identification.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1536,
+      "height": 1024,
+      "method": "Executed ImageGen editorial treatment and full-size review.",
+      "treatment": "caffey-typewriter-editorial-v1"
+    },
+    "/assets/editorial/david-pang-after-the-photograph/white-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "384ffd10726a21b0922adf4a20948bd1b4e19265daa5eb8d1cc240e78488e9b3",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1066,
+      "height": 1600,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/venus-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "e87529b6c8aadcd989edacd5cfe2a250f583a697be25e8f9226314e85e5c39cf",
+      "source": "Brandon Caffey source photograph and Chloe Starr 2022 Procreate study, quoted as historical artwork.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1440,
+      "height": 1800,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/venus-light-editorial-v1.png": {
+      "kind": "ai_art",
+      "sha256": "063d4e436d12f8a45e93f54cf6c03504f2677b9b882bdccaf10af6fd09bf92f6",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1122,
+      "height": 1402,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/early-ai.jpg": {
+      "kind": "ai_art",
+      "sha256": "42798a285087d6eb23665fc0686b9a81644f8888f5b9ea1f3ae62d107693308c",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1024,
+      "height": 1024,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/white.png": {
+      "kind": "ai_art",
+      "sha256": "eb3b111352108eb61180b0c08346c981622f67ec677de9c04340ae3507080ef3",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1024,
+      "height": 1536,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/jade.png": {
+      "kind": "ai_art",
+      "sha256": "cf09f27f43a79732f0adeed4ff53ff24412695fbefdeccdc179c364cdd20046a",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1024,
+      "height": 1536,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/elder-medieval.jpg": {
+      "kind": "quoted_source",
+      "sha256": "52b5c1040f6ee80537b2e98122fb4634e68912a77ef2a8ce36ff5ba95e4d2dd8",
+      "source": "Elizabeth Elder / @emackphoto, original linked photographic reference.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1440,
+      "height": 1919,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "0bd1eda097235af2ff97b32bca568f2685f37bb656e5c6502880ce9c107aede0",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1280,
+      "height": 720,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/venn.svg": {
+      "kind": "diagram",
+      "sha256": "f5dc7a4045369b8c487637c1be8ea830c656282dfba7cf08313820b25bb6feb7",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 900,
+      "height": 500,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/mirror.png": {
+      "kind": "ai_art",
+      "sha256": "9464e3677a6df272867a8166ddf0af4b69043fe0fb782caf6ba51e41fd2a7efc",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 832,
+      "height": 1104,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/elder-sword.jpg": {
+      "kind": "quoted_source",
+      "sha256": "0dbcf9e7fe2249f8e61dd181d02d83960f591c3973fa149ea05f5c44790b34a2",
+      "source": "Elizabeth Elder / @emackphoto, original linked photographic reference.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 3113,
+      "height": 4096,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/venus-reclining-fashion-v1.png": {
+      "kind": "ai_art",
+      "sha256": "711bcd1eef563d37a324351884be4604607c5a4f906900da7e4f6d50625075e5",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1536,
+      "height": 1024,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/venn-mobile.svg": {
+      "kind": "diagram",
+      "sha256": "b7bd5fe5d1aff86fa4337f2f84ad36b5cad2095c1aaedc9eeb905aa182d1989a",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 390,
+      "height": 690,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/gold.png": {
+      "kind": "ai_art",
+      "sha256": "fc3e56bb31a5dd189e0add76a27f60d2ded1293cf8f5f335b71893f9bf146278",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1672,
+      "height": 941,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/dark.png": {
+      "kind": "ai_art",
+      "sha256": "e35965e3e4f2e1e3e119336c620635529f9b976dc5654857571438b3ee6098a7",
+      "source": "Chloe Starr artwork or established podcast series artwork; credited in article.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1024,
+      "height": 1536,
+      "method": "Reviewed authored artwork, diagram or approved series-art composition."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/gold-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "41b7dfdcf4b0bdb86717b60e000fcd29cad5cc69f3d0cf567a130b41baf3ed4f",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 800,
+      "height": 533,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/dark-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "caea5ecd26cb098bf274f564466345b353f9dd62e6dde920d3c80b740574a6c1",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1066,
+      "height": 1600,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/river-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "cecbc1a5dce91f4743781ddbe5949d3f5afa6d8bc35acd2e311f12b2002ea538",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 1066,
+      "height": 1600,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/assets/editorial/david-pang-after-the-photograph/wildfire-card.png": {
+      "kind": "quoted_source",
+      "sha256": "fb59894c6b735a41b78e68ae6e2290187a8cef2537d0a5b6e91c4ae807eb1194",
+      "source": "Tea Roots / David T. Pang / Wanda Sabir greeting-card artwork.",
+      "reviewed": "2026-12-04",
+      "author_acceptance": "Approved complete recut and publication December4,2026.",
+      "width": 379,
+      "height": 567,
+      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     }
   }
 }
