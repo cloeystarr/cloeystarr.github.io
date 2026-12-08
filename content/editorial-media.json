@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "what-is-an-old-photograph-worth-now",
     "david-pang-after-the-photograph",
     "the-next-version-is-hungry",
     "not-only-my-current-face",
@@ -2095,6 +2096,160 @@
       "width": 379,
       "height": 567,
       "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/jonyrose-original-alternate.jpg": {
+      "kind": "quoted_source",
+      "sha256": "bb2cea261ae5b7c3ba358fe9ef90efcc83226cd9913c5eb0ec26c05bdb49c597",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/jonyrose-original-alternate.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Exact archival source comparison/interface capture",
+      "width": 360,
+      "height": 558
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/07-transparent.png": {
+      "kind": "ai_photo",
+      "sha256": "3695096fd7c6084c79be34aa0f026ca66f08d6e0844feebc9caba5789e3ccfdf",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 895,
+      "height": 1120,
+      "treatment": "model-mayhem-07-transparent"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/06-glove-yellow.jpg": {
+      "kind": "ai_photo",
+      "sha256": "2d0fcf43b9f31a6f045317deca36fbf96cc763bf762d11e09dc9f04670d02e82",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 921,
+      "height": 1152,
+      "treatment": "model-mayhem-06-glove-yellow"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/12-jonyrose-beauty.jpg": {
+      "kind": "ai_photo",
+      "sha256": "bd20ada0efc5da00bdd4899412fa7193a89a60a467a2ed02cf66b62d77ae587a",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/03-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 895,
+      "height": 1120,
+      "treatment": "model-mayhem-12-jonyrose-beauty"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/11-style-silver.jpg": {
+      "kind": "ai_photo",
+      "sha256": "21719520cabd36a6f72de07cedb63d9a626a32197b6661cbf4bcb4bc36f16fc4",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/03-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 832,
+      "height": 1205,
+      "treatment": "model-mayhem-11-style-silver"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/04-graphic-beauty.jpg": {
+      "kind": "ai_photo",
+      "sha256": "a4b1cd02d80b0f59ca45a75cc1d4e416c2e8a586697bd0bd5daf558194a450d3",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 895,
+      "height": 1120,
+      "treatment": "model-mayhem-04-graphic-beauty"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/01-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "2579345c991bd9c6caaafa43ef0ca93526816f86d0b5e730376ec7052d465c88",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/01-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Exact archival source comparison/interface capture",
+      "width": 432,
+      "height": 565
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/portfolio-charity-royal.jpg": {
+      "kind": "quoted_source",
+      "sha256": "947e315136cdae87bf2766a1eb859ccd71c230bcf8a2bf722f3b19c56f4054c9",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/portfolio-charity-royal.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Exact archival source comparison/interface capture",
+      "width": 1205,
+      "height": 638
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/03-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d51eb8e8ebb3ba4e7a3e924cc678968d27bab57da971c7088cb8f1259cc2d44d",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/03-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Exact archival source comparison/interface capture",
+      "width": 345,
+      "height": 500
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "5bc0418fe0d220dcb8f7743da62623ccda25ae62d703118970a65d79e279fdf4",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Exact archival source comparison/interface capture",
+      "width": 800,
+      "height": 1018
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/05-sofa-studio.jpg": {
+      "kind": "ai_photo",
+      "sha256": "e485b3885825eedac66179a12dc4b2d31787174d1660fb2a786dc1c229b51e32",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/01-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 895,
+      "height": 1120,
+      "treatment": "model-mayhem-05-sofa-studio"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/13-jonyrose-seated-pose.jpg": {
+      "kind": "ai_photo",
+      "sha256": "d1f5fd3fac4f637de01d41e1b1b4fd6af0e5174a60eb0370c64d3d2e428a58e1",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/03-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 895,
+      "height": 1120,
+      "treatment": "model-mayhem-13-jonyrose-seated-pose"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/portfolio-aphra-overview.jpg": {
+      "kind": "quoted_source",
+      "sha256": "09d04415df89692e08f40509b6c688f546d0a3bde85a8bb0c3bdbb4196573de5",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/portfolio-aphra-overview.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Exact archival source comparison/interface capture",
+      "width": 1205,
+      "height": 694
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/09-feather-extracted.png": {
+      "kind": "ai_photo",
+      "sha256": "83dc3add2b4f7be5eda438db0fc8312111703f95f7e49d3e641aeeff2c1c1a41",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 864,
+      "height": 1152,
+      "treatment": "model-mayhem-09-feather-extracted"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/10-style-beauty.jpg": {
+      "kind": "ai_photo",
+      "sha256": "37f0e637fbd152b27389f77f7f2cd60b6c90c59f050834ba6cfb7330168969a6",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 896,
+      "height": 1140,
+      "treatment": "model-mayhem-10-style-beauty"
+    },
+    "/journal/what-is-an-old-photograph-worth-now/images/08-font-hex.jpg": {
+      "kind": "ai_photo",
+      "sha256": "697b8f0dbbc365010823a4b04abc57adeb7e4baf13a2dfce278e092151b7f8cf",
+      "source": "/journal/what-is-an-old-photograph-worth-now/images/04-original.jpg",
+      "reviewed": "2026-12-08",
+      "method": "Executed Google image edit; author selected for this article",
+      "width": 895,
+      "height": 1120,
+      "treatment": "model-mayhem-08-font-hex"
     }
   }
 }
