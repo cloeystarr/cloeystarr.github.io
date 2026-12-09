@@ -3,6 +3,7 @@
   "updated": "2026-12-08",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "jonyrose-had-plans",
     "the-lantern-road",
     "what-is-an-old-photograph-worth-now",
     "david-pang-after-the-photograph",
@@ -2269,6 +2270,141 @@
       "method": "Complete original JASNA episode preview, visually inspected; attributed and linked to JASNA source. No crop or alteration.",
       "width": 480,
       "height": 360
+    },
+    "/journal/jonyrose-had-plans/images/9335078.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/9335078",
+      "sha256": "c4090a67d2fbc9a0d63ad2e835f6b88d5d00510a6db0907bbccf1a36c74e6840",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 444,
+      "height": 600
+    },
+    "/journal/jonyrose-had-plans/images/14629235.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/14629235",
+      "sha256": "bfc402aedf6dae00dd277067724c302d68f0dea3c8484fc2dbf86b06ec3d0073",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 360,
+      "height": 543
+    },
+    "/journal/jonyrose-had-plans/images/12960617.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/12960617",
+      "sha256": "613413e4c46f21f01b0768cbc1c8ce2431c92a4e985f371d1b9e747fbff48679",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 360,
+      "height": 571
+    },
+    "/journal/jonyrose-had-plans/images/podcast-cover.png": {
+      "kind": "ai_art",
+      "source": "Established Portals series artwork with episode typography",
+      "sha256": "172584c499e0ad828b1d787f626a0f57eb57e909122d26d09027862f8b958199",
+      "reviewed": "2026-12-08",
+      "method": "Existing author-approved series illustration and video title composition",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/jonyrose-had-plans/images/jonyrose-working-beach.jpg": {
+      "kind": "quoted_source",
+      "source": "Fashify 2009, same interview",
+      "sha256": "a966f7cc1e5c96d69a038fad35f90d4c8709edb554d128391ab1c97fb813206f",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 550,
+      "height": 379
+    },
+    "/journal/jonyrose-had-plans/images/jonyrose-working-camera.jpg": {
+      "kind": "quoted_source",
+      "source": "Fashify 2009, same interview",
+      "sha256": "dd4c185d4b4962e4d2b302a44f2567a9d616ab0ffc284da1570d1e269e034ee8",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 422,
+      "height": 550
+    },
+    "/journal/jonyrose-had-plans/images/13878182.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13878182",
+      "sha256": "ffd70131e96c944d0d5a5c00574abf3b27611e8a010ca6444078ee394404f9bf",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 360,
+      "height": 551
+    },
+    "/journal/jonyrose-had-plans/images/jonyrose-model-fashify.jpg": {
+      "kind": "quoted_source",
+      "source": "https://web.archive.org/web/20100110050246/http://www.fashify.com/blog/fashion-spotlight-interview-with-model-photographer-jonyrose/",
+      "sha256": "b5106201426b0fa0b8e78bc682f87660807d9c139dc325d476b805a60316d3fa",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical artist work quoted for criticism and artist spotlight; source pixels preserved; author selected in article review",
+      "width": 366,
+      "height": 550
+    },
+    "/journal/jonyrose-had-plans/shoot/images/03-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d51eb8e8ebb3ba4e7a3e924cc678968d27bab57da971c7088cb8f1259cc2d44d",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13735913",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical source preserved",
+      "width": 345,
+      "height": 500
+    },
+    "/journal/jonyrose-had-plans/shoot/images/jonyrose-original-alternate.jpg": {
+      "kind": "quoted_source",
+      "sha256": "bb2cea261ae5b7c3ba358fe9ef90efcc83226cd9913c5eb0ec26c05bdb49c597",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13736298",
+      "reviewed": "2026-12-08",
+      "method": "Exact historical source preserved",
+      "width": 360,
+      "height": 558
+    },
+    "/journal/jonyrose-had-plans/shoot/images/16-balmain-curtain.jpg": {
+      "kind": "ai_art",
+      "sha256": "7643b5f6812f12ae8e7cfed9bbc4101206052b7a07cbb7054ec301dc5d7843d0",
+      "source": "Approved five-frame editorial sequence from the reviewed Model Mayhem companion",
+      "reviewed": "2026-12-08",
+      "method": "Executed generation; author approved five-image shoot; no new image changes",
+      "width": 832,
+      "height": 1248
+    },
+    "/journal/jonyrose-had-plans/shoot/images/18-turn.png": {
+      "kind": "ai_art",
+      "sha256": "f21150df06b00d01efbb07b785d4cdbfefc4eaed2999ffff09da4faac7b0afd2",
+      "source": "Approved five-frame editorial sequence from the reviewed Model Mayhem companion",
+      "reviewed": "2026-12-08",
+      "method": "Executed generation; author approved five-image shoot; no new image changes",
+      "width": 1024,
+      "height": 1536
+    },
+    "/journal/jonyrose-had-plans/shoot/images/19-beauty.png": {
+      "kind": "ai_art",
+      "sha256": "b437df3dd3d492f41c0092adeda9c791b9658c1895af552fa1b530769acfd8d3",
+      "source": "Approved five-frame editorial sequence from the reviewed Model Mayhem companion",
+      "reviewed": "2026-12-08",
+      "method": "Executed generation; author approved five-image shoot; no new image changes",
+      "width": 1024,
+      "height": 1536
+    },
+    "/journal/jonyrose-had-plans/shoot/images/20-dress-detail.png": {
+      "kind": "ai_art",
+      "sha256": "203028dd362fb38551a687ded1006be661cb151898405b6deaababa4d849094b",
+      "source": "Approved five-frame editorial sequence from the reviewed Model Mayhem companion",
+      "reviewed": "2026-12-08",
+      "method": "Executed generation; author approved five-image shoot; no new image changes",
+      "width": 1024,
+      "height": 1536
+    },
+    "/journal/jonyrose-had-plans/shoot/images/21-seated.png": {
+      "kind": "ai_art",
+      "sha256": "57f56ae020a12452a498f2d84b17d469bd46b1636f4f62de5c6b96bf00658d29",
+      "source": "Approved five-frame editorial sequence from the reviewed Model Mayhem companion",
+      "reviewed": "2026-12-08",
+      "method": "Executed generation; author approved five-image shoot; no new image changes",
+      "width": 1024,
+      "height": 1536
     }
   }
 }
