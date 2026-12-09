@@ -3,6 +3,7 @@
   "updated": "2026-12-08",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "the-lantern-road",
     "what-is-an-old-photograph-worth-now",
     "david-pang-after-the-photograph",
     "the-next-version-is-hungry",
@@ -2250,6 +2251,24 @@
       "width": 895,
       "height": 1120,
       "treatment": "model-mayhem-08-font-hex"
+    },
+    "/journal/the-lantern-road/assets/lantern-garden.jpg": {
+      "kind": "ai_art",
+      "sha256": "468301ffc995dad84a5ca640a2d4ad38bcf8bd82e176dcd527d6fa2d69092b1b",
+      "source": "Original v3 tea-garden.png generated for this game; exact visual direction accepted by Chloe",
+      "reviewed": "2026-12-08",
+      "method": "Unchanged composition, JPEG web export of accepted game art. Export visually inspected.",
+      "width": 1672,
+      "height": 941
+    },
+    "/journal/the-lantern-road/assets/heckerling-jasna-preview.jpg": {
+      "kind": "quoted_source",
+      "sha256": "91a4579453c1780b580586f8653c8223170aedc95cb9f39e4cb4162d0630a543",
+      "source": "https://www.youtube.com/watch?v=Dyk4dRhwhRM",
+      "reviewed": "2026-12-08",
+      "method": "Complete original JASNA episode preview, visually inspected; attributed and linked to JASNA source. No crop or alteration.",
+      "width": 480,
+      "height": 360
     }
   }
 }
