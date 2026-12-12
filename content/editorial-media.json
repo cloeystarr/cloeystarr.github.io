@@ -3,6 +3,7 @@
   "updated": "2026-12-12",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "starting-pushs-over-the-holidays",
     "after-the-model-maker-moves-on",
     "jonyrose-had-plans",
     "the-lantern-road",
@@ -2451,6 +2452,61 @@
       "method": "Author-selected manga direction or established series composition; visually reviewed",
       "width": 1086,
       "height": 1448
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/party-very-subtle.png": {
+      "kind": "ai_art",
+      "sha256": "dcea37f58adcb4af988283ff1a3b5b5404e75460352e05879e6f2b8daa55d234",
+      "source": "personal-archive:modernist-jensens-back-2026-12-04",
+      "reviewed": "2026-12-12",
+      "method": "Existing Ancient Witch Very subtle comic; exact author-selected original-smile version.",
+      "width": 828,
+      "height": 1188
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/guardsmen-couple-wide.jpg": {
+      "kind": "ai_photo",
+      "sha256": "50777156e77dcd88cd756a24e798f7a84618185e8e4880de607be4e7bb5cb48a",
+      "source": "personal-archive:guardsmen-2026-12-05-wide",
+      "reviewed": "2026-12-12",
+      "method": "Existing Ancient Witch Disco Date - Wide treatment; exact native edit, original photographed faces retained. Native edit hash differs from original camera file.",
+      "width": 1448,
+      "height": 1086,
+      "treatment": "guardsmen-disco-date-wide"
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/kbeauty-side-quest.png": {
+      "kind": "ai_art",
+      "sha256": "67daaeb7f3873ce825edf6b70a163abe6421290a46d953df9885fd272385eca4",
+      "source": "personal-archive:k-sync-kulture-club-2026-12-05",
+      "reviewed": "2026-12-12",
+      "method": "Existing Ancient Witch three-panel K-Beauty Side Quest using the original supplied event photographs.",
+      "width": 1024,
+      "height": 1536
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/lola-close-up.png": {
+      "kind": "ai_art",
+      "sha256": "5c9d058d61aa2d4427c53a4915e1c48fd8dc6013b993a3a4b223b269777a8dba",
+      "source": "personal-archive:lola-mascot-study",
+      "reviewed": "2026-12-12",
+      "method": "Existing authored Lola mascot illustration, retained exactly.",
+      "width": 1254,
+      "height": 1254
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/chris-linkedin.png": {
+      "kind": "ai_art",
+      "sha256": "669dd0aed11caf5154a3b507385c4633890ad30603b062305ec436eef0e8289c",
+      "source": "https://www.linkedin.com/in/chrisstarrai/",
+      "reviewed": "2026-12-12",
+      "method": "Existing AI portrait by Chris, as confirmed by Chloe; retained exactly.",
+      "width": 800,
+      "height": 800
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "9b24664868a33f3c1ada8c2fff62e5c9d60c239eadf7654138d05023d37183f3",
+      "source": "portals:episode-one-series-art",
+      "reviewed": "2026-12-12",
+      "method": "Established Portals series art with current episode title and synthetic-voice disclosure, exact approved video composition.",
+      "width": 1280,
+      "height": 720
     }
   }
 }
