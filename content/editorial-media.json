@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "after-the-model-maker-moves-on",
     "jonyrose-had-plans",
     "the-lantern-road",
     "what-is-an-old-photograph-worth-now",
@@ -2405,6 +2406,51 @@
       "method": "Executed generation; author approved five-image shoot; no new image changes",
       "width": 1024,
       "height": 1536
+    },
+    "/journal/after-the-model-maker-moves-on/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Established Portals series artwork with new episode typography",
+      "sha256": "2c73a8d25667c8f7503a09f66890868741bc11cb260bb77e8dc28368491bbcf2",
+      "reviewed": "2026-12-12",
+      "method": "Author-selected manga direction or established series composition; visually reviewed",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/after-the-model-maker-moves-on/assets/coat.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr’s supplied source material, interpreted as manga",
+      "sha256": "db370138cb71ef20bb232b67164109e39ee907f24c240c0bbef4fafde2f3c22c",
+      "reviewed": "2026-12-12",
+      "method": "Author-selected manga direction or established series composition; visually reviewed",
+      "width": 1086,
+      "height": 1448
+    },
+    "/journal/after-the-model-maker-moves-on/assets/provider-chart.jpg": {
+      "kind": "quoted_source",
+      "source": "OpenRouter report provider chart, shared by Alex Atallah",
+      "sha256": "56a70ad8f6345da173bb992d29b0703fab23ac4c213fd890945a87f3029700a6",
+      "reviewed": "2026-12-12",
+      "method": "Exact reviewed source chart retained",
+      "width": 1200,
+      "height": 723
+    },
+    "/journal/after-the-model-maker-moves-on/assets/manga/arrival.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr’s supplied source material, interpreted as manga",
+      "sha256": "828c034a1f69fe4a2875f77b850fb6fc13d6dcf72eed1b4ec8c79ed6908666f9",
+      "reviewed": "2026-12-12",
+      "method": "Author-selected manga direction or established series composition; visually reviewed",
+      "width": 1024,
+      "height": 1536
+    },
+    "/journal/after-the-model-maker-moves-on/assets/manga/witch-room.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr’s supplied source material, interpreted as manga",
+      "sha256": "41bc0aa626424205d169c744f67f4e1e22f36c7545c4224cf538ed44d9092cf7",
+      "reviewed": "2026-12-12",
+      "method": "Author-selected manga direction or established series composition; visually reviewed",
+      "width": 1086,
+      "height": 1448
     }
   }
 }
