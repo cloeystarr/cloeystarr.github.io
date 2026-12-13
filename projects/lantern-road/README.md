@@ -1,9 +1,11 @@
-# The Lantern Road
+# Proof of Life
 
-A free romantic fantasy by Chloe Starr. Play as yourself, reflect through story choices, and keep a personal action plan.
+Original adult dark-romance browser game by Chloe Starr, built with Ancient Witch and Astra 6.3.
 
-[Play the game](https://chloe-love-life-reset-2027.cloeystarr.chatgpt.site/play-v4) · [Read the making-of](https://chloestarr.me/journal/the-lantern-road/) · [Download the complete source and art](https://chloe-love-life-reset-2027.cloeystarr.chatgpt.site/lantern-road-source.zip)
+Serve `dist` with any static HTTP server. Start at `index.html`. No build, account or network calls. Player answers stay in this browser with an option to turn saving off. Plan and calendar exports are local downloads.
 
-This folder contains the current application code. Open index.html through a static web server. It references the publicly hosted art and font; the complete ZIP includes local copies for an independent installation. No build, account or paid API is required.
+Eight consequential moves; evidence custody, redaction and verification; remembered relationship choices, consensual intimacy and refusals; a personal workbook with goals, requirements, observed behavior, patterns and an action date. Unobserved qualities remain unknown. Fictional route decisions never infer personal needs.
 
-Your answers stay in your browser. Keep completed plans private; this public repository is for blank software, not player data. Code: MIT. Original text: CC BY 4.0. Raster artwork and font have separate terms. See SOURCES.md.
+Run `node --test proof.test.cjs` from the source root.
+
+See SOURCES.md and separate code, text, font and art terms.

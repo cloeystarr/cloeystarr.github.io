@@ -1,8 +1,8 @@
 # Sources and scope
 
-December 8, 2026. Current edition: The Lantern Road.
+Current edition: Proof of Life. Rebuilt December 13, 2026. Supersedes The Lantern Road.
 
-Chloe accepted the Frieren-inspired visual direction of the preceding edition and corrected its purpose: preserve the workbook's useful reflection, make it enjoyable without written answers, and finish with a practical personal plan. This edition reuses the exact accepted garden and original adult cast. All story text, situations and exercises are original; they are not copied book exercises.
+Original fictional alternate universe with adult versions of E (Chloe) and Chris Starr AI. The missing-man plot is fiction, not biography or a change to The Author Part One.
 
 ## Relationship-workbook origin
 
@@ -12,10 +12,22 @@ The original PDF's retrieval was explicitly waived. Research covered publisher d
 - [Hopeful Romantics, Jewish Journal, 1998](https://jewishjournal.com/old_stories/872/), a reviewed summary and author account. It discusses patterns and expectations alongside practical action rather than waiting for a partner to arrive.
 - Rachel Greenwald, *Find a Husband After 35: Using What I Learned at Harvard Business School*, a distinct book and author. [Publisher](https://www.penguinrandomhouse.com/books/71583/find-a-husband-after-35-by-rachel-greenwald-mba/). Related context for protecting time, outreach and reviewing action, not a source to conflate with Rosenberg.
 
-Original game mapping: mirror = self-selected current pattern; compass = relationship goal; charm satchel = partner priorities; gate = workable obstacle response; crossing = time and new-contact opportunities; letter = mutual intentions; calendar = specific next action and review. The dated gendered marriage framing becomes inclusive adult choices: marriage, lasting partnership or honest exploration. No age deadline, universal fault claim or psychological diagnosis. Other people's choices, access and circumstances matter.
 
-## Art and reuse
+## Game research
 
-The [official Frieren production note](https://frieren-anime.jp/news/147/) supplied reference context about pale color, gentle light and nature. Built-in OpenAI ImageGen produced the original tea garden and fictional adult companions Ari and Lina for the preceding edition. The author subsequently accepted that visual direction. This edition generates no new raster art, includes no official series characters or images and claims no series affiliation. Her acceptance of art does not establish acceptance of this new gameplay.
+The agent inspected source excerpts from Ensemble (lovers and rivals), Counterfeit Monkey, Nicky Case’s The Evolution of Trust, Yarn Spinner storylets documentation and Storyboard. These informed action-dependent state, remembered behavior and object-based consequences. No engine was installed and no game source code was copied.
 
-DM Sans is bundled under its OFL. Original code is MIT; original game text is CC BY 4.0. Raster artwork retains separate rights and is supplied for this game; the code license does not grant additional artwork rights. A distributable source package contains code, current game assets and licenses, without private conversations, production records or player answers.
+- https://github.com/ensemble-engine/ensemble
+- https://github.com/i7/counterfeit-monkey
+- https://github.com/ncase/trust
+- https://github.com/YarnSpinnerTool/Unity
+- https://github.com/YarnSpinnerTool/YSDocs
+- https://github.com/lazerwalker/storyboard
+
+## Art and licenses
+
+Current AI-generated artwork uses the recognizable adult facial identities from Chloe’s The Author Part One references, re-costumed at her request. Romantic historical manga styling inspired by Firefly Wedding; no official panels, characters or logos are included. Independent project with no series affiliation. Anatomically rejected earlier images are excluded.
+
+DM Sans is bundled under the accompanying OFL. Original code is MIT. Original game text is CC BY 4.0. Raster artwork has separate rights and is supplied for this game; code and text licenses do not grant additional artwork rights.
+
+This distribution contains current source and game assets, without conversations, workbook answers, voice references, private research or production records.

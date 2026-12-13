@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
     "starting-pushs-over-the-holidays",
@@ -2507,6 +2507,32 @@
       "method": "Established Portals series art with current episode title and synthetic-voice disclosure, exact approved video composition.",
       "width": 1280,
       "height": 720
+    },
+    "/journal/the-lantern-road/assets/proof-of-life.png": {
+      "kind": "ai_art",
+      "sha256": "e3e5338d20b096329e5299695ed114a07c4ef939199c52f64a1086727d4563da",
+      "reviewed": true,
+      "source": "Current paired historical manga illustration from the game. E and Chris Starr AI, with face reference from The Author Part I.",
+      "width": 1122,
+      "height": 1402
+    },
+    "/journal/the-lantern-road/assets/under-the-ink.jpg": {
+      "kind": "interface",
+      "sha256": "d8750eb4ae8f673936444ff784c2c3011c423b15c3d6cf99c6564f20ca3c25f1",
+      "reviewed": true,
+      "source": "Actual Proof of Life playthrough after masking a second print and receiving the ledger."
+    },
+    "/journal/the-lantern-road/assets/friday-at-six.jpg": {
+      "kind": "interface",
+      "sha256": "fc9028c9e9af25f293416dbe012f40492865c73d749d3814cd7750529380ac51",
+      "reviewed": true,
+      "source": "Sample book club plan produced by the browser test. No real player data."
+    },
+    "/journal/the-lantern-road/assets/episode-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "1156b9160fd6dbfdd82277729b7d2659da92195a55ed2fb15e1eee0dc4d6e26f",
+      "reviewed": true,
+      "source": "Established Ancient Witch series illustration with new episode title, captured from the rendered episode."
     }
   }
 }
