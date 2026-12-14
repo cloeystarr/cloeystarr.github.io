@@ -165,14 +165,23 @@
     "source": "script.js: originalPoetry.poems",
     "creation_date": null,
     "original_publication_date": null,
-    "visibility": "public",
+    "visibility": "featured",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "runtime_seconds": 135,
+      "edition_date": "2026-12-13",
+      "production_url": "/journal/i-am-filled-with-light/",
+      "preview_image": "/assets/editorial/i-am-filled-with-light/locked-opening-title.png",
+      "preview_alt": "Locked opening cover for I Am Filled With Light, with complete yellow-and-red title and Chloe on the ridge",
+      "credits": "Poem, voice and creative direction: Chloe Starr. Original photography: David T. Pang / Tea Roots.",
+      "youtube_id": "7_g_ZEvKaIg",
+      "publication_date": "2026-12-13"
     },
     "presentation": {
       "tone": "paper",
-      "scale": "reading"
+      "scale": "reading",
+      "feature_priority": -1
     },
     "source_entry_index": 5,
     "source_text_sha256": "8729804a28fe4623dfb0b090715c90fd2f540c795891b42d68960d1cc54820b1",
@@ -184,7 +193,18 @@
         "date": null
       }
     ],
-    "display_number": "6"
+    "display_number": "6",
+    "film_page": {
+      "title": "I Am Filled With Light",
+      "description": "The poem asked for a home, enough money to pay for it, and a life making films. Now it has a soundtrack.",
+      "runtime": "2 minutes 15 seconds",
+      "aspect": "7 / 4",
+      "layout": "landscape",
+      "publication_status": "published",
+      "presentation": "authored",
+      "poster_width": 1344,
+      "poster_height": 768
+    }
   },
   {
     "id": "poetry-07",

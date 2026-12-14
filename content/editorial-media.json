@@ -3,6 +3,7 @@
   "updated": "2026-12-13",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "i-am-filled-with-light",
     "starting-pushs-over-the-holidays",
     "after-the-model-maker-moves-on",
     "jonyrose-had-plans",
@@ -2533,6 +2534,69 @@
       "sha256": "1156b9160fd6dbfdd82277729b7d2659da92195a55ed2fb15e1eee0dc4d6e26f",
       "reviewed": true,
       "source": "Established Ancient Witch series illustration with new episode title, captured from the rendered episode."
+    },
+    "/assets/editorial/i-am-filled-with-light/white.jpg": {
+      "kind": "ai_art",
+      "sha256": "e556f60798819e189d151317b187b4124bcbc1392a6bfb4a808e592cd2f7163d",
+      "source": "I Am Filled With Light / final master / 7.6 seconds",
+      "reviewed": "2026-12-13",
+      "method": "Existing authored film artwork; exact final-cut frame extracted with FFmpeg; full-size visual review",
+      "width": 1344,
+      "height": 768
+    },
+    "/assets/editorial/i-am-filled-with-light/red.jpg": {
+      "kind": "ai_art",
+      "sha256": "d029915cca917cca01d764a0c27f738cc2c1441782de20a56a0057dccc700c96",
+      "source": "I Am Filled With Light / final master / 38 seconds",
+      "reviewed": "2026-12-13",
+      "method": "Existing authored film artwork; exact final-cut frame extracted with FFmpeg; full-size visual review",
+      "width": 1344,
+      "height": 768
+    },
+    "/assets/editorial/i-am-filled-with-light/jade.jpg": {
+      "kind": "ai_art",
+      "sha256": "c6eeecc645363b00e0a5fbb705632d2b0ac60afb3419619a424046c337e89890",
+      "source": "I Am Filled With Light / final master / 59 seconds",
+      "reviewed": "2026-12-13",
+      "method": "Existing authored film artwork; exact final-cut frame extracted with FFmpeg; full-size visual review",
+      "width": 1344,
+      "height": 768
+    },
+    "/assets/editorial/i-am-filled-with-light/gold.jpg": {
+      "kind": "ai_art",
+      "sha256": "1301ad0a6e52f3328d933a371608d95977d17bdcaf0fdbcc9e0f50d536f8e01b",
+      "source": "I Am Filled With Light / final master / 79 seconds",
+      "reviewed": "2026-12-13",
+      "method": "Existing authored film artwork; exact final-cut frame extracted with FFmpeg; full-size visual review",
+      "width": 1344,
+      "height": 768
+    },
+    "/assets/editorial/i-am-filled-with-light/return.jpg": {
+      "kind": "ai_art",
+      "sha256": "cded2bf089203457d2846b2be1b3dd6f81a19f9455c08f5db542fcff1a4d114f",
+      "source": "I Am Filled With Light / final master / 86 seconds",
+      "reviewed": "2026-12-13",
+      "method": "Existing authored film artwork; exact final-cut frame extracted with FFmpeg; full-size visual review",
+      "width": 1344,
+      "height": 768
+    },
+    "/assets/editorial/i-am-filled-with-light/locked-opening-title.png": {
+      "kind": "ai_art",
+      "sha256": "c723bd2ebeba0616186da043a7fd88d018e9e5d60b0e1b913fc067ac6621c1f9",
+      "source": "Author-locked opening title from I Am Filled With Light, 1.0 seconds",
+      "reviewed": "2026-12-13",
+      "method": "Exact original-size author-approved cover; no cropping or regeneration",
+      "width": 1344,
+      "height": 768
+    },
+    "/assets/editorial/i-am-filled-with-light/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "15fdb5f76702f3919fe198bc87c0a4aa9b8772ec9b827d156caa572220570d1a",
+      "source": "Established author-approved Portals podcast series illustration, with this episode’s title and solo Ancient Witch credits",
+      "reviewed": "2026-12-13",
+      "method": "Existing series artwork preserved; title, host label and runtime typeset in video render; full-size cover reviewed",
+      "width": 1280,
+      "height": 720
     }
   }
 }

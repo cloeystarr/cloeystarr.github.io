@@ -24,6 +24,7 @@ for r in records:
 def shell(title,url,body,cls=''):
  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(title)+' | Chloe Starr</title><link rel="canonical" href="https://chloestarr.me'+url+'"><link rel="stylesheet" href="/assets/editorial/portals-system.css"><link rel="stylesheet" href="/assets/poetry/compositions.css"><link rel="stylesheet" href="/assets/poetry/vertical.css?v='+POETRY_CSS_VERSION+'"></head><body class="'+cls+'"><a class="skip" href="#main">Skip to poem</a>'+NAV+body+'<footer class="site-footer"><a href="/poetry/">All poems</a><a href="/portals/">Portals</a><a href="https://ompom.ai">ompom.ai ↗</a></footer><script src="/assets/editorial/portals-system.js"></script></body></html>'
 def label(r):
+ if r.get('film_page',{}).get('title'):return r['film_page']['title']
  if r['slug']=='coffee':return 'Coffee'
  if r['slug']=='where-do-memories-live':return 'Where do memories live?'
  line=r['text'].split('\n')[0]; words=list(re.finditer(r'\S+',line)); return line[:words[7].end()]+'…'if len(words)>8 else line
@@ -31,6 +32,10 @@ links=[]
 for i,r in enumerate(records):
  if r['visibility']=='draft':continue
  if SELECTED is not None and r['slug'] not in SELECTED:continue
+ if r.get('film_page',{}).get('presentation')=='authored':
+  out=ROOT/'poetry'/r['slug']/'index.html'
+  assert out.exists(), 'Authored poem page must exist before building the collection'
+  continue
  if r['presentation'].get('layout')=='vertical-film':
   out=ROOT/'poetry'/r['slug']/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(render_film_page(r,records))
   links.append('<a id="poem-'+str(i)+'" href="/poetry/'+r['slug']+'/"><span>'+E(label(r))+'</span></a>')
@@ -48,11 +53,11 @@ for i,r in enumerate(records):
  if r['visibility'] in {'featured','public'}:links.append('<a id="poem-'+str(i)+'" href="'+path+'"><span>'+E(label(r))+'</span></a>')
 if SELECTED is not None:
  print('Built selected authored poems:', ', '.join(sorted(SELECTED)), '; exact source text checks passed.');sys.exit(0)
-featured=next(r for r in records if r['slug']=='poem-16')
+featured=min((r for r in records if r['visibility']=='featured' and r.get('film_page')),key=lambda r:r['presentation'].get('feature_priority',100))
 f=featured['film'];d=featured['film_page']
-feature='<section class="poetry-feature" aria-label="Featured film"><h1><a href="/poetry/poem-16/">'+E(d['title'])+'</a></h1><p>'+E(d['runtime'])+'</p><a class="feature-art" href="/poetry/poem-16/"><img src="'+E(f['preview_image'])+'" width="1080" height="1350" alt="'+E(f['preview_alt'])+'" fetchpriority="high"><span class="feature-play" aria-hidden="true">▶</span></a></section>'
+feature='<section class="poetry-feature" aria-label="Featured film"><h1><a href="/poetry/'+E(featured['slug'])+'/">'+E(d['title'])+'</a></h1><p>'+E(d['runtime'])+'</p><a class="feature-art" href="/poetry/'+E(featured['slug'])+'/"><img src="'+E(f['preview_image'])+'" width="'+str(d.get('poster_width',1080))+'" height="'+str(d.get('poster_height',1350))+'" style="aspect-ratio:'+E(d.get('aspect','4 / 5'))+'" alt="'+E(f['preview_alt'])+'" fetchpriority="high"><span class="feature-play" aria-hidden="true">▶</span></a></section>'
 # Keep all permanent routes and title labels, without display numbers.
-links=['<a href="/poetry/'+r['slug']+'/">'+E(label(r))+'</a>' for r in records if r['visibility'] in {'featured','public'} and r['slug']!='poem-16']
+links=['<a href="/poetry/'+r['slug']+'/">'+E(label(r))+'</a>' for r in records if r['visibility'] in {'featured','public'} and r['slug']!=featured['slug']]
 body='<main id="main" class="poetry-collection" aria-label="Poetry">'+feature+'<nav class="poem-index" aria-label="More poems">'+''.join(links)+'</nav></main>'
 p=ROOT/'poetry/index.html';p.parent.mkdir(exist_ok=True);p.write_text(shell('Poetry','/poetry/',body,'poetry-collection-page'))
 print('Built',len(records),'poems; exact source text checks passed.')
