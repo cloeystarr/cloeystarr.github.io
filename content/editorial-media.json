@@ -2757,6 +2757,15 @@
       "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
       "width": 1280,
       "height": 720
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/podcast-cover-v2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "a1c160a16d3aa25224e68d58d173a5321803f3cfbc3120ee2344e57f01a7aba3",
+      "source": "Original distribution layout quoting Katy Shayne’s 2017 KALTBLUT artwork with attached credit",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 1280,
+      "height": 720
     }
   }
 }
