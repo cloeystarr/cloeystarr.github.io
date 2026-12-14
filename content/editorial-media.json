@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "amy-v-cooper-keeps-changing-the-picture",
     "i-am-filled-with-light",
     "starting-pushs-over-the-holidays",
     "after-the-model-maker-moves-on",
@@ -2597,6 +2598,74 @@
       "method": "Existing series artwork preserved; title, host label and runtime typeset in video render; full-size cover reviewed",
       "width": 1280,
       "height": 720
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/top-hat.png": {
+      "kind": "ai_photo",
+      "sha256": "4445b36a11a39ee18d6a778a78e10d4103f572996f3becd4f6481200689bd822",
+      "source": "Amy V. Cooper photographic archive / Chloe Starr accepted revision 3",
+      "reviewed": "2026-12-14",
+      "method": "Existing executed recreation or rendered gallery layout, preserved from author accepted third package",
+      "width": 1876,
+      "height": 838,
+      "treatment": "amy-archive-recreation-accepted-v3"
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-cooper-source-portrait.jpg": {
+      "kind": "quoted_source",
+      "sha256": "36cc42d63f13607de2fde100429cfc423d2977f0fbafbb2ba8046f020420dbdf",
+      "source": "https://canvasrebel.com/meet-amy-v-cooper/",
+      "reviewed": "2026-12-14",
+      "method": "Exact credited artist portrait quoted in accepted spotlight",
+      "width": 1600,
+      "height": 1600
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/velvet.png": {
+      "kind": "ai_photo",
+      "sha256": "d6cf10ab33e2936500c0b69eb322ac3259f6952d186f105e6723313f1f42a20f",
+      "source": "Amy V. Cooper photographic archive / Chloe Starr accepted revision 3",
+      "reviewed": "2026-12-14",
+      "method": "Existing executed recreation or rendered gallery layout, preserved from author accepted third package",
+      "width": 1029,
+      "height": 1529,
+      "treatment": "amy-archive-recreation-accepted-v3"
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/polaroid.png": {
+      "kind": "ai_photo",
+      "sha256": "4804a6abcad11c3a89a08d392458deac112971405d5c080ef0559ab5eb7b9250",
+      "source": "Amy V. Cooper photographic archive / Chloe Starr accepted revision 3",
+      "reviewed": "2026-12-14",
+      "method": "Existing executed recreation or rendered gallery layout, preserved from author accepted third package",
+      "width": 1115,
+      "height": 1410,
+      "treatment": "amy-archive-recreation-accepted-v3"
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/doorway.png": {
+      "kind": "ai_photo",
+      "sha256": "1377ce173701c29dfe60e61c77c5af6545dfbdd4d48df7f03ae228043bc8e436",
+      "source": "Amy V. Cooper photographic archive / Chloe Starr accepted revision 3",
+      "reviewed": "2026-12-14",
+      "method": "Existing executed recreation or rendered gallery layout, preserved from author accepted third package",
+      "width": 1644,
+      "height": 957,
+      "treatment": "amy-archive-recreation-accepted-v3"
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/episode-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "72776590fecddc7e34299af86a8679d6d20d28f878963cb77eadd35199750f87",
+      "source": "Amy V. Cooper photographic archive / Chloe Starr accepted revision 3",
+      "reviewed": "2026-12-14",
+      "method": "Existing executed recreation or rendered gallery layout, preserved from author accepted third package",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/bamboo.png": {
+      "kind": "ai_photo",
+      "sha256": "101f381508609dcbe00a0c5a41b8e85ad58bd899a7183d50dcb92aee34c000e3",
+      "source": "Amy V. Cooper photographic archive / Chloe Starr accepted revision 3",
+      "reviewed": "2026-12-14",
+      "method": "Existing executed recreation or rendered gallery layout, preserved from author accepted third package",
+      "width": 1424,
+      "height": 1104,
+      "treatment": "amy-archive-recreation-accepted-v3"
     }
   }
 }
