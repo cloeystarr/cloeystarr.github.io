@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "katy-shayne-kept-the-strange-part",
     "amy-v-cooper-keeps-changing-the-picture",
     "i-am-filled-with-light",
     "starting-pushs-over-the-holidays",
@@ -2666,6 +2667,96 @@
       "width": 1424,
       "height": 1104,
       "treatment": "amy-archive-recreation-accepted-v3"
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/skates.jpg": {
+      "kind": "quoted_source",
+      "sha256": "c19eedd84b209d9e0993d9792a7b4b692d8db5aca107e1c04650d665c353ea82",
+      "source": "Katy Shayne / Shayne Stroud, recovered two-image skate spread",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 838,
+      "height": 550
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/bicycle.jpg": {
+      "kind": "quoted_source",
+      "sha256": "00baefe4b0b3502b3761a1ed8d49db2334ac7e529d35f0cf4799fe8e1db78d01",
+      "source": "Katy Shayne, original bicycle mixed-media work",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 687,
+      "height": 859
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/feature.jpg": {
+      "kind": "quoted_source",
+      "sha256": "775812798bb6c05a97daca930dd74ac57f6705709c0aa40040cef5afb5a420dd",
+      "source": "So Many Nothings by Shayne Stroud, SOME Magazine page 012",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 800,
+      "height": 522
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/coffee.jpg": {
+      "kind": "quoted_source",
+      "sha256": "82347473bdf24fa44601d629d14986cb38f0c12772ed22ff006c352a425fb8e0",
+      "source": "Katy Shayne, December 2012 cup photograph",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 750,
+      "height": 1192
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/flowers-2017.jpg": {
+      "kind": "quoted_source",
+      "sha256": "05e18be1cb0cf7f25d7ccefd7d4150d11da90eecfe2732f2bf8a2a349e0d8eed",
+      "source": "https://www.kaltblut-magazine.com/an-interview-with-katy-shayne/",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 690,
+      "height": 1036
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/chet-lo-2022.webp": {
+      "kind": "quoted_source",
+      "sha256": "2d7797489420de5cfa5626ac82887bc2bc4aa5832524f606e87c121482080cf5",
+      "source": "https://www.hlorenzo.com/pages/features-archive-2022",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 2400,
+      "height": 1500
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/flower.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b4c509dfb564394ef0cf321ce2b7b336aaf167ecabbbf302cbcaaab2784c1dc6",
+      "source": "https://www.hlorenzo.com/pages/the-expressive-lines",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 3000,
+      "height": 1989
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/bust-01.jpg": {
+      "kind": "quoted_source",
+      "sha256": "791e507517aebf72e0eab28b998a431c7295a6af2716037c5f88ad223321264d",
+      "source": "https://www.hlorenzo.com/pages/stephenjones_infocus",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 1600,
+      "height": 2400
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/bust-02.jpg": {
+      "kind": "quoted_source",
+      "sha256": "02e825f55873c913b1be4e1b48649dd01fb7dadc2eae0b1e137a289d5e7850a3",
+      "source": "https://www.hlorenzo.com/pages/stephenjones_infocus",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 1600,
+      "height": 2400
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "f613c18dc8e4ae7e72dd6314c61f3d8c61ca727c61f897d2b5d799dc05bfb305",
+      "source": "Original distribution layout quoting Katy Shayne’s 2017 KALTBLUT artwork with attached credit",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "width": 1280,
+      "height": 720
     }
   }
 }
