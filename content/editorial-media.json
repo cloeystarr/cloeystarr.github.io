@@ -2766,6 +2766,15 @@
       "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
       "width": 1280,
       "height": 720
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/chet-lo-2022.png": {
+      "kind": "quoted_source",
+      "sha256": "c84d725506c4cd2dd6434877e8f8798d642223d8f846ff4948e0abaac2dba16f",
+      "source": "https://www.hlorenzo.com/pages/features-archive-2022",
+      "reviewed": "2026-12-14",
+      "method": "Lossless PNG container export for Medium compatibility; decoded source pixels verified identical to reviewed WebP. Original composition and credits retained.",
+      "width": 2400,
+      "height": 1500
     }
   }
 }
