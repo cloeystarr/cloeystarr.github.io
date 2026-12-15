@@ -3061,13 +3061,17 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-portrait.webp": {
       "kind": "quoted_source",
       "sha256": "d3f5468abe988f38a6b2575e83f309e07cc543c297eb95f8e77a5afe4e202916",
-      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "width": 2500,
+      "height": 2000,
       "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/typewriter.jpg": {
       "kind": "quoted_source",
       "sha256": "bf03a0df6ecac1159d01e84a618764efa2da6586d82c3b3ae7dbf6f8336a3d2c",
-      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "width": 2400,
+      "height": 1600,
       "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/financial-headshot.webp": {
@@ -3080,7 +3084,9 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/champagne-headshot.webp": {
       "kind": "quoted_source",
       "sha256": "eae040ec718484d98dfd0b1fe27d33bb0be319e68b530ed04bd4819ea1fb3f88",
-      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "width": 750,
+      "height": 600,
       "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/film-development.jpg": {
@@ -3156,19 +3162,25 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-01.jpg": {
       "kind": "quoted_source",
       "sha256": "877f89a53872f16c52c67cdaebc4c72dce8218b016f7c63e8b4ebb3489f91911",
-      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "width": 771,
+      "height": 771,
       "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-02.jpg": {
       "kind": "quoted_source",
       "sha256": "f7f9512dbffd9e17af717918410bf83b84c65dda8eb400499fa21c2db656ace5",
-      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "width": 1080,
+      "height": 1080,
       "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-branstetter-podcast-cover-v2.jpg": {
       "kind": "quoted_source",
       "sha256": "e0e1a2709fae65983237e776d41ed1bf1b2808d5dfb13b10d683f7f22d27a4dd",
-      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "width": 1280,
+      "height": 720,
       "revision": 2
     }
   }
