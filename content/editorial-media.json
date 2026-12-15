@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "cathy-sunu-and-the-300-pound-fashion-shoot",
     "tiffany-stewart-underground-runway",
     "tara-swan-and-the-red-bathtub",
     "cody-hamilton-and-the-240-glue-sticks",
@@ -3003,6 +3004,55 @@
       "kind": "quoted_source",
       "sha256": "1dbdb27a9f0a38aae62c9320062660e52d70b3983cce72cf5eb1744e6a2e10d9",
       "source": "Episode title and source-work frame; credits retained in the visual episode.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/snow-bunny-pink.jpg": {
+      "kind": "quoted_source",
+      "sha256": "afc7eac09f8a9616ea1a4de067bf254d1a924a86529efa0ca0250044fd27c65e",
+      "source": "https://www.cathysunu.com/",
+      "width": 1000,
+      "height": 1500
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/crown-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b5662fa5a0d638e2077647894a63d8322d7fa3bd50ddc8ac05f632c00302a584",
+      "source": "Original portrait matched to Chloe’s supplied image; October11,2012 camera date, matched shoot and gallery-delivery correspondence. Exact photographer credit provisional, as stated in article.",
+      "width": 3861,
+      "height": 2574
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-portrait.png": {
+      "kind": "quoted_source",
+      "sha256": "25f6f3cb027b6a62f49571848209a3dd383622dde59319aff963d05b14733fee",
+      "source": "https://www.cathysunu.com/bio/",
+      "width": 1000,
+      "height": 1252
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/mclaren-paper.jpg": {
+      "kind": "quoted_source",
+      "sha256": "82a9df6bde441f64d490e0d84a16c9ea4e9409a463d1dedd22bf8d429092cff0",
+      "source": "https://www.cathysunu.com/",
+      "width": 1000,
+      "height": 1429
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/her-new-tribe.jpg": {
+      "kind": "quoted_source",
+      "sha256": "2ee21dde2c65fe914d0cf6ff9f4c652af23ee986daef266a1991d2846b2b20ac",
+      "source": "https://www.cathysunu.com/",
+      "width": 1000,
+      "height": 667
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/snow-bunny-stair.jpg": {
+      "kind": "quoted_source",
+      "sha256": "a0fb9413ae1170c9f8fa8c3cf5342e40c92b5cef87376324967aeea691d10eab",
+      "source": "https://www.cathysunu.com/",
+      "width": 1000,
+      "height": 1250
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-sunu-podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "340569a23afa8baf17262381dacd907f3eb81f8b9ee4cb6e4c43190d34be9dfb",
+      "source": "Episode source-work frame; credits retained in the visual episode.",
       "width": 1280,
       "height": 720
     }
