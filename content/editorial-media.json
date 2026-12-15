@@ -3,6 +3,8 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "eric-morales-kept-the-weeds-in-the-picture",
+    "steven-branstetter-had-notes-on-my-clothes",
     "cathy-sunu-and-the-300-pound-fashion-shoot",
     "tiffany-stewart-underground-runway",
     "tara-swan-and-the-red-bathtub",
@@ -3053,6 +3055,125 @@
       "kind": "quoted_source",
       "sha256": "340569a23afa8baf17262381dacd907f3eb81f8b9ee4cb6e4c43190d34be9dfb",
       "source": "Episode source-work frame; credits retained in the visual episode.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/green-chair.jpg": {
+      "kind": "quoted_source",
+      "sha256": "4dfbcd03d92fc87e219e4d5408a94d2ca288f52bcd9e595c45494c65cc691b3f",
+      "source": "July3,2024 camera date; matched TwinPeaks correspondence and Chloe’s direct identification of Steven shoots.",
+      "width": 2400,
+      "height": 1600
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-portrait.webp": {
+      "kind": "quoted_source",
+      "sha256": "d3f5468abe988f38a6b2575e83f309e07cc543c297eb95f8e77a5afe4e202916",
+      "source": "https://www.stevenbstudios.com/",
+      "width": 2500,
+      "height": 2000
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/typewriter.jpg": {
+      "kind": "quoted_source",
+      "sha256": "bf03a0df6ecac1159d01e84a618764efa2da6586d82c3b3ae7dbf6f8336a3d2c",
+      "source": "July3,2024 camera date; same matched set.",
+      "width": 2400,
+      "height": 1600
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/chandelier.jpg": {
+      "kind": "quoted_source",
+      "sha256": "e148117674b97782a1ca1930acddcece38767b67a1762bd91b6ea3b649ad487e",
+      "source": "July3,2024 camera date; same matched set.",
+      "width": 2400,
+      "height": 1600
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/financial-headshot.webp": {
+      "kind": "quoted_source",
+      "sha256": "09bf7734298cf0948ce9f69501dbf312a1dedc7e07a1ec9fbad7f6e2a6f16338",
+      "source": "https://www.stevenbstudios.com/",
+      "width": 750,
+      "height": 600
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/champagne-headshot.webp": {
+      "kind": "quoted_source",
+      "sha256": "eae040ec718484d98dfd0b1fe27d33bb0be319e68b530ed04bd4819ea1fb3f88",
+      "source": "https://www.stevenbstudios.com/",
+      "width": 750,
+      "height": 600
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/film-development.jpg": {
+      "kind": "quoted_source",
+      "sha256": "4a399928976bf07360f3bcd9f3d5716e0e2ecf654af495b8dab2dedb55325c08",
+      "source": "Editorial source card from credited source or episode still.",
+      "width": 1600,
+      "height": 900
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/blue-sofa.jpg": {
+      "kind": "quoted_source",
+      "sha256": "f2e06155e3e364a468d4e75a501be2a27fb1d13dc487f89a7bc1cd40f3fa8036",
+      "source": "July3,2024 camera date; same matched set.",
+      "width": 2400,
+      "height": 1600
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-branstetter-podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "cdec7ac4ab708dabce846adcdc6816845c2c6bc716e4f7c33198e031b1fc55f4",
+      "source": "Editorial source card from credited source or episode still.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/dawn-studio.jpg": {
+      "kind": "quoted_source",
+      "sha256": "5d491d47cd00408d910eaecaa1b8875dc57365d7639619d32a061a994445e983",
+      "source": "https://www.ericmorales.com/dawn-okoro",
+      "width": 2000,
+      "height": 1335
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/dawn-painting.jpg": {
+      "kind": "quoted_source",
+      "sha256": "5e88c1dd6b2deaf1a109533286b943e1b2a4caa1b0ca45781464b408b63530f8",
+      "source": "https://www.ericmorales.com/dawn-okoro",
+      "width": 1335,
+      "height": 2000
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/chloe-patio.jpg": {
+      "kind": "quoted_source",
+      "sha256": "9963ec8d18192ab6bbadb923b2e93f80863ab5f44721586dc1fe4505cac7f19a",
+      "source": "Original photograph by Eric Morales; model Chloe Starr. May27,2013 original photo delivery.",
+      "width": 900,
+      "height": 599
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/chloe-window.jpg": {
+      "kind": "quoted_source",
+      "sha256": "aea8dadb66d1d4a8b19be62361187f945e8b23e716b54d6f051e18a9f1307297",
+      "source": "Original photograph by Eric Morales; model Chloe Starr. May27,2013 original photo delivery.",
+      "width": 599,
+      "height": 900
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/chloe-hat.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b22a7d0795047a0a39fd0b368f02c1adb0fafd21f61905e86d0d634a89f24d80",
+      "source": "Original photograph by Eric Morales; model Chloe Starr. May27,2013 original photo delivery.",
+      "width": 599,
+      "height": 900
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/dazed-style.jpg": {
+      "kind": "quoted_source",
+      "sha256": "39366f3ccf245b8f9c69224a8d795d5282c63681ef967512365f085c249b2467",
+      "source": "https://www.ericmorales.com/dazedandconfused",
+      "width": 1919,
+      "height": 2500
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/chelsea-movement.jpg": {
+      "kind": "quoted_source",
+      "sha256": "991681e25d14e8dd8fa13ed66baa4916fbc1aac58844e3fdaa467d6723a235f5",
+      "source": "https://www.ericmorales.com/chelsea-pribble",
+      "width": 1498,
+      "height": 2000
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/eric-morales-podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d2b87ac0475f25346d892c0c4a40119ea6823f4a14b019917323f354a7450f34",
+      "source": "Editorial source card from credited source or episode still.",
       "width": 1280,
       "height": 720
     }
