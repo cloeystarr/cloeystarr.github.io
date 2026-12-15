@@ -3058,33 +3058,17 @@
       "width": 1280,
       "height": 720
     },
-    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/green-chair.jpg": {
-      "kind": "quoted_source",
-      "sha256": "4dfbcd03d92fc87e219e4d5408a94d2ca288f52bcd9e595c45494c65cc691b3f",
-      "source": "July3,2024 camera date; matched TwinPeaks correspondence and Chloe’s direct identification of Steven shoots.",
-      "width": 2400,
-      "height": 1600
-    },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-portrait.webp": {
       "kind": "quoted_source",
       "sha256": "d3f5468abe988f38a6b2575e83f309e07cc543c297eb95f8e77a5afe4e202916",
-      "source": "https://www.stevenbstudios.com/",
-      "width": 2500,
-      "height": 2000
+      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/typewriter.jpg": {
       "kind": "quoted_source",
       "sha256": "bf03a0df6ecac1159d01e84a618764efa2da6586d82c3b3ae7dbf6f8336a3d2c",
-      "source": "July3,2024 camera date; same matched set.",
-      "width": 2400,
-      "height": 1600
-    },
-    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/chandelier.jpg": {
-      "kind": "quoted_source",
-      "sha256": "e148117674b97782a1ca1930acddcece38767b67a1762bd91b6ea3b649ad487e",
-      "source": "July3,2024 camera date; same matched set.",
-      "width": 2400,
-      "height": 1600
+      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/financial-headshot.webp": {
       "kind": "quoted_source",
@@ -3096,9 +3080,8 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/champagne-headshot.webp": {
       "kind": "quoted_source",
       "sha256": "eae040ec718484d98dfd0b1fe27d33bb0be319e68b530ed04bd4819ea1fb3f88",
-      "source": "https://www.stevenbstudios.com/",
-      "width": 750,
-      "height": 600
+      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "revision": 2
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/film-development.jpg": {
       "kind": "quoted_source",
@@ -3106,13 +3089,6 @@
       "source": "Editorial source card from credited source or episode still.",
       "width": 1600,
       "height": 900
-    },
-    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/blue-sofa.jpg": {
-      "kind": "quoted_source",
-      "sha256": "f2e06155e3e364a468d4e75a501be2a27fb1d13dc487f89a7bc1cd40f3fa8036",
-      "source": "July3,2024 camera date; same matched set.",
-      "width": 2400,
-      "height": 1600
     },
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-branstetter-podcast-cover.jpg": {
       "kind": "quoted_source",
@@ -3176,6 +3152,24 @@
       "source": "Editorial source card from credited source or episode still.",
       "width": 1280,
       "height": 720
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-01.jpg": {
+      "kind": "quoted_source",
+      "sha256": "877f89a53872f16c52c67cdaebc4c72dce8218b016f7c63e8b4ebb3489f91911",
+      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "revision": 2
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-02.jpg": {
+      "kind": "quoted_source",
+      "sha256": "f7f9512dbffd9e17af717918410bf83b84c65dda8eb400499fa21c2db656ace5",
+      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "revision": 2
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-branstetter-podcast-cover-v2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "e0e1a2709fae65983237e776d41ed1bf1b2808d5dfb13b10d683f7f22d27a4dd",
+      "source": "Source archive, original captions and public photographer site; provenance recorded privately in the approved revision2.",
+      "revision": 2
     }
   }
 }
