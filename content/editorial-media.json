@@ -3,6 +3,8 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "tiffany-stewart-underground-runway",
+    "tara-swan-and-the-red-bathtub",
     "cody-hamilton-and-the-240-glue-sticks",
     "katy-shayne-kept-the-strange-part",
     "amy-v-cooper-keeps-changing-the-picture",
@@ -2882,6 +2884,125 @@
       "source": "Reviewed episode cover quoting Cody Hamilton’s French Press photograph, with on-screen credit.",
       "reviewed": "2026-12-14",
       "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-red-bathtub.jpg": {
+      "kind": "quoted_source",
+      "sha256": "80a7ab500786eb117c29c09eb7d74c30c0ecb456bf5defe85ebfb36a86197384",
+      "source": "Preserved artist photograph captioned by Chloe with Tara Swan / Dream Capture Images; original composition discussed in this article.",
+      "width": 1080,
+      "height": 735
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-oakland-seated.jpg": {
+      "kind": "quoted_source",
+      "sha256": "31bac77f381ab76152ce086f7e37a7f9ae67e0c938d183610f41ecbcf5789146",
+      "source": "Preserved artist photograph captioned by Chloe with Tara Swan / Dream Capture Images; original composition discussed in this article.",
+      "width": 1080,
+      "height": 1312
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-bath-portrait.jpg": {
+      "kind": "quoted_source",
+      "sha256": "dd14ff59053fc8f5b458bbee906ae222325a8fc9dbb2ef9645e92905acea398a",
+      "source": "Preserved artist photograph captioned by Chloe with Tara Swan / Dream Capture Images; original composition discussed in this article.",
+      "width": 1080,
+      "height": 1080
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-interior-portrait.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b336beaed7eaca40928761866cbad7d3044dce6a4cb4cf5e38a2cebeea3d6cc8",
+      "source": "Preserved artist photograph captioned by Chloe with Tara Swan / Dream Capture Images; original composition discussed in this article.",
+      "width": 1080,
+      "height": 779
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-woodland-dress.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ae1706bedc056dffebb1af4a1b844f9438090950b209a4426e63e7bae0558266",
+      "source": "Preserved artist photograph captioned by Chloe with Tara Swan / Dream Capture Images; original composition discussed in this article.",
+      "width": 1080,
+      "height": 1078
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-branches-portrait.jpg": {
+      "kind": "quoted_source",
+      "sha256": "9854d52d900ce1c53ba55b3d5a59aea9b543d22ff340f92d14ea5ce14ef77e43",
+      "source": "Preserved artist photograph captioned by Chloe with Tara Swan / Dream Capture Images; original composition discussed in this article.",
+      "width": 1080,
+      "height": 1080
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-out-of-a-dream.jpg": {
+      "kind": "quoted_source",
+      "sha256": "207209e91f2995315cbd4bef9075d1c72fd676ebdb4955041acb8a5a6827d2c5",
+      "source": "https://www.instagram.com/p/B4f0SGEH-DB/",
+      "width": 1080,
+      "height": 722
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-hail-the-queen.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ece0722a81f8edcf90520feb8a32a6b946f62514c183716b3e16749ef0cd7f6a",
+      "source": "https://www.modelmayhem.com/portfolio/pic/46058197",
+      "width": 800,
+      "height": 1194
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-swan-podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "58562c3fabfa381e1c2c0688409d87c1897f83b8438707d572074c4640cb2929",
+      "source": "Episode title and source-work frame; credits retained in the visual episode.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-C.jpg": {
+      "kind": "quoted_source",
+      "sha256": "429a152c6392f03e1acaed7914f7d193ce616388da0e94c154351c6ee1a2aaac",
+      "source": "Photo delivered to Chloe in2018 by stylist/creative director Tiffany Stewart; individual photographer unverified; original composition discussed in this article.",
+      "width": 1289,
+      "height": 1800
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-dark-feathers.jpg": {
+      "kind": "quoted_source",
+      "sha256": "984892fd291fbd9f8a35bc34a5d30d1609788f70f445852c507dc1e4cbd4f78a",
+      "source": "https://www.modelmayhem.com/portfolio/pic/24361794",
+      "width": 531,
+      "height": 800
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/ugrw-spring-2014.png": {
+      "kind": "quoted_source",
+      "sha256": "57f0947b37ff6323a8f53ada22f0d0a99f0771aab59e1afd70ac06ed56e573b6",
+      "source": "https://undergroundrunway.weebly.com/ugrw-magazine/march-2014",
+      "width": 250,
+      "height": 354
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/ugrw-issue-3.png": {
+      "kind": "quoted_source",
+      "sha256": "02c9fd09fc33b037147c11c98d1176852209ae043d9bbba67c05400047c7ebec",
+      "source": "https://undergroundrunway.weebly.com/ugrw-magazine/3rd-issue",
+      "width": 314,
+      "height": 443
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-G.jpg": {
+      "kind": "quoted_source",
+      "sha256": "1ed266a68eb11bd043f3c3858d2c701e9941ea96e7593d34bd15140a1327ad86",
+      "source": "Photo delivered to Chloe in2018 by stylist/creative director Tiffany Stewart; individual photographer unverified; original composition discussed in this article.",
+      "width": 1201,
+      "height": 1800
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-2020.jpg": {
+      "kind": "quoted_source",
+      "sha256": "374efcb4dd98af59baae075f6187abf9a2003112a76a9735ebb24a1f8b1242d0",
+      "source": "https://www.modelmayhem.com/portfolio/pic/46206489",
+      "width": 800,
+      "height": 563
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-D.jpg": {
+      "kind": "quoted_source",
+      "sha256": "4e70f3caa760d22d77aced8a9759d27f9c670f1d7a31a30edc73c7f6a046550c",
+      "source": "Photo delivered to Chloe in2018 by stylist/creative director Tiffany Stewart; individual photographer unverified; original composition discussed in this article.",
+      "width": 1201,
+      "height": 1800
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-stewart-podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "1dbdb27a9f0a38aae62c9320062660e52d70b3983cce72cf5eb1744e6a2e10d9",
+      "source": "Episode title and source-work frame; credits retained in the visual episode.",
       "width": 1280,
       "height": 720
     }
