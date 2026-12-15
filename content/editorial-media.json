@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "cody-hamilton-and-the-240-glue-sticks",
     "katy-shayne-kept-the-strange-part",
     "amy-v-cooper-keeps-changing-the-picture",
     "i-am-filled-with-light",
@@ -2775,6 +2776,114 @@
       "method": "Lossless PNG container export for Medium compatibility; decoded source pixels verified identical to reviewed WebP. Original composition and credits retained.",
       "width": 2400,
       "height": 1500
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/french-press.jpg": {
+      "kind": "quoted_source",
+      "sha256": "a809e1836d1ed4bce70870706183adea6851877cc987ced803ede3cb91d8ac51",
+      "source": "https://cody-hamilton.com/projects/brew-methods",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 2450,
+      "height": 1635
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/hotel-seated.jpg": {
+      "kind": "quoted_source",
+      "sha256": "6a318897bec7289f25f10a835cf7ec33d6c51937da1892dfc14f77694fed83e8",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13897719",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 531,
+      "height": 354
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/hotel-standing.jpg": {
+      "kind": "quoted_source",
+      "sha256": "5c0aadffad02646476dcbf17cbd01d5c1dc8a67bd9402b3f78597f5754b01b04",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13897732",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 400,
+      "height": 600
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/relics-cube.jpg": {
+      "kind": "quoted_source",
+      "sha256": "16d0a282c36d98c0fe9fd87286e5017dc0c3b5264f470b33774f903d44935b64",
+      "source": "https://cody-hamilton.com/personal-work/relics",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 1925,
+      "height": 2450
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/relics-boombox.jpg": {
+      "kind": "quoted_source",
+      "sha256": "f2004c54bb01b0197ac824cb190d96c9ec11be7bead543db80a0eabf2c29a6b0",
+      "source": "https://cody-hamilton.com/personal-work/relics",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 1925,
+      "height": 2450
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/stache.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ae4648735c0fffbb674e8f112195e7cb4d44a9d27cde343d72269b6accaf281a",
+      "source": "https://cody-hamilton.com/personal-work/stache-de-creme",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 2450,
+      "height": 1635
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/bmw-rig.jpg": {
+      "kind": "quoted_source",
+      "sha256": "64e8fe6eaac573cfdde95fbda90c07f46459cb6cb4fda5e8375e7d5671fa82ac",
+      "source": "https://dtkaustin.com/bmw-i3-fashion-commercial-shoot/",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 2048,
+      "height": 1536
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/bmw.jpg": {
+      "kind": "quoted_source",
+      "sha256": "576d9782df5da32ee2e2a82e7873d6a14fd3b0b89857366b812c774ae4003799",
+      "source": "https://cody-hamilton.com/commercial-work/bmw-i3",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 2450,
+      "height": 1635
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/pine-0532.jpg": {
+      "kind": "quoted_source",
+      "sha256": "3a720f73ee72b7e2770275613449f376ee296987a548d168ef7e970b2e8dd2f8",
+      "source": "https://cody-hamilton.com/projects/pine-coffee-supply",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 2450,
+      "height": 1634
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/pipp-64.jpg": {
+      "kind": "quoted_source",
+      "sha256": "294a15d1cc397beabab2a1517dc626a47dc7c679b3acf8c59713b928b269cda4",
+      "source": "https://dailycoffeenews.com/2026/05/13/the-new-pipp-brewing-system-combines-spectacle-and-versatility/",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 1240,
+      "height": 698
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/cody-2026.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ba71b026c02a4e544c40080d7c877a1c639a17cf7e8ad05269602978293808ac",
+      "source": "https://dailycoffeenews.com/2026/05/13/the-new-pipp-brewing-system-combines-spectacle-and-versatility/",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 1240,
+      "height": 887
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ce387d288667a6815a6c0580afd6a281e978c8aa72ff8a36a0f0284aa75a609b",
+      "source": "Reviewed episode cover quoting Cody Hamilton’s French Press photograph, with on-screen credit.",
+      "reviewed": "2026-12-14",
+      "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
+      "width": 1280,
+      "height": 720
     }
   }
 }
