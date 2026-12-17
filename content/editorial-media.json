@@ -62,7 +62,8 @@
     "waffles-before-the-week",
     "i-wanted-to-make-it",
     "i-want-my-world-to-answer-back",
-    "my-stylist-is-a-file"
+    "my-stylist-is-a-file",
+    "marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda"
   ],
   "assets": {
     "/assets/editorial/box-episode03/episode-poster.webp": {
@@ -3182,6 +3183,48 @@
       "width": 1280,
       "height": 720,
       "revision": 2
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/green-hornet-poster.jpg": {
+      "kind": "quoted_source",
+      "sha256": "64e9c9c5342fbbf1aa4e96b605132701750f9443c9034e692f503717e907a0e6",
+      "source": "https://posteritati.com/poster/56818/the-green-hornet-original-1974-us-one-sheet-movie-poster",
+      "width": 960,
+      "height": 1450
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/songville.jpg": {
+      "kind": "quoted_source",
+      "sha256": "181b94c20b4e1d251efc8bc3315c6de70f7b192f3a740c9401e2edbdde707a40",
+      "source": "https://music.apple.com/us/album/songville/270759296",
+      "width": 600,
+      "height": 600
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/hidden-symphonies.jpg": {
+      "kind": "quoted_source",
+      "sha256": "01047d5ca7e42bbe7a005af58af866f277a0cf79332c87947212c399cb7bdd44",
+      "source": "https://music.apple.com/us/album/hidden-symphonies/414075304",
+      "width": 600,
+      "height": 600
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/wanda-still.jpg": {
+      "kind": "quoted_source",
+      "sha256": "bb841cc23d989e4d789636376dcf9de263240641fcc1e00f05468e911ea66e70",
+      "source": "https://cinema.ucla.edu/events/wanda-2017-02-24/",
+      "width": 2560,
+      "height": 1442
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/marcaso-page-4.jpg": {
+      "kind": "quoted_source",
+      "sha256": "775a746aa2266bb917d2f63e2df0448ec7c988973ac3d96aa7ed5aae4ff7b0c1",
+      "source": "Image signed Marcaso, sent by Marco in March2021; archive reproduction approved within spotlight release.",
+      "width": 1700,
+      "height": 2200
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/marco-joachim-podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "e4c269ef90adaf490f4eedb38053a4d06fa5810a6851ca2ee5e1cfc701c8d3f8",
+      "source": "Podcast cover from reviewed episode.",
+      "width": 1280,
+      "height": 720
     }
   }
 }
