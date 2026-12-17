@@ -1,0 +1,30 @@
+/* Mobile picture edit, December 17, 2026. Preserve source compositions and desktop layouts. */
+@media(max-width:760px){
+  main figure img, .personal-story figure img, .work-image img,
+  .youtube-facade img, .film-cover img, .complete-film button img {
+    max-width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--mobile-photo-ratio,auto)!important;object-fit:contain!important;
+  }
+  .youtube-facade:has(>img), .film-cover:has(>img) {height:auto!important;min-height:0!important;aspect-ratio:auto!important;}
+  .instagram-media {min-width:0!important;max-width:100%!important;width:100%!important;}
+  main h1, main h2, main h3, header h1, main p, main a {overflow-wrap:anywhere;}
+  main figure, main figure>a, .film-stage, .source-work {min-width:0;max-width:100%;}
+  main figcaption, header figcaption {font-size:17px!important;line-height:1.55!important;overflow-wrap:anywhere;text-align:left;}
+  .human-pair, .diptych, .venue-grid, .cut-frames, .film-essay .cut-frames,
+  .interlude-frames, .encounter-frames {grid-template-columns:minmax(0,1fr)!important;gap:24px!important;}
+  .human-pair img {width:100%!important;height:auto!important;}
+  .encounter-frames a:last-child {grid-column:auto!important;max-width:100%!important;width:100%;margin:0!important;}
+  .encounter-frames img[src$="klombo-poster.webp"] {width:124px;max-width:100%;margin:0 auto;}
+  [data-mobile-story="star-thief"] .pair>div,
+  [data-mobile-story="star-thief"] .films {grid-template-columns:minmax(0,1fr)!important;gap:24px!important;}
+  [data-mobile-story="star-thief"] .pair img {aspect-ratio:auto!important;}
+  [data-mobile-story="star-thief"] .shots img {max-height:57svh!important;}
+  [data-mobile-story="jonyrose-had-plans"] .sequence,
+  [data-mobile-story="jonyrose-had-plans"] .reference-originals,
+  [data-mobile-story="cathy-sunu-and-the-300-pound-fashion-shoot"] .look-reference .originals {grid-template-columns:minmax(0,1fr)!important;gap:24px!important;}
+  /* This intimate archive thumbnail is intentionally not enlarged. */
+  [data-mobile-story="cathy-sunu-and-the-300-pound-fashion-shoot"] .look-reference img[src*="cathy-cardigan-original"] {max-width:173px!important;margin-left:auto;margin-right:auto;}
+  [data-mobile-story="david-pang-after-the-photograph"] .source-work img[src$="wildfire-card.png"] {width:100%;max-width:379px;height:auto!important;margin:0 auto;}
+  [data-mobile-story="steven-branstetter-had-notes-on-my-clothes"] main>figure {margin-left:20px;margin-right:20px;}
+  [data-mobile-story="steven-branstetter-had-notes-on-my-clothes"] main>figure img {width:100%;}
+  [data-mobile-story="what-is-an-old-photograph-worth-now"] .comparison img {height:auto!important;aspect-ratio:auto!important;}
+}
