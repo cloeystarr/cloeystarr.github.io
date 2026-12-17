@@ -3413,6 +3413,30 @@
       "review_date": "2026-12-17",
       "author_release_approval": "2026-12-17",
       "method": "Author-approved front preserved in graphic assembly; profile/rear interpretations from original photographic identity anchors and shoot styling references. Full sheet approved by Chloe."
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-lace-character-sheet-v3.png": {
+      "kind": "ai_photo",
+      "source": "https://www.stevenbstudios.com/",
+      "sha256": "343a59f15edf939607e2a2465eed1a4195263c4c65952a533d0b25cb05a3e510",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "steven-lace-character-reference-v3",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact author-approved front preserved in graphic assembly; original photographic identity anchors and original shoot styling references; profiles/rear interpreted and complete sheet approved by Chloe."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-silver-character-sheet-v3.png": {
+      "kind": "ai_photo",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13735913",
+      "sha256": "41a4a60aa35459ad8a3cdb20e9d47e33cb110434b5f62c5f83597169f41556f0",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "jonyrose-silver-character-reference-v3",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact author-approved front preserved in graphic assembly; original photographic identity anchors and original shoot styling references; profiles/rear interpreted and complete sheet approved by Chloe."
     }
   }
 }
