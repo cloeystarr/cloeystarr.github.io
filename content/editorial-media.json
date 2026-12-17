@@ -3389,6 +3389,30 @@
       "review_date": "2026-12-17",
       "author_release_approval": "2026-12-17",
       "method": "Exact reviewed front preserved in graphic assembly; new profile/rear interpretations from original photographic anchors, accepted by Chloe. Natural portrait references Taschka Turnquist."
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/katy-character-sheet-v2.png": {
+      "kind": "ai_photo",
+      "source": "https://katyshayne.com/About",
+      "sha256": "ad030e50ba1b8635d1b482870690eecf11c1d6cf904b6dcf875e696c34b7fa29",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "katy-character-reference-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Author-approved front preserved in graphic assembly; profile/rear interpretations from original photographic identity anchors and shoot styling references. Full sheet approved by Chloe."
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-character-sheet-v2.png": {
+      "kind": "ai_photo",
+      "source": "https://www.instagram.com/dreamcaptureimgs/",
+      "sha256": "87c7fb1c5f40855e16ec89be63984415a0f9da2c26fd5c52f8149c7833005f30",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "tara-character-reference-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Author-approved front preserved in graphic assembly; profile/rear interpretations from original photographic identity anchors and shoot styling references. Full sheet approved by Chloe."
     }
   }
 }
