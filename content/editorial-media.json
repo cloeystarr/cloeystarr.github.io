@@ -3029,23 +3029,29 @@
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-portrait.png": {
       "kind": "quoted_source",
       "sha256": "25f6f3cb027b6a62f49571848209a3dd383622dde59319aff963d05b14733fee",
-      "source": "https://www.cathysunu.com/bio/",
       "width": 1000,
-      "height": 1252
+      "height": 1252,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/mclaren-paper.jpg": {
       "kind": "quoted_source",
       "sha256": "82a9df6bde441f64d490e0d84a16c9ea4e9409a463d1dedd22bf8d429092cff0",
-      "source": "https://www.cathysunu.com/",
       "width": 1000,
-      "height": 1429
+      "height": 1429,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/her-new-tribe.jpg": {
       "kind": "quoted_source",
       "sha256": "2ee21dde2c65fe914d0cf6ff9f4c652af23ee986daef266a1991d2846b2b20ac",
-      "source": "https://www.cathysunu.com/",
       "width": 1000,
-      "height": 667
+      "height": 667,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/snow-bunny-stair.jpg": {
       "kind": "quoted_source",
@@ -3449,6 +3455,351 @@
       "review_date": "2026-12-17",
       "author_release_approval": "2026-12-17",
       "method": "Author-approved front preserved unchanged in assembly; sole original face anchor DTP_7581; generated profiles and rear; complete sheet approved by Chloe."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-black-lace-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b54b0b69bd27de68fde926dc883edae17a37345798114380ab86f1c6f4aabad6",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-black-lace-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "3964d8f7f6d369d4da675df82f0e2471a4b3c2a0e121ab5d167d209f3d8b52a7",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-black-lace-sheet-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "ac353a42e5fa53f46255f45d7f7b8ce02b43828959258d0dadc6180926ec1c01",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-black-lace-sheet-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cardigan-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "14b9835e2b886def75dde9599fbf6cee86de1651bc239d47028dfea6dd60a6e0",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cardigan-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "825522227751b5c5d47845dab26f00313d7384b8c9459ac75369a274d8a29bce",
+      "width": 3682,
+      "height": 2455,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cardigan-sheet-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "e5b36709daed185ce7f4035c2ec86afb11fefdbe05ba8beeaba9dd3755ce196e",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-cardigan-sheet-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-colorblock-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "da03312452155f70b3734404b6d11581ea2cce374f2e27b87ccbef1287a8fe26",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-colorblock-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "20aeb247cb0a40ee0c57e94fe28c387277f78ea787578689cd288a27e64c6bb2",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-colorblock-sheet-v2.png": {
+      "kind": "ai_photo",
+      "sha256": "57b62437094f45bd13bed779c53571efdc3b90ef0c327144cb2031b81cf70856",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-colorblock-sheet-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-conversation-cover.jpg": {
+      "kind": "quoted_source",
+      "sha256": "e79183af45263bdbf46762be4df1f7ad6c4d6faf6cd947988ff595939f01b4d0",
+      "width": 1280,
+      "height": 720,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cream-night-front-v2.png": {
+      "kind": "ai_photo",
+      "sha256": "9575e557cf6b69b5d3fb5b52cfd41c1041d776a0f285ea0dc410d2b2cc797705",
+      "width": 1024,
+      "height": 1536,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-cream-night-front-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cream-night-repair-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "53ffda3c5f033a20d697a58aad68e17a716c9e688a45502922a0e70584a222d0",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cream-night-repair-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "7a17470461d431ea8850284259f3c2ce3c2d4b73ee107598dd186a0c1e762048",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cream-night-repair-original-3.jpg": {
+      "kind": "quoted_source",
+      "sha256": "319e342bd9819b6c5394d05d5df3f04c087ff73d726b95e8f9fd150ba5a5d4b5",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-garage-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "55760cfb3b7491bc1838c6dee4838bf48cd74e3cb729deb5282e63a420107238",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-garage-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "8d6fb49f23e71fe9dde644f903e9d9c76d439811b1b6b958d76df721de50d62b",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-garage-sheet-v2.png": {
+      "kind": "ai_photo",
+      "sha256": "3b99f8690fc858b5d668f21b5ca6f6dc9ae701d26c1fe2cf971cd91225e48c62",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-garage-sheet-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-metallic-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "825522227751b5c5d47845dab26f00313d7384b8c9459ac75369a274d8a29bce",
+      "width": 3682,
+      "height": 2455,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-metallic-sheet-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "609e6ffd70a1663233e85b28d3c2280856bef951273bbcf8ea4d507b322e420d",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-metallic-sheet-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-rose-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "634bbba3c2691870e2b0cce0ed521cec76191dc5e263c5a0902a2b2c2836c6a8",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-rose-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d97b77eaddf5f4b673015dd79a4d2b93163162aa6731a43707b5d93735e4d07c",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-rose-original-3.jpg": {
+      "kind": "quoted_source",
+      "sha256": "039dda6994b775045017e2015f1ae7f356b950bb4fa3c19cd4b076983bd504e2",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-rose-sheet-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "cf4c23f23bb60de64d29cfd76fe278b12e6c16b2b96653411efe3f4f96966247",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-rose-sheet-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-sf-editorial-v2.png": {
+      "kind": "ai_photo",
+      "sha256": "39377819c37633d5b968cb8b0ae54edb6194c8ed079ca6693a2b401bcf94df8c",
+      "width": 1024,
+      "height": 1536,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-sf-editorial-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-tall-hat-repair-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "553ce4bbd6b97a468f0aaa74629adcfee1277d09dc1b7d62f146f7fddd89d6b4",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-tall-hat-repair-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d27c421f7cad1423874f25096d328113c01781911b06a141a8dc25a3bf1d25ea",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-tall-hat-repair-original-3.jpg": {
+      "kind": "quoted_source",
+      "sha256": "10588a5fe2655cf2f23927e6689a3306416ce3db5c85d9af84ec225304499460",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-tall-hat-sheet-v2.png": {
+      "kind": "ai_photo",
+      "sha256": "c260ece5120f99a65dcf033dddc94737de6be39e79c47f7eae015375ac5137be",
+      "width": 1218,
+      "height": 1292,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-cathy-tall-hat-sheet-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/crown-four-view-v2.png": {
+      "kind": "ai_photo",
+      "sha256": "d5d846c76c6350f6aad729f900d11811454cd914ce2590fa30c9d5502f9f4f4a",
+      "width": 1254,
+      "height": 1254,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "treatment": "cathy-approved-crown-four-view-v2",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Original photographic identity/styling references; selected revised candidate approved in whole article and episode review. No rejected variants used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/november-metallic.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b8ace0309a8362d03d7e861e6229ad86cae2fb7e1f04fc1ba30a0c746ea7a5c4",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/november-rose-detail.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d97b77eaddf5f4b673015dd79a4d2b93163162aa6731a43707b5d93735e4d07c",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/november-rose-portrait.jpg": {
+      "kind": "quoted_source",
+      "sha256": "634bbba3c2691870e2b0cce0ed521cec76191dc5e263c5a0902a2b2c2836c6a8",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/november-rose.jpg": {
+      "kind": "quoted_source",
+      "sha256": "8c4c61646e33b1a788ff342b4149d1d67060b503fea2bb1faf614c9810ff0095",
+      "width": 3861,
+      "height": 2574,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/november-tall-hat.jpg": {
+      "kind": "quoted_source",
+      "sha256": "553ce4bbd6b97a468f0aaa74629adcfee1277d09dc1b7d62f146f7fddd89d6b4",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/october-night.jpg": {
+      "kind": "quoted_source",
+      "sha256": "f053970bf80d8e2a1f0f4b7166107475fda2755436abc74286377d95881354a1",
+      "width": 2574,
+      "height": 3861,
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     }
   }
 }
