@@ -36,3 +36,5 @@
 @media(max-width:760px){.film-essay .cut-frames{grid-template-columns:1fr 1.15fr;gap:8px;align-items:center}.film-essay .cut-frames img{height:auto;max-height:none}}
 
 .finished-artwork,.personal-essay{display:block}.archive-heading{font-size:24px;margin-bottom:20px;color:var(--muted);letter-spacing:-.01em}.supporting-material{border-top:1px solid var(--line);padding-top:28px}.film-essay .finished-artwork .film#complete-film{margin-bottom:54px}
+
+@media(max-width:760px){.supporting-material .essay-idea-post{display:block;width:100%;margin-right:0!important}}
