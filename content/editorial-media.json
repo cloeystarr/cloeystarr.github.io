@@ -4388,6 +4388,18 @@
       "height": 720,
       "source": "Chloe Starr and Ancient Witch. Approved series portrait artwork and Star Thief editorial illustration. https://www.youtube.com/watch?v=ZDSXMv3DpqI",
       "author_release_approval": "2026-12-17"
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-02-editorial-v1.png": {
+      "kind": "ai_photo",
+      "source": "Earlier photographic portrait Steven Branstetter; model Chloe Starr. Exact author-accepted lace portrait treatment, unchanged.",
+      "sha256": "3eb3a6a1d7774da5c6a038774ffa4360dd394a8844a1182b02eacdf968daad25",
+      "width": 1254,
+      "height": 1254,
+      "treatment": "steven-lace-02-editorial-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Existing executed portrait treatment. No new generation, retouching or pixel changes."
     }
   }
 }

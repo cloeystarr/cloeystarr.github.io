@@ -1,0 +1,9 @@
+/* Portals cover composition, shared by lead, selected and archive cards.
+   Portraits use one full-width 4:5 frame and a deliberate focal point.
+   Artwork and landscape photographs retain their complete composition. */
+.portals .story-card[data-cover="portrait"] img{object-position:var(--cover-position,50% 0%)}
+@media(max-width:760px){
+ .portals .story-card,.portals .story-card a{min-width:0}
+ .portals .story-card img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center}
+ .portals .story-card[data-cover="portrait"] img{aspect-ratio:4/5;object-fit:cover;object-position:var(--cover-position,50% 0%)}
+}

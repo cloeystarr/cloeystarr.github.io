@@ -205,14 +205,20 @@ def index_kind(p):
  if category=='building in public':return 'Building in public'
  return 'Essay'
 def card(p,cl='',archive=False):
- image=p.get('image','');image=''if archive or image.endswith('.svg')else image
+ cover=p.get('index_cover',{})
+ image=p.get('image','');image=''if (archive and not cover.get('show_in_archive')) or image.endswith('.svg')else image
+ record=MEDIA.get(src(image),{})if image else{}
+ layout=cover.get('layout','portrait'if record.get('height',0)>record.get('width',0)*1.1 else'natural')
+ position=cover.get('position',[50,0]);position=' '.join(format(max(0,min(100,float(v))),'g')+'%'for v in position)
+ cover_attrs=' id="cover-'+E(p['id'])+'" data-cover="'+E(layout)+'" style="--cover-position:'+E(position)+'"'if image else''
  deck=p['deck']
  if p['id']=='memories-preproduction':deck='The original poem, an earlier cut, and the next decisions. Film in progress.'
  if p['id']=='content-can-be-liquid-too':deck='I went out for Halloween and came home wishing I’d filmed more. So I used AI to reconstruct and extend the night.'
  deck=p['deck'] if p.get('presentation')=='authored' else INDEX_DECKS.get(p['id'],deck)
- return '<article class="story-card '+cl+' work-'+E(p['id'])+'"><a href="/journal/'+p['id']+'/">'+(image_tag(image,p.get('alt',''),lazy=True)if image else'')+'<p class="eyebrow">'+E(index_kind(p))+' · <time datetime="'+E(p['iso'])+'">'+E(p['date'])+'</time></p><h2>'+display_title(NAV_TITLES.get(p['id'],p['title']))+'</h2>'+(''if archive else '<p>'+E(deck)+'</p>')+'</a></article>'
+ return '<article'+cover_attrs+' class="story-card '+cl+' work-'+E(p['id'])+'"><a href="/journal/'+p['id']+'/">'+(image_tag(image,p.get('alt',''),lazy=True)if image else'')+'<p class="eyebrow">'+E(index_kind(p))+' · <time datetime="'+E(p['iso'])+'">'+E(p['date'])+'</time></p><h2>'+display_title(NAV_TITLES.get(p['id'],p['title']))+'</h2>'+(''if archive and not image else '<p>'+E(deck)+'</p>')+'</a></article>'
 latest=ORDER[:1];chosen=ORDER[1:5];rest=ORDER[5:]
 cover=head('Portals','A studio journal by Chloe Starr. Art films, field notes and experiments in making.','/portals/')+'<main id="main" class="portals"><div class="portals-title"><p>A studio journal by Chloe Starr</p><h1>Portals<span class="punctuation">.</span></h1></div><section class="current-stories" aria-label="Newest stories">'+''.join(card(p)for p in latest)+'</section><section class="selected-stories chronological" aria-label="More recent stories">'+''.join(card(p)for p in chosen)+'</section><section class="earlier-stories" aria-label="Chronological archive"><h2>Earlier stories<span class="punctuation">.</span></h2><div class="archive-stories">'+''.join(card(p,archive=True)for p in rest)+'</div></section><nav class="secondary-nav"><a href="/poetry/">Poetry &amp; poetry films</a><a href="/#events">Events &amp; field films</a></nav></main>'+FOOTER+'<script src="/assets/editorial/portals-system.js?v=retrofit1"></script></body></html>'
+cover=cover.replace('</head>','<link rel="stylesheet" href="/assets/editorial/portals-covers.css?v=20261217"></head>')
 (WEB/'portals/index.html').write_text(cover)
 print(json.dumps({'articles':AUDIT,'count':len(AUDIT),'preserved_halloween_sha256':hashlib.sha256((WEB/'journal/content-can-be-liquid-too/index.html').read_bytes()).hexdigest()},indent=2))
 
