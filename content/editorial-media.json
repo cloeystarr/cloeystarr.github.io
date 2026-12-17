@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "adriana-lafarga-put-the-camera-in-the-picture",
     "ali-sohrab-gives-the-portrait-a-cover-story",
     "eric-morales-kept-the-weeds-in-the-picture",
     "steven-branstetter-had-notes-on-my-clothes",
@@ -3293,6 +3294,77 @@
       "review_date": "2026-12-16",
       "author_release_approval": "2026-12-17",
       "method": "Executed built-in image generation from source photographs and selected likeness; cover composed from reviewed episode frame."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/holga.webp": {
+      "kind": "quoted_source",
+      "source": "https://dribbble.com/shots/1490040-Holga-120CFN-CMYK",
+      "sha256": "c4935d195805dcc05340fb034ff5a4dfb73d5824aeb4cc1914086c794d26837f",
+      "width": 752,
+      "height": 564
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/doorway-restored.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Adriana Lafarga; model Chloe Starr. Original 2011/2012 deliveries preserved privately. Conservative restoration from exact original; cover composed from reviewed derivative.",
+      "sha256": "f555a71c81786983e681edc400b1f205a15e502fe3c53359290dde1b63aca6df",
+      "width": 1024,
+      "height": 1536,
+      "treatment": "adriana-lafarga-doorway-restored",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation and full-size visual inspection."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/ghosted-restored.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Adriana Lafarga; model Chloe Starr. Original 2011/2012 deliveries preserved privately. Conservative restoration from exact original; cover composed from reviewed derivative.",
+      "sha256": "f1888aca598aece7a7ea9d90eb903dd0ea745aa9727fab9597158bee1e7342ea",
+      "width": 1224,
+      "height": 1285,
+      "treatment": "adriana-lafarga-ghosted-restored",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation and full-size visual inspection."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/striped-house.webp": {
+      "kind": "quoted_source",
+      "source": "https://dribbble.com/shots/1544716-Striped-House",
+      "sha256": "05b27051e0ff69673e61a7a468a708f75ec0ce5c36a3bacda9569e4ecd85752a",
+      "width": 752,
+      "height": 564
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/john-cage.gif": {
+      "kind": "quoted_source",
+      "source": "https://dribbble.com/shots/1586860-John-Cage-Booklet",
+      "sha256": "4babab7989a883ff6501173a4d426b210f1bb2a313bf7f9550cb8a2ef7c263b1",
+      "width": 800,
+      "height": 600
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/workspace.webp": {
+      "kind": "quoted_source",
+      "source": "https://dribbble.com/shots/1579355-Workspace-Essentials",
+      "sha256": "09537c70e3e23fec357e35a3f4ce12542b465d894ac3ec3cb71e95a9cf5d0059",
+      "width": 752,
+      "height": 564
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/podcast-cover.jpg": {
+      "kind": "ai_photo",
+      "source": "Original photography Adriana Lafarga; model Chloe Starr. Original 2011/2012 deliveries preserved privately. Conservative restoration from exact original; cover composed from reviewed derivative.",
+      "sha256": "689054747f85d5462967f92d9f97fee8b5895df049ef581a21564a27fc5b9009",
+      "width": 1280,
+      "height": 720,
+      "treatment": "adriana-lafarga-podcast-cover",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation and full-size visual inspection."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/character-source-study.jpg": {
+      "kind": "ai_art",
+      "source": "Original photographic reference artifact: Adriana Lafarga / Chloe Starr, 2011. Source anchors and one inferred profile clearly distinguished.",
+      "sha256": "c5eeb10e0389982d081342962885c8d99b464056ff5cdffae7015a781ce26e10",
+      "width": 1600,
+      "height": 1100
     }
   }
 }
