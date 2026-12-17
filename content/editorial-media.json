@@ -3437,6 +3437,18 @@
       "review_date": "2026-12-17",
       "author_release_approval": "2026-12-17",
       "method": "Exact author-approved front preserved in graphic assembly; original photographic identity anchors and original shoot styling references; profiles/rear interpreted and complete sheet approved by Chloe."
+    },
+    "/journal/david-pang-after-the-photograph/assets/david-green-character-sheet-v3.png": {
+      "kind": "ai_photo",
+      "source": "https://chloestarr.me/journal/david-pang-after-the-photograph/",
+      "sha256": "52403005220e3be67246351d8ec11996f74e93b1df170c489abcd7d9206ab194",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "david-green-character-reference-v3",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Author-approved front preserved unchanged in assembly; sole original face anchor DTP_7581; generated profiles and rear; complete sheet approved by Chloe."
     }
   }
 }
