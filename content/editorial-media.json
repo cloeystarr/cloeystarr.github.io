@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "my-christmas-list-inside-brandon-caffeys-photographs",
     "star-thief",
     "hollywood-was-the-plan-larry-castillo",
     "adriana-lafarga-put-the-camera-in-the-picture",
@@ -4400,6 +4401,165 @@
       "review_date": "2026-12-17",
       "author_release_approval": "2026-12-17",
       "method": "Existing executed portrait treatment. No new generation, retouching or pixel changes."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "https://voices.berkeley.edu/business/designing-smarter-systems-business-growth",
+      "sha256": "e1a0549cd58b9590dcfaaf41ac3b49721bd240cae34cc037692cbee6e80907b0",
+      "width": 920,
+      "height": 850,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Original cited evidence retained unchanged in the approved article; no treatment or generated identity claimed."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/christy-room.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Brandon Caffey, model Chloe Starr. Executed built-in image generation from exact original pose/identity and Christmas-wishlist garments; new styling direction Chloe Starr.",
+      "sha256": "eefda0b29141c8bfb98d4b207ddf793e9d6a905d569e77b44d4f3848a3d21c08",
+      "width": 1113,
+      "height": 1414,
+      "treatment": "brandon-r6-christy-room",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/desigual-garden.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Brandon Caffey, model Chloe Starr. Executed built-in image generation from exact original pose/identity and Christmas-wishlist garments; new styling direction Chloe Starr.",
+      "sha256": "34166ad49f342df8b3f559386f72c991f6d1d2a97529ed053f69825ab574c4b0",
+      "width": 1021,
+      "height": 1541,
+      "treatment": "brandon-r6-desigual-garden",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/graffiti-interview.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.behance.net/gallery/40997709/Graffiti-Vogue",
+      "sha256": "8f5acfcc8ff09ebfd310bc7292febfbdc716576566e34f09a19761947fe7714b",
+      "width": 2800,
+      "height": 1900,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Original cited evidence retained unchanged in the approved article; no treatment or generated identity claimed."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/jacket-portrait-sheet-v2.png": {
+      "kind": "ai_art",
+      "source": "Brandon Caffey archive photographs / model Chloe Starr. Executed four-view portrait interpretations, exact reviewed revision-5 sheets. Excluded beige profiles and turned-around pose not used.",
+      "sha256": "530b01055acfbe1cb735f29ac56471c7a2726ed9e452918c402524409cc9600c",
+      "width": 2248,
+      "height": 968,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/joah-portrait-sheet-v2.png": {
+      "kind": "ai_art",
+      "source": "Brandon Caffey archive photographs / model Chloe Starr. Executed four-view portrait interpretations, exact reviewed revision-5 sheets. Excluded beige profiles and turned-around pose not used.",
+      "sha256": "b5ac942eda4f87519d1fa42b67fbde1e7e301b7dfb3af9c181df695fadd5786b",
+      "width": 2248,
+      "height": 968,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/maserati-opening.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.behance.net/gallery/40997627/Maserati-Style-for-Chic-Metropolitan-Magazine",
+      "sha256": "cd70d3e880546f716535d0a0f6e03add703e4d5206324a66fd04e07b8bb8c725",
+      "width": 2800,
+      "height": 3317,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Original cited evidence retained unchanged in the approved article; no treatment or generated identity claimed."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/outdoor-original.jpg": {
+      "kind": "quoted_source",
+      "source": "Original archive photograph by Brandon Caffey, model Chloe Starr. Cited original source evidence in the explicitly approved archive-and-restyling essay.",
+      "sha256": "adb1bef596aa3536302f72d2bdfe9fc387a8233c79c11a3c970790ee37f4cfe4",
+      "width": 3264,
+      "height": 4928,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Original cited evidence retained unchanged in the approved article; no treatment or generated identity claimed."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/podcast-cover.jpg": {
+      "kind": "ai_photo",
+      "source": "Original photography Brandon Caffey, model Chloe Starr. Executed built-in image generation from exact original pose/identity and Christmas-wishlist garments; new styling direction Chloe Starr.",
+      "sha256": "2682c45d14e9b8b3eaf90dc011560e3572b9fcdc6073394d4aa4767648b5a1d5",
+      "width": 1280,
+      "height": 720,
+      "treatment": "brandon-r6-podcast-cover",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/prospera-piano.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Brandon Caffey, model Chloe Starr. Executed built-in image generation from exact original pose/identity and Christmas-wishlist garments; new styling direction Chloe Starr.",
+      "sha256": "76d78e7b6173338ff9eeeb79ef4eb1f7a8234bd6aa458e5cfed55763f89ac383",
+      "width": 1113,
+      "height": 1414,
+      "treatment": "brandon-r6-prospera-piano",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/selkie-doorway.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Brandon Caffey, model Chloe Starr. Executed built-in image generation from exact original pose/identity and Christmas-wishlist garments; new styling direction Chloe Starr.",
+      "sha256": "6e649335ae24965544ff882bbcd67735caea7456964f6c14ebe0048b1415405d",
+      "width": 1113,
+      "height": 1414,
+      "treatment": "brandon-r6-selkie-doorway",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/selkie-portrait-sheet-v2.png": {
+      "kind": "ai_art",
+      "source": "Brandon Caffey archive photographs / model Chloe Starr. Executed four-view portrait interpretations, exact reviewed revision-5 sheets. Excluded beige profiles and turned-around pose not used.",
+      "sha256": "c145b28398296d9613516b6039bc9a6f8584de80a78dd811620b801e59322484",
+      "width": 2248,
+      "height": 968,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/studio-original.jpg": {
+      "kind": "quoted_source",
+      "source": "Original archive photograph by Brandon Caffey, model Chloe Starr. Cited original source evidence in the explicitly approved archive-and-restyling essay.",
+      "sha256": "2b2df4b705e2dfd70af4dc7ef267314bb58304dc30c868a26dc7c6dfc6adec51",
+      "width": 2893,
+      "height": 3616,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Original cited evidence retained unchanged in the approved article; no treatment or generated identity claimed."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/taupe-blouse.png": {
+      "kind": "ai_photo",
+      "source": "Original photography Brandon Caffey, model Chloe Starr. Executed built-in image generation from exact original pose/identity and Christmas-wishlist garments; new styling direction Chloe Starr.",
+      "sha256": "739963baf84c867a49918fe6bc438818584ac86622c51eda0e32d2e754c3d2ad",
+      "width": 1024,
+      "height": 1536,
+      "treatment": "brandon-r6-taupe-blouse",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/taupe-portrait-sheet-v2.png": {
+      "kind": "ai_art",
+      "source": "Brandon Caffey archive photographs / model Chloe Starr. Executed four-view portrait interpretations, exact reviewed revision-5 sheets. Excluded beige profiles and turned-around pose not used.",
+      "sha256": "ea03fcc6b87c8b0a011cf63a9b5329a8667036f2e15e2fe835b448ad1c85c90b",
+      "width": 2248,
+      "height": 968,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/wildrose-portrait-sheet-v2.png": {
+      "kind": "ai_art",
+      "source": "Brandon Caffey archive photographs / model Chloe Starr. Executed four-view portrait interpretations, exact reviewed revision-5 sheets. Excluded beige profiles and turned-around pose not used.",
+      "sha256": "e629ec1fdc3904969dc7e3725a253e7cc4d9fcd33d2929f5a57fdb446a936858",
+      "width": 2248,
+      "height": 968,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/woodland-portrait-sheet-v2.png": {
+      "kind": "ai_art",
+      "source": "Brandon Caffey archive photographs / model Chloe Starr. Executed four-view portrait interpretations, exact reviewed revision-5 sheets. Excluded beige profiles and turned-around pose not used.",
+      "sha256": "df3549f337d7aa47449358ad9e8aec90b0dd8b1bf434e5bb61827d591ed782a0",
+      "width": 2248,
+      "height": 968,
+      "author_release_approval": "2026-12-17"
     }
   }
 }
