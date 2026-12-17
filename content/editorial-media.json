@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "hollywood-was-the-plan-larry-castillo",
     "adriana-lafarga-put-the-camera-in-the-picture",
     "ali-sohrab-gives-the-portrait-a-cover-story",
     "eric-morales-kept-the-weeds-in-the-picture",
@@ -3950,6 +3951,306 @@
       "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
       "author_release_approval": "2026-12-17",
       "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-dg.png": {
+      "kind": "ai_photo",
+      "sha256": "c20da0b15b80324eca5c0b921c8a61a296fe70bc59978ee76432cef537f80d46",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative.",
+      "treatment": "larry-larry-dg",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed image prompt treatment, inspected and selected by author."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-dg-runway.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d847a03dbc60d3d70243c66319f19a4f19ef00988de423287063187fedbaf40b",
+      "width": 683,
+      "height": 1024,
+      "source": "https://www.vogue.com/fashion-shows/spring-2012-ready-to-wear/dolce-gabbana/slideshow/collection#1"
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-fence.png": {
+      "kind": "ai_photo",
+      "sha256": "5175e05d66640700944f23afcc4ab7faadae3838695bc3607f6219fc344f0a39",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative.",
+      "treatment": "larry-larry-fence",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed image prompt treatment, inspected and selected by author."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-pinstripe.png": {
+      "kind": "ai_photo",
+      "sha256": "627db64dd0677f10dadc60e9219ec55c05e3a06546e2d4fb112b72d31d2bc078",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative.",
+      "treatment": "larry-larry-pinstripe",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed image prompt treatment, inspected and selected by author."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-beauty.png": {
+      "kind": "ai_photo",
+      "sha256": "c49bef9b0a447ce44f111b6ef3fa0563fd44509e091029859846e953b11f5783",
+      "width": 1086,
+      "height": 1448,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative.",
+      "treatment": "larry-larry-beauty",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed image prompt treatment, inspected and selected by author."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-lv-v2.png": {
+      "kind": "ai_art",
+      "sha256": "177ef0ea9782ced2cf4adcdb72e3dd2e764d47494a69d79551d5e9d79665ed8b",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-lv-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "4c26a049046884bcfcdcc5648286d971046a62ff8db84bdd5d0029a09124854e",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-lv-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "d91db0ddb0c0f90b9ac77fbfe013fd4c78851911b57ad5aee3125a45c2ad4d57",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-lv-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "27a68bda82dec4d7a09e125fcc6bd179ffdabda9a754ca4c456a67b9103988da",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-lv-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "8f85353414adab73400b8d640ade98897a9a8133ee768f6a154b4cf4a4339847",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-pinned-v2.png": {
+      "kind": "ai_art",
+      "sha256": "c792c124077d4befc9b5e88e25c3601588198284340addf90b49a94d80a3a089",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-pinned-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "3de6a18512487ba215fc937dd05cb77cebedcd664a2792245db2380c73a7d784",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-pinned-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "83ae78e9f36c4dc046901f15dcfe42d7be42e1be5b4e6322021f4462801c8190",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-pinned-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "fc78bda9ed5541bbc0d62824c290686e0eda3f36b58234a2c3b089904f3b5372",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-pinned-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "f9aba9d4f2225d3fb4448108b2bbcb0bce8c8094eb4524454af0c75c3f64e9b7",
+      "width": 1086,
+      "height": 1448,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-river-v2.png": {
+      "kind": "ai_art",
+      "sha256": "b9fdb52f3220532a44e9bb93c9cd244a897d108e6b19906dc73cfbaa42ca1eeb",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-river-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "c0bbacf30e90ce63937362c7ef5444aea362daff8c9c87eaccb51123f5850275",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-river-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "9db9126f17339adb99c100e00097821f4097f4711b07cb631e789b3f1a3531ac",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-river-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "1a5c22dededd00811771c79f43738c0b0ee145322d9776a94589be81fdf44989",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-river-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "c366c64c94ca92dfc574c51a7d6dd28c90662977cf238fbc78e73c9793cb10ce",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-loose-v2.png": {
+      "kind": "ai_art",
+      "sha256": "132ab3c1d5c522720da498b7c521fb0a2a675768f1205cfc61510afa69f6d360",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-loose-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "6e05569902f4b7d6a2a5953d7ab8941e9b0dbcc6c5bde4c1f52f4f0b15397b5b",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-loose-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "7934e3f5389b0135a46b5e99659d1a4da09251e8b762a04a5a861cce221866a2",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-loose-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "82a717abe81f21a518b1623d779a90aed116a1140ec834521f925e55c3801e84",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-miu-loose-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "98e84d90e0075257f10c7026417f60dc0d54b9a300e92ceac35adfeaf87c6964",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-pinstripe-v2.png": {
+      "kind": "ai_art",
+      "sha256": "a6704c6856e587b5e776d2ebe76e896e907553a13bfc134afd533edcfe0f58c2",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-pinstripe-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "3ffcd95f41b0631695313ff71bded722f0b9e1d575a83b6d99f80cf6eae6dad6",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-pinstripe-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "7a8e7b33a51cf64da62add31f1d99c3214c86421f71e68ba701dd8e428acbd4d",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-pinstripe-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "e3ea4596a3cd66eaffd9049642dde12350a6b5c2ca2cde824800ab65f43d697e",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-pinstripe-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "bded09b589a399da45d93d64c171b42baec79424206bab7cf7bb6cd67a7450fc",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-striped-v2.png": {
+      "kind": "ai_art",
+      "sha256": "a43edea477c3ca1f6cd6a409cc36ea34a2c2268543fb0fde783b5fb2021e2c94",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-striped-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "690b276cd98ec46c48f5ec61c4e0c550f83f27f4303c1a1a8a760a746571baad",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-striped-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "7786f2eba67f095594aec50858cb298d01eb1bbefb5ddbdb61be776344407d3a",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-striped-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "53926c21edc59edc45ec4beeb030e7bbc5f814b70c12dc6e372383d42808d585",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-striped-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "d1ee2e644f86458af45ebf581d11868fca829d273bc6a89fb532a030f38c3a0a",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-dg-v2.png": {
+      "kind": "ai_art",
+      "sha256": "135e193f65a618e61daea27e646930e9bd203a2a8be7d6dbc46349cbe63bc4a3",
+      "width": 3000,
+      "height": 3300,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-dg-v2-front.png": {
+      "kind": "ai_art",
+      "sha256": "669e8f872c5932da8fe803c230155b15a9565262ee77a9264babdb20c2cb646c",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-dg-v2-left.png": {
+      "kind": "ai_art",
+      "sha256": "fe620c1c24b69559746a9654d1e82408eae74e312d5255ea06cc02862e9fb68c",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-dg-v2-right.png": {
+      "kind": "ai_art",
+      "sha256": "fbd8f099a1032d54ed0922ddce9e18d0d86822ce7d901887a0c5396cb7dd258a",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/reference-larry-complete-dg-v2-rear.png": {
+      "kind": "ai_art",
+      "sha256": "4162809975907d0d3ce663d8811b7953ee2505326ebfe71cf682f11258ac2400",
+      "width": 1024,
+      "height": 1536,
+      "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
     }
   }
 }
