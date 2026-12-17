@@ -3434,15 +3434,15 @@
     },
     "/journal/jonyrose-had-plans/assets/jonyrose-silver-character-sheet-v3.png": {
       "kind": "ai_photo",
-      "source": "https://www.modelmayhem.com/portfolio/pic/13735913",
       "sha256": "41a4a60aa35459ad8a3cdb20e9d47e33cb110434b5f62c5f83597169f41556f0",
       "width": 2400,
       "height": 2400,
-      "treatment": "jonyrose-silver-character-reference-v3",
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "treatment": "jonyrose-jonyrose-silver-character-sheet-v3",
       "reviewed": true,
       "review_date": "2026-12-17",
-      "author_release_approval": "2026-12-17",
-      "method": "Exact author-approved front preserved in graphic assembly; original photographic identity anchors and original shoot styling references; profiles/rear interpreted and complete sheet approved by Chloe."
+      "method": "Original identity and styling anchors; full executed prompts retained in private production record. Author directed publication of the current article package."
     },
     "/journal/david-pang-after-the-photograph/assets/david-green-character-sheet-v3.png": {
       "kind": "ai_photo",
@@ -3800,6 +3800,156 @@
       "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+    },
+    "/journal/jonyrose-had-plans/assets/13735913.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d51eb8e8ebb3ba4e7a3e924cc678968d27bab57da971c7088cb8f1259cc2d44d",
+      "width": 345,
+      "height": 500,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/13736298.jpg": {
+      "kind": "quoted_source",
+      "sha256": "bb2cea261ae5b7c3ba358fe9ef90efcc83226cd9913c5eb0ec26c05bdb49c597",
+      "width": 360,
+      "height": 558,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/13878182.jpg": {
+      "kind": "quoted_source",
+      "sha256": "ffd70131e96c944d0d5a5c00574abf3b27611e8a010ca6444078ee394404f9bf",
+      "width": 360,
+      "height": 551,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/9335078.jpg": {
+      "kind": "quoted_source",
+      "sha256": "c4090a67d2fbc9a0d63ad2e835f6b88d5d00510a6db0907bbccf1a36c74e6840",
+      "width": 444,
+      "height": 600,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-model-fashify.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b5106201426b0fa0b8e78bc682f87660807d9c139dc325d476b805a60316d3fa",
+      "width": 366,
+      "height": 550,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-red-flowers-sheet-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "ded26652e56e5c045e24ae0f0e0ec1f34e10e23528f7f54c1d6589b435148604",
+      "width": 1254,
+      "height": 1254,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "treatment": "jonyrose-jonyrose-red-flowers-sheet-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "method": "Original identity and styling anchors; full executed prompts retained in private production record. Author directed publication of the current article package."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-white-outfit-sheet-v1.png": {
+      "kind": "ai_photo",
+      "sha256": "2e2e16a2dc7845e97464564e4d8039898608c09ecb51881652b8d0e5a8d31e94",
+      "width": 1254,
+      "height": 1254,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "treatment": "jonyrose-jonyrose-white-outfit-sheet-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "method": "Original identity and styling anchors; full executed prompts retained in private production record. Author directed publication of the current article package."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-working-beach.jpg": {
+      "kind": "quoted_source",
+      "sha256": "a966f7cc1e5c96d69a038fad35f90d4c8709edb554d128391ab1c97fb813206f",
+      "width": 550,
+      "height": 379,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-working-camera.jpg": {
+      "kind": "quoted_source",
+      "sha256": "dd4c185d4b4962e4d2b302a44f2567a9d616ab0ffc284da1570d1e269e034ee8",
+      "width": 422,
+      "height": 550,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/red-flower-original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "1fce4871aab11fd98a10437ee36bf5ee51d800d02760d079bf0f1753c0d622d1",
+      "width": 685,
+      "height": 1023,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/white-original-1.jpg": {
+      "kind": "quoted_source",
+      "sha256": "469194d0047ec98bbeac5cf4d70056ec5a3f8f560e12545a411541f8797746fd",
+      "width": 635,
+      "height": 1024,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/white-original-2.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b3fe3bffcef6e246efc79b3cfcbecee2980387f6e57f38996e3c7a75ca5db16d",
+      "width": 360,
+      "height": 548,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/white-original-3.jpg": {
+      "kind": "quoted_source",
+      "sha256": "b8e36566f0542d598cded2bdbf486e2b0d6c477ca8b89cd8d2e40f50429af86c",
+      "width": 356,
+      "height": 432,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/white-original-4.jpg": {
+      "kind": "quoted_source",
+      "sha256": "97f806828a284c2892a024afd3283286fe867a63f35d8be11e0386447642447a",
+      "width": 360,
+      "height": 522,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/white-original-5.jpg": {
+      "kind": "quoted_source",
+      "sha256": "04b034c126adc3081937f7bbc9e768115f60c0c8daadd7b826031e9cc65dd6b2",
+      "width": 360,
+      "height": 511,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
+    },
+    "/journal/jonyrose-had-plans/assets/white-original-6.jpg": {
+      "kind": "quoted_source",
+      "sha256": "17f8af6379645c508de61a34f191b9691c592040271145fabe929f0dfdd35524",
+      "width": 360,
+      "height": 522,
+      "source": "JonyRose original portfolio and Fashify interview; exact original evidence selected by Chloe beside current character references.",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact historical photograph retained as source evidence, per author request to show originals beside character sheets. No generated replacement of the deceased artist portrait."
     }
   }
 }
