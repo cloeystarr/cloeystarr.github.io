@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "star-thief",
     "hollywood-was-the-plan-larry-castillo",
     "adriana-lafarga-put-the-camera-in-the-picture",
     "ali-sohrab-gives-the-portrait-a-cover-story",
@@ -4251,6 +4252,142 @@
       "width": 1024,
       "height": 1536,
       "source": "Larry Castillo source series; Chloe Starr model and current creative direction. Exact reviewed clothed derivative."
+    },
+    "/journal/star-thief/art/blue-hour.jpg": {
+      "kind": "ai_photo",
+      "sha256": "d01c80b8b12ed02079fcac33ecc491762f56af12f2626b323647140640ea76e7",
+      "width": 1080,
+      "height": 740,
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "author_release_approval": "2026-12-17",
+      "reviewed": true,
+      "treatment": "star-thief-happywan-blue-hour",
+      "review_date": "2026-12-17",
+      "method": "Frame from the completed HappyWan via Runway performance recast, selected in the approved article."
+    },
+    "/journal/star-thief/art/ancient-witch.png": {
+      "kind": "ai_art",
+      "sha256": "2fe195d591b1ad242809f9a1fcb59f459d4f6797ee2af71dc43ca7b4032f7b3e",
+      "width": 1536,
+      "height": 1024,
+      "source": "Chloe Starr and Ancient Witch. Approved series portrait artwork and Star Thief editorial illustration. https://www.youtube.com/watch?v=ZDSXMv3DpqI",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/gate.jpg": {
+      "kind": "quoted_source",
+      "sha256": "eaab5c70c0f707797e44d745c63e8d9e16a94f3e6e533ae9db213db1d1c76aae",
+      "width": 960,
+      "height": 720,
+      "source": "1895 film quotation, Louis Lumière, Workers Leaving the Lumière Factory, version I, Wikimedia Commons.",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/yellow.jpg": {
+      "kind": "ai_art",
+      "sha256": "4ea0ba2b58cc0f034eb7310d3493d9fce56efd62251c3d1162cd6bac553e5263",
+      "width": 1344,
+      "height": 768,
+      "source": "Chloe Starr, I Am Filled With Light, AI poem film from David T. Pang photography for Tea Roots. https://www.youtube.com/watch?v=7_g_ZEvKaIg",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/carried.jpg": {
+      "kind": "quoted_source",
+      "sha256": "8a3887795205a13aba651999b12d17e4dcb01d7a966a0811ae40e4ac7eccebfa",
+      "width": 1080,
+      "height": 740,
+      "source": "Danielle Marcan, original footage and animation quoted from Star Thief for the visual comparison. https://www.instagram.com/reels/Dg5MEPJTiET/",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/candle.jpg": {
+      "kind": "ai_art",
+      "sha256": "ad805cb6ac0f8fac9210afd616f81bd85ad6a0e6deb490be027ef74d0e7d8650",
+      "width": 1344,
+      "height": 768,
+      "source": "Chloe Starr, I Am Filled With Light, AI poem film from David T. Pang photography for Tea Roots. https://www.youtube.com/watch?v=7_g_ZEvKaIg",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/angel.jpg": {
+      "kind": "ai_photo",
+      "sha256": "9c286ddf257dc028dbd3feea1704e5d6e0bc0c6833b7a1fdf597cde5e805c295",
+      "width": 1080,
+      "height": 740,
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "author_release_approval": "2026-12-17",
+      "reviewed": true,
+      "treatment": "star-thief-happywan-angel",
+      "review_date": "2026-12-17",
+      "method": "Frame from the completed HappyWan via Runway performance recast, selected in the approved article."
+    },
+    "/journal/star-thief/art/original.jpg": {
+      "kind": "quoted_source",
+      "sha256": "d7d6f01dee4d24fa1b1fbfe9bc39645f1b605ac7fa0bc8fbf1ec7cb86318b50c",
+      "width": 948,
+      "height": 650,
+      "source": "Danielle Marcan, original footage and animation quoted from Star Thief for the visual comparison. https://www.instagram.com/reels/Dg5MEPJTiET/",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/finger.jpg": {
+      "kind": "quoted_source",
+      "sha256": "5c48e505f6c74424fe7e400877f4e4ca49fa3e508b0bfde5c0b7811c2ca969ac",
+      "width": 1080,
+      "height": 740,
+      "source": "Danielle Marcan, original footage and animation quoted from Star Thief for the visual comparison. https://www.instagram.com/reels/Dg5MEPJTiET/",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/reach.jpg": {
+      "kind": "ai_photo",
+      "sha256": "b89b599ced5b4746770c11e25dab73c3d8499c1fb3c1bd21379bf158174018da",
+      "width": 1080,
+      "height": 740,
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "author_release_approval": "2026-12-17",
+      "reviewed": true,
+      "treatment": "star-thief-happywan-reach",
+      "review_date": "2026-12-17",
+      "method": "Frame from the completed HappyWan via Runway performance recast, selected in the approved article."
+    },
+    "/journal/star-thief/art/film-poster.jpg": {
+      "kind": "ai_art",
+      "sha256": "50bb6ba9950f6c91c881ab70446469ac5da723e0c696e4c594679f7c23d35199",
+      "width": 1080,
+      "height": 1920,
+      "source": "Star Thief, Chloe Starr. Authored animated title and perfume frame from the AI film. https://youtube.com/shorts/RASjz0dkIRU",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/rally.jpg": {
+      "kind": "quoted_source",
+      "sha256": "1e10b0780660b88bafac9a56fd14895e69524718bda608ddcb88087dfdefe0ec",
+      "width": 640,
+      "height": 480,
+      "source": "1931 newsreel quotation, Workers Film and Photo League, The National Hunger March, Prelinger Archives. https://archive.org/details/National_Hunger_March_1931_The",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/sunlight.jpg": {
+      "kind": "ai_photo",
+      "sha256": "499f988149b6de0f130d2b02c957883a56ad0cbe96464b3779a7b3e0dbf24e1b",
+      "width": 1080,
+      "height": 740,
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "author_release_approval": "2026-12-17",
+      "reviewed": true,
+      "treatment": "star-thief-happywan-sunlight",
+      "review_date": "2026-12-17",
+      "method": "Frame from the completed HappyWan via Runway performance recast, selected in the approved article."
+    },
+    "/journal/star-thief/art/mayday.jpg": {
+      "kind": "quoted_source",
+      "sha256": "4048fd5d443f9cd14e658b01f2f9dd4a1c7be0ee17befc5f3d5b596eff5c15dc",
+      "width": 951,
+      "height": 535,
+      "source": "Spirit of Mayday, 1937. Film and Photograph League, BFI Player archive still. https://player.bfi.org.uk/free/film/watch-spirit-of-mayday-1937-online",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/star-thief/art/episode-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "37ef7451db3c9c9beaa6b2ca5f26ce5773b29b4a4c0864bc1094905a03549218",
+      "width": 1280,
+      "height": 720,
+      "source": "Chloe Starr and Ancient Witch. Approved series portrait artwork and Star Thief editorial illustration. https://www.youtube.com/watch?v=ZDSXMv3DpqI",
+      "author_release_approval": "2026-12-17"
     }
   }
 }
