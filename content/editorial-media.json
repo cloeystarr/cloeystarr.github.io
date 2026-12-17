@@ -3365,6 +3365,30 @@
       "sha256": "c5eeb10e0389982d081342962885c8d99b464056ff5cdffae7015a781ce26e10",
       "width": 1600,
       "height": 1100
+    },
+    "/journal/cody-hamilton-and-the-240-glue-sticks/assets/cody-character-sheet-v3.png": {
+      "kind": "ai_photo",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13897732",
+      "sha256": "6819ac072ff6f516a8afa9307c3141199b5a254b8a6bcf5be1f6f292505fc272",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "cody-character-reference-v3",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact reviewed front preserved in graphic assembly; new profile/rear interpretations from original photographic anchors, accepted by Chloe. Natural portrait references Taschka Turnquist."
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-character-sheet-v3.png": {
+      "kind": "ai_photo",
+      "source": "https://www.modelmayhem.com/portfolio/pic/13897604",
+      "sha256": "684515989663c14312d7c720ca82d34b7359ef089e30bcf42806fc9cecb6c689",
+      "width": 2400,
+      "height": 2400,
+      "treatment": "amy-character-reference-v3",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17",
+      "method": "Exact reviewed front preserved in graphic assembly; new profile/rear interpretations from original photographic anchors, accepted by Chloe. Natural portrait references Taschka Turnquist."
     }
   }
 }
