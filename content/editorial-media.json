@@ -3,6 +3,7 @@
   "updated": "2026-12-14",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "ali-sohrab-gives-the-portrait-a-cover-story",
     "eric-morales-kept-the-weeds-in-the-picture",
     "steven-branstetter-had-notes-on-my-clothes",
     "cathy-sunu-and-the-300-pound-fashion-shoot",
@@ -3225,6 +3226,73 @@
       "source": "Podcast cover from reviewed episode.",
       "width": 1280,
       "height": 720
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/modern-skirt-seated.png": {
+      "kind": "ai_photo",
+      "source": "Ali Sohrab / BAM Studio, original 2015 shoot; model Chloe Starr. New wardrobe direction Chloe Starr. Original source proofs preserved privately.",
+      "sha256": "bb4d43cf3f5a86e44510a9e551d824656ab5cb66c5b9622f8bdbf7df2495bb0f",
+      "width": 1024,
+      "height": 1536,
+      "treatment": "ali-sohrab-2027-modern-skirt-seated",
+      "reviewed": true,
+      "review_date": "2026-12-16",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation from source photographs and selected likeness; cover composed from reviewed episode frame."
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/07-modern-threequarter.png": {
+      "kind": "ai_photo",
+      "source": "Ali Sohrab / BAM Studio, original 2015 shoot; model Chloe Starr. New wardrobe direction Chloe Starr. Original source proofs preserved privately.",
+      "sha256": "45588c95310e0e6ae35e96434e84a83102cb7d08d31ce4a18af3b5ee0fcee0ea",
+      "width": 1024,
+      "height": 1536,
+      "treatment": "ali-sohrab-2027-07-modern-threequarter",
+      "reviewed": true,
+      "review_date": "2026-12-16",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation from source photographs and selected likeness; cover composed from reviewed episode frame."
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/team-mel-cover.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.iamalfa.com/post/team-mel",
+      "sha256": "9f6ea2207cbe8e3a33d52e1534cca3fe1e79dbbf44e2d9fe9e57c19044591fe5",
+      "width": 765,
+      "height": 974
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/modern-layered-standing.png": {
+      "kind": "ai_photo",
+      "source": "Ali Sohrab / BAM Studio, original 2015 shoot; model Chloe Starr. New wardrobe direction Chloe Starr. Original source proofs preserved privately.",
+      "sha256": "a62888df9a295f0ce60f1e3afb9f4de5f5802f51e444d76c972165af805905df",
+      "width": 1024,
+      "height": 1536,
+      "treatment": "ali-sohrab-2027-modern-layered-standing",
+      "reviewed": true,
+      "review_date": "2026-12-16",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation from source photographs and selected likeness; cover composed from reviewed episode frame."
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/05-modern-denim-full.png": {
+      "kind": "ai_photo",
+      "source": "Ali Sohrab / BAM Studio, original 2015 shoot; model Chloe Starr. New wardrobe direction Chloe Starr. Original source proofs preserved privately.",
+      "sha256": "3feecdea54a919596b682e87d2edf793d836caa35e70f284100dcd68fbc2b526",
+      "width": 1024,
+      "height": 1536,
+      "treatment": "ali-sohrab-2027-05-modern-denim-full",
+      "reviewed": true,
+      "review_date": "2026-12-16",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation from source photographs and selected likeness; cover composed from reviewed episode frame."
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/podcast-cover-v7.jpg": {
+      "kind": "ai_photo",
+      "source": "Ali Sohrab / BAM Studio, original 2015 shoot; model Chloe Starr. New wardrobe direction Chloe Starr. Original source proofs preserved privately.",
+      "sha256": "6fc20217e1b6c3fff3fdb1c89ce20161c87cbcd99c01c86c27999f67da959dd0",
+      "width": 1280,
+      "height": 720,
+      "treatment": "ali-sohrab-2027-podcast-cover-v7",
+      "reviewed": true,
+      "review_date": "2026-12-16",
+      "author_release_approval": "2026-12-17",
+      "method": "Executed built-in image generation from source photographs and selected likeness; cover composed from reviewed episode frame."
     }
   }
 }
