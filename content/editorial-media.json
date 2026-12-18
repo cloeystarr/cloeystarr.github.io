@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "lets-run-it-back-sanjaya-das",
     "i-remembered-the-dress-before-i-remembered-the-song",
     "kyle-quimiro-put-a-tintype-in-my-inbox",
     "my-christmas-list-inside-brandon-caffeys-photographs",
@@ -4806,6 +4807,66 @@
       "width": 1280,
       "height": 720,
       "author_release_approval": "2026-12-17"
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/gold-portrait.jpg": {
+      "kind": "ai_photo",
+      "sha256": "f688c3cf989627e22669aa48087fd8dac041b948de5ed696f5e3218d76110814",
+      "width": 1102,
+      "height": 1427,
+      "source": "Sanjaya Das source shoot; Chloe Starr subject and present-day creative direction. Exact author-reviewed portrait derivative. Gold-set original team credits verified in photographer repost.",
+      "treatment": "sanjaya-gold-portrait",
+      "reviewed": true,
+      "review_date": "2026-12-18",
+      "author_release_approval": "2026-12-18",
+      "method": "Executed built-in image generation edit; approved image panels preserved. JPEG display derivative."
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/white-portrait.jpg": {
+      "kind": "ai_photo",
+      "sha256": "1aca416a2bc317a33269dffae3893f6c08accd3104e2812b71b624f8be345341",
+      "width": 1254,
+      "height": 1254,
+      "source": "Sanjaya Das source shoot; Chloe Starr subject and present-day creative direction. Exact author-reviewed portrait derivative. Gold-set original team credits verified in photographer repost.",
+      "treatment": "sanjaya-white-portrait",
+      "reviewed": true,
+      "review_date": "2026-12-18",
+      "author_release_approval": "2026-12-18",
+      "method": "Executed built-in image generation edit; approved image panels preserved. JPEG display derivative."
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/red-dress.jpg": {
+      "kind": "ai_photo",
+      "sha256": "8722f49e7fa774d3dd4bdfb1d15c52bddc789a99ef35ff0e2ddadfd06a8a376a",
+      "width": 1102,
+      "height": 1427,
+      "source": "Sanjaya Das source shoot; Chloe Starr subject and present-day creative direction. Exact author-reviewed portrait derivative. Gold-set original team credits verified in photographer repost.",
+      "treatment": "sanjaya-red-dress",
+      "reviewed": true,
+      "review_date": "2026-12-18",
+      "author_release_approval": "2026-12-18",
+      "method": "Executed built-in image generation edit; approved image panels preserved. JPEG display derivative."
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/red-beauty.jpg": {
+      "kind": "ai_photo",
+      "sha256": "e3459134aaa6fc6aeb937b05e9acafda3f882346553854ed59ad4896054b2bd0",
+      "width": 1102,
+      "height": 1427,
+      "source": "Sanjaya Das source shoot; Chloe Starr subject and present-day creative direction. Exact author-reviewed portrait derivative. Gold-set original team credits verified in photographer repost.",
+      "treatment": "sanjaya-red-beauty",
+      "reviewed": true,
+      "review_date": "2026-12-18",
+      "author_release_approval": "2026-12-18",
+      "method": "Executed built-in image generation edit; approved image panels preserved. JPEG display derivative."
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/orange-beauty.jpg": {
+      "kind": "ai_photo",
+      "sha256": "095a55fc2465e2dbeb46b00584b6e3df9aeca6b08759a565d390cf9385447a7d",
+      "width": 1102,
+      "height": 1427,
+      "source": "Sanjaya Das source shoot; Chloe Starr subject and present-day creative direction. Exact author-reviewed portrait derivative. Gold-set original team credits verified in photographer repost.",
+      "treatment": "sanjaya-orange-beauty",
+      "reviewed": true,
+      "review_date": "2026-12-18",
+      "author_release_approval": "2026-12-18",
+      "method": "Executed built-in image generation edit; approved image panels preserved. JPEG display derivative."
     }
   }
 }
