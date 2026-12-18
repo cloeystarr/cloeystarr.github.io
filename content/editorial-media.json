@@ -3,6 +3,7 @@
   "updated": "2026-12-17",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "kyle-quimiro-put-a-tintype-in-my-inbox",
     "my-christmas-list-inside-brandon-caffeys-photographs",
     "star-thief",
     "hollywood-was-the-plan-larry-castillo",
@@ -4587,6 +4588,187 @@
       "method": "Artist-authored profile portrait, original source composition; inspected in illustrated draft and approved with the article rewrite.",
       "width": 760,
       "height": 400
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/beauty-character-sheet-v4.jpg": {
+      "kind": "ai_art",
+      "source": "Kyle Quimiro photographic direction / model and current camera references Chloe Starr. Layout from executed portrait studies. Exact revision4 approved for publication December17.",
+      "sha256": "a96cd8db05e2625278ad7884fb961bbe6d5fbcd5b6f5e493134b57343a22037d",
+      "width": 3300,
+      "height": 1520,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/beauty-front-v4.jpg": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "6a45ecd58adcba7f8440dcc9ba56d055167a474885e3eb3f1dcd0cdbdebba70e",
+      "width": 1052,
+      "height": 1495,
+      "treatment": "kyle-r4-beauty-front-v4",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/beauty-profile-v4.jpg": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "0d7ee9a29962f8b8d310a504185fe341acd38187876c6aeddee1ba635e2d8c6e",
+      "width": 1086,
+      "height": 1448,
+      "treatment": "kyle-r4-beauty-profile-v4",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/chloe-current-selfie-beauty-v3.png": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "e867484e227afc5c8ac07f15f62782d83817d313d3db507bacd7599fa2744248",
+      "width": 1149,
+      "height": 1368,
+      "treatment": "kyle-r4-chloe-current-selfie-beauty-v3",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/chloe-metallic-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Original Kyle Quimiro / Chloe Starr 2016 delivery photographic details. Exact original evidence retained in the approved illustrated archive profile.",
+      "sha256": "05ded76ead41b7cdb64906b380e574ac5c72d917e95b63ded83d0720ec6706e6",
+      "width": 720,
+      "height": 830,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/chloe-metallic-second.jpg": {
+      "kind": "quoted_source",
+      "source": "Original Kyle Quimiro / Chloe Starr 2016 delivery photographic details. Exact original evidence retained in the approved illustrated archive profile.",
+      "sha256": "26889502439d41fbddcbb3d089c527046b90f4c5faef76af51fcfaccdf7595b9",
+      "width": 930,
+      "height": 890,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/chloe-window-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Original Kyle Quimiro / Chloe Starr 2016 delivery photographic details. Exact original evidence retained in the approved illustrated archive profile.",
+      "sha256": "23e095b87a85ab73666b411f1a8d8b6a177e315e19b80a3ed1c68886f44ca7b6",
+      "width": 390,
+      "height": 390,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/color-paint-series-2013.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/32685248",
+      "sha256": "7887642acbe1023fd3d7c3e49865fdd3a09113085de9406a28fa904c6fb1c4df",
+      "width": 800,
+      "height": 1798,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/j-nicole-glasses-2010.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/17499489",
+      "sha256": "dabf3eaa39af946d7f74779ab2c33a80fde42ae78300887e09d99d99bae56308",
+      "width": 595,
+      "height": 708,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/monochrome-portrait-detail-2017.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/43379513",
+      "sha256": "2f3af083ae9f1989250204f46865ce664ccce71227336ac2a6c8abc29cc56a85",
+      "width": 672,
+      "height": 500,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Kyle Quimiro photographic direction / model and current camera references Chloe Starr. Layout from executed portrait studies. Exact revision4 approved for publication December17.",
+      "sha256": "5bfe010cffc222d480aa21f4157bc74e1679e17b4f8f3e32135cfb7f60bf56ac",
+      "width": 1280,
+      "height": 720,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/source-portrait-reference-sheet.jpg": {
+      "kind": "quoted_source",
+      "source": "Original Kyle Quimiro / Chloe Starr 2016 delivery photographic details. Exact original evidence retained in the approved illustrated archive profile.",
+      "sha256": "a8643fab45887e935c3df6a8d1b50ebf0ce6ee885bf916cfbae1e7b9afa57a25",
+      "width": 1800,
+      "height": 1120,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/studio-portrait-2016.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.modelmayhem.com/portfolio/pic/40909266",
+      "sha256": "22860fc3f1099f8633268e97c0b176a5bfaef121eac2f77480e5b04de51dcc7d",
+      "width": 800,
+      "height": 1120,
+      "author_release_approval": "2026-12-17",
+      "integrity": "Cited photographic work retained unchanged as the subject of the approved artist profile. No new treatment or recovered detail claimed."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/tintype-angle-v4.jpg": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "3a4890771cf30c39cf4d27f3e4148c3bbd3847c083dae7d602ca1507d74cbdec",
+      "width": 1281,
+      "height": 1228,
+      "treatment": "kyle-r4-tintype-angle-v4",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/tintype-character-sheet-v4.jpg": {
+      "kind": "ai_art",
+      "source": "Kyle Quimiro photographic direction / model and current camera references Chloe Starr. Layout from executed portrait studies. Exact revision4 approved for publication December17.",
+      "sha256": "3e9c620212dcd858da31345f48be0729525227647ca44e697d3dfdb176ed243b",
+      "width": 2200,
+      "height": 1520,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/tintype-front-v4.jpg": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "2c79910ecbc1e32d9429ab1e1320fd43dc98633999972d71a33e49757f871654",
+      "width": 1168,
+      "height": 1347,
+      "treatment": "kyle-r4-tintype-front-v4",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/window-angle-v4.jpg": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "f7ce026ecca5c9eba88082aeae2528afc411cce1ae5acb8f6ebcdefdc4da5960",
+      "width": 1254,
+      "height": 1254,
+      "treatment": "kyle-r4-window-angle-v4",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/window-character-sheet-v4.jpg": {
+      "kind": "ai_art",
+      "source": "Kyle Quimiro photographic direction / model and current camera references Chloe Starr. Layout from executed portrait studies. Exact revision4 approved for publication December17.",
+      "sha256": "0e077ac3611a0a6e604666d5221445bb57c9a332c4ab59d9c59b2f16a6e112cb",
+      "width": 2200,
+      "height": 1520,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/window-front-v4.jpg": {
+      "kind": "ai_photo",
+      "source": "Recent original December2 camera references Chloe Starr. Kyle Quimiro source photographic styling/light. Built-in image_gen portrait interpretation; source roles and exact prompts retained privately.",
+      "sha256": "41c7682d14f744005ef05ff310d1e2f76be092c93a0647025ac31f7881b21a01",
+      "width": 1254,
+      "height": 1254,
+      "treatment": "kyle-r4-window-front-v4",
+      "reviewed": true,
+      "review_date": "2026-12-17",
+      "author_release_approval": "2026-12-17"
     }
   }
 }
