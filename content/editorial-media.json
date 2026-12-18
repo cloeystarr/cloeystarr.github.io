@@ -3,6 +3,7 @@
   "updated": "2026-12-18",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "the-breakup-came-with-a-makeup-change",
     "lets-run-it-back-sanjaya-das",
     "i-remembered-the-dress-before-i-remembered-the-song",
     "kyle-quimiro-put-a-tintype-in-my-inbox",
@@ -4867,6 +4868,65 @@
       "review_date": "2026-12-18",
       "author_release_approval": "2026-12-18",
       "method": "Executed built-in image generation edit; approved image panels preserved. JPEG display derivative."
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/gate-portrait-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Original source and executed treatment recorded in Eugene revision 6 research ledger; article approved December18,2026",
+      "sha256": "0567f5bae86e4ccec97bc5295c7794c2fe9568526e1f5ee648c37ffc7626a7b2",
+      "width": 1024,
+      "height": 1536,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/movement-portrait-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Original source and executed treatment recorded in Eugene revision 6 research ledger; article approved December18,2026",
+      "sha256": "ddfe6b8bb41e035826dc979881bd314df5e7644596dec2b52b10775d285d3295",
+      "width": 1024,
+      "height": 1536,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/eugene-portrait-treatment.jpg": {
+      "kind": "ai_photo",
+      "source": "Molly DeCoudreaux / Sprudge, November18,2014; https://sprudge.com/snowbird-coffee-dreamers-san-franciscos-inner-sunset-66121.html",
+      "sha256": "adb12e6ecae6bebe837db5095e6dacef222b3fb62781c487dba5c8309296e90c",
+      "width": 1535,
+      "height": 1024,
+      "author_release_approval": "2026-12-18",
+      "treatment": "eugene-portrait-tonal-treatment",
+      "reviewed": true,
+      "review_date": "2026-12-18"
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/film-cover.jpg": {
+      "kind": "quoted_source",
+      "source": "Original source and executed treatment recorded in Eugene revision 6 research ledger; article approved December18,2026",
+      "sha256": "f1dc176dd64592fbc27ef14c8bee0b87a3d3b94e1a5c09033097a9c2fdc68ed5",
+      "width": 1280,
+      "height": 720,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/snowbird-interior.jpg": {
+      "kind": "quoted_source",
+      "source": "Original source and executed treatment recorded in Eugene revision 6 research ledger; article approved December18,2026",
+      "sha256": "cb39fd4c598a09eeaafaaaef319994060f96a82cdc08621126882568557bded9",
+      "width": 740,
+      "height": 493,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/gotta-eat-source-overview.jpg": {
+      "kind": "quoted_source",
+      "source": "Original source and executed treatment recorded in Eugene revision 6 research ledger; article approved December18,2026",
+      "sha256": "d2d618c2c703390608f1a39d21ba995a4277926924cdd5952f4a0810df9c6e26",
+      "width": 800,
+      "height": 450,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Original source and executed treatment recorded in Eugene revision 6 research ledger; article approved December18,2026",
+      "sha256": "e7e3bc59e9ea33f12255e99a7106edcf02cc018b94c5805413facbf27f2e643f",
+      "width": 1280,
+      "height": 720,
+      "author_release_approval": "2026-12-18"
     }
   }
 }
