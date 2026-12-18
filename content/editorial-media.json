@@ -3,6 +3,7 @@
   "updated": "2026-12-18",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "i-gave-myself-the-window",
     "the-breakup-came-with-a-makeup-change",
     "lets-run-it-back-sanjaya-das",
     "i-remembered-the-dress-before-i-remembered-the-song",
@@ -4926,6 +4927,30 @@
       "sha256": "e7e3bc59e9ea33f12255e99a7106edcf02cc018b94c5805413facbf27f2e643f",
       "width": 1280,
       "height": 720,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/i-gave-myself-the-window/assets/chain.jpg": {
+      "kind": "ai_art",
+      "source": "Exact frame from Chloe Starr’s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
+      "sha256": "2df9c73bf04723b3d0b77ece189bc6b710827802dcf0c734acaa93d5faf86990",
+      "width": 1080,
+      "height": 1350,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/i-gave-myself-the-window/assets/window.jpg": {
+      "kind": "ai_art",
+      "source": "Exact frame from Chloe Starr’s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
+      "sha256": "7c976f8a9ca58cf7acc95888fee95aa04b21a3dd1c591b263f816fccdf4cfa6c",
+      "width": 1080,
+      "height": 1350,
+      "author_release_approval": "2026-12-18"
+    },
+    "/journal/i-gave-myself-the-window/assets/crown.jpg": {
+      "kind": "ai_art",
+      "source": "Exact frame from Chloe Starr’s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
+      "sha256": "0ccadddec0a181e702b1e806a71ca4bb1e7393544466b3eadab1d557bd478703",
+      "width": 1080,
+      "height": 1350,
       "author_release_approval": "2026-12-18"
     }
   }
