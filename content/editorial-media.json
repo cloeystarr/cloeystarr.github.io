@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
     "my-christmas-list-inside-brandon-caffeys-photographs",
@@ -4560,6 +4560,33 @@
       "width": 2248,
       "height": 968,
       "author_release_approval": "2026-12-17"
+    },
+    "/assets/editorial/artist-revisions-20261217/adriana-lafarga-source.jpg": {
+      "kind": "quoted_source",
+      "sha256": "a0a4140945de79df70621fff2573eb92c7cbcc94558c16a5770f6c6dd9bbf988",
+      "source": "https://dribbble.com/AdrianaLafarga/about",
+      "reviewed": "2026-12-17",
+      "method": "Artist-authored profile portrait, original source composition; inspected in illustrated draft and approved with the article rewrite.",
+      "width": 160,
+      "height": 160
+    },
+    "/assets/editorial/artist-revisions-20261217/tiffany-stewart-source.jpg": {
+      "kind": "quoted_source",
+      "sha256": "76cf883503981c665bb2bea7d97e6701dfe26d1775e5aed644a94cd11539d4f0",
+      "source": "https://www.linkedin.com/in/stewarttiffany/",
+      "reviewed": "2026-12-17",
+      "method": "Artist-authored profile portrait, original source composition; inspected in illustrated draft and approved with the article rewrite.",
+      "width": 252,
+      "height": 252
+    },
+    "/assets/editorial/artist-revisions-20261217/ali-sohrab-source.jpg": {
+      "kind": "quoted_source",
+      "sha256": "cd7a16a5e91e6ea548805ec1ac78844c79f5bb0ea44321b8df53ce27322b6440",
+      "source": "https://www.alisohrab.com/ali-sohrab-bio",
+      "reviewed": "2026-12-17",
+      "method": "Artist-authored profile portrait, original source composition; inspected in illustrated draft and approved with the article rewrite.",
+      "width": 760,
+      "height": 400
     }
   }
 }
