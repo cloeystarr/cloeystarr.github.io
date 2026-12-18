@@ -4769,6 +4769,15 @@
       "reviewed": true,
       "review_date": "2026-12-17",
       "author_release_approval": "2026-12-17"
+    },
+    "/assets/editorial/artist-revisions-20261217/tara-swan-lahha-2021.jpg": {
+      "kind": "quoted_source",
+      "sha256": "00a435ace9f7db8da976e18a80e9084acbf16cd6efa477517d8780496ae0c955",
+      "source": "https://lahha.org/wp-content/uploads/2021/04/lahha_2021_newsletter.pdf#page=5",
+      "reviewed": "2026-12-17",
+      "method": "Unaltered embedded source photograph extracted from the association newsletter. Original named caption and independent horse-owner/pedigree record connect the artist and the horse in her original shoot post. No face recognition or generated artist likeness used.",
+      "width": 1181,
+      "height": 886
     }
   }
 }
