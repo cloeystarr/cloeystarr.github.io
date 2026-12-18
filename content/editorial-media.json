@@ -3,6 +3,7 @@
   "updated": "2026-12-17",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "i-remembered-the-dress-before-i-remembered-the-song",
     "kyle-quimiro-put-a-tintype-in-my-inbox",
     "my-christmas-list-inside-brandon-caffeys-photographs",
     "star-thief",
@@ -4778,6 +4779,33 @@
       "method": "Unaltered embedded source photograph extracted from the association newsletter. Original named caption and independent horse-owner/pedigree record connect the artist and the horse in her original shoot post. No face recognition or generated artist likeness used.",
       "width": 1181,
       "height": 886
+    },
+    "/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/dreamers-crown-reconstruction.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr authorized crown reconstruction, based on original Dreamers preview and period portraits by JonyRose; original source https://www.youtube.com/watch?v=-E2iUkmWT_o&t=30s",
+      "sha256": "4eb8f01d04e473108055b133021908f7858fb42168e78eade8a3b913b6999465",
+      "width": 1122,
+      "height": 1402,
+      "author_release_approval": "2026-12-17"
+    },
+    "/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/adam-hootnick-editorial-v1.jpg": {
+      "kind": "ai_photo",
+      "source": "https://www.adamhootnick.com/bio",
+      "sha256": "7a3030289d64b304158d637fc1e8ff7821290e11d2c061c51fd0d7b4afb80ed0",
+      "width": 1353,
+      "height": 1163,
+      "author_release_approval": "2026-12-17",
+      "treatment": "dreamers-adam-portrait-v1",
+      "reviewed": true,
+      "review_date": "2026-12-17"
+    },
+    "/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/podcast-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr authorized crown reconstruction, based on original Dreamers preview and period portraits by JonyRose; original source https://www.youtube.com/watch?v=-E2iUkmWT_o&t=30s",
+      "sha256": "118dc007b37420e2184101a1b12c7bd3eb52e4c77724018eb2b447cb5728a622",
+      "width": 1280,
+      "height": 720,
+      "author_release_approval": "2026-12-17"
     }
   }
 }
