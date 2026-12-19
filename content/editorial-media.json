@@ -75,7 +75,8 @@
     "my-stylist-is-a-file",
     "marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda",
     "jennifer-gave-the-devil-a-roommate",
-    "monika-makes-room-for-the-noise"
+    "monika-makes-room-for-the-noise",
+    "jetta-blaine-past-the-candles"
   ],
   "assets": {
     "/assets/editorial/box-episode03/episode-poster.webp": {
@@ -5030,6 +5031,26 @@
       "author_release_approval": "Chloe December19 delegation of editorial decisions and publication",
       "reviewed": "2026-12-19",
       "method": "Credited source photographs selected for discussion; no generated likeness"
+    },
+    "/journal/jetta-blaine-past-the-candles/assets/jetta-circle.jpg": {
+      "kind": "quoted_source",
+      "source": "Jetta Blaine public website, selected source photograph discussed in profile. Photographer not stated on inspected page; not Chloe attendance evidence.",
+      "sha256": "ef2bfa89d4888855ee21a6b01c2a576ecf2cddc5bdedafb2ab6a74659e67ab86",
+      "width": 1279,
+      "height": 853,
+      "reviewed": "2026-12-19",
+      "method": "Unaltered source excerpt except web format and size; no generated likeness",
+      "author_release_approval": "Chloe explicitly requests autonomous Jetta story and site, Medium, web-only Substack publication, no emails or notifications."
+    },
+    "/journal/jetta-blaine-past-the-candles/assets/jetta-tree.jpg": {
+      "kind": "quoted_source",
+      "source": "Jetta Blaine public website, selected source photograph discussed in profile. Photographer not stated on inspected page; not Chloe attendance evidence.",
+      "sha256": "96a500d057001393344120024aeab807051f2812dbc21f1c2a7089922bb2ca2f",
+      "width": 1000,
+      "height": 667,
+      "reviewed": "2026-12-19",
+      "method": "Unaltered source excerpt except web format and size; no generated likeness",
+      "author_release_approval": "Chloe explicitly requests autonomous Jetta story and site, Medium, web-only Substack publication, no emails or notifications."
     }
   }
 }
