@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
     "i-gave-myself-the-window",
@@ -74,7 +74,8 @@
     "i-want-my-world-to-answer-back",
     "my-stylist-is-a-file",
     "marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda",
-    "jennifer-gave-the-devil-a-roommate"
+    "jennifer-gave-the-devil-a-roommate",
+    "monika-makes-room-for-the-noise"
   ],
   "assets": {
     "/assets/editorial/box-episode03/episode-poster.webp": {
@@ -5009,6 +5010,26 @@
       "width": 612,
       "height": 792,
       "author_release_approval": "Chloe approved full private illustrated article: kk publish"
+    },
+    "/journal/monika-makes-room-for-the-noise/assets/monika-portrait.webp": {
+      "kind": "quoted_source",
+      "source": "Karen Graham / Karen Melissa Photography, public Monika sound portrait story. Source retained privately; excerpt for critical discussion, not archive evidence of Chloe’s attendance.",
+      "sha256": "f221e53be30bece23c9fb4ddb697bed5161fd8f563bcc28423dae1b2c19c0f53",
+      "width": 1200,
+      "height": 1800,
+      "author_release_approval": "Chloe December19 delegation of editorial decisions and publication",
+      "reviewed": "2026-12-19",
+      "method": "Credited source photographs selected for discussion; no generated likeness"
+    },
+    "/journal/monika-makes-room-for-the-noise/assets/monika-sound.webp": {
+      "kind": "quoted_source",
+      "source": "Karen Graham / Karen Melissa Photography, public Monika sound portrait story. Source retained privately; excerpt for critical discussion, not archive evidence of Chloe’s attendance.",
+      "sha256": "312dc7bd4be7ddada0538a0218dd265ab34bf703d020f29f62358c27a065fd51",
+      "width": 1200,
+      "height": 1800,
+      "author_release_approval": "Chloe December19 delegation of editorial decisions and publication",
+      "reviewed": "2026-12-19",
+      "method": "Credited source photographs selected for discussion; no generated likeness"
     }
   }
 }
