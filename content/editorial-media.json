@@ -4984,6 +4984,30 @@
       "width": 1080,
       "height": 1350,
       "author_release_approval": "Approved revision 2 in current conversation"
+    },
+    "/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Jennifer Rehnay author portrait from correspondence archive",
+      "sha256": "8c8e46d2879637c53c461d86224be3e8f1126f2e56c6ae017d1032969461f919",
+      "width": 667,
+      "height": 1000,
+      "author_release_approval": "Chloe approved full private illustrated article: kk publish"
+    },
+    "/journal/jennifer-gave-the-devil-a-roommate/assets/last-seraph-hands-concept.jpg": {
+      "kind": "quoted_source",
+      "source": "Jennifer Rehnay 2013 early book-cover mock-up, reproduced for discussion",
+      "sha256": "06731e5508a28ba11197e79a6826f9c4c34de7a4280962fc4b32f173b3d4bdb9",
+      "width": 612,
+      "height": 792,
+      "author_release_approval": "Chloe approved full private illustrated article: kk publish"
+    },
+    "/journal/jennifer-gave-the-devil-a-roommate/assets/last-seraph-figure-concept.jpg": {
+      "kind": "quoted_source",
+      "source": "Jennifer Rehnay 2013 early book-cover mock-up, reproduced for discussion",
+      "sha256": "b129bd48075489df096914f2290b34964135d5bba42dec8385bb0b2ed50e9e9d",
+      "width": 612,
+      "height": 792,
+      "author_release_approval": "Chloe approved full private illustrated article: kk publish"
     }
   }
 }
