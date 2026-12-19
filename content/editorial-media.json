@@ -4952,6 +4952,38 @@
       "width": 1080,
       "height": 1350,
       "author_release_approval": "2026-12-18"
+    },
+    "/journal/i-gave-myself-the-window/assets/moonlight.jpg": {
+      "kind": "ai_art",
+      "source": "Exact frame from approved Time to Pretend master a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6. New AI-assisted performance. Original photographic references JonyRose.",
+      "sha256": "05a2aaa43b9460aba9cd201ada2841cac87999ee3d8d6096b6e0e16815110331",
+      "width": 1080,
+      "height": 1350,
+      "author_release_approval": "Approved revision 2 in current conversation"
+    },
+    "/journal/i-gave-myself-the-window/assets/jonyrose-silver-original.jpg": {
+      "kind": "quoted_source",
+      "source": "JonyRose historical silver-dress photograph. Wardrobe Pink B Couture. Exact original, no edit.",
+      "sha256": "bb2cea261ae5b7c3ba358fe9ef90efcc83226cd9913c5eb0ec26c05bdb49c597",
+      "width": 360,
+      "height": 558,
+      "author_release_approval": "Approved revision 2 in current conversation"
+    },
+    "/journal/i-gave-myself-the-window/assets/release.jpg": {
+      "kind": "ai_art",
+      "source": "Exact frame from approved Time to Pretend master a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6. New AI-assisted performance. Original photographic references JonyRose.",
+      "sha256": "fb731b1d5a30438aa039115e07ec35598070c905da7047a33388e1b0845fba39",
+      "width": 1080,
+      "height": 1350,
+      "author_release_approval": "Approved revision 2 in current conversation"
+    },
+    "/journal/i-gave-myself-the-window/assets/curls.jpg": {
+      "kind": "ai_art",
+      "source": "Exact frame from approved Time to Pretend master a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6. New AI-assisted performance. Original photographic references JonyRose.",
+      "sha256": "9f1b21c4731278989e0bd8b87abb678a1616b130f8671f36901c66de90fb4ae7",
+      "width": 1080,
+      "height": 1350,
+      "author_release_approval": "Approved revision 2 in current conversation"
     }
   }
 }
