@@ -1190,7 +1190,13 @@
       "captions_url": "/poetry/poem-33/love-spell-bottle.en.vtt",
       "preview_image": "/poetry/poem-33/poster.jpg",
       "preview_alt": "Chloe tilts a cobalt star bottle over her closed eyelid.",
-      "credits": "Poem and self-portrait by Chloe Starr. Original shoot styling and creative direction by Tiffany Stewart. Archival glass and vapor from Germaine Dulac’s The Seashell and the Clergyman (1928). An OMPOM poetry film."
+      "credits": "Poem and self-portrait by Chloe Starr. Original shoot styling and creative direction by Tiffany Stewart. Archival glass and vapor from Germaine Dulac’s The Seashell and the Clergyman (1928). An OMPOM poetry film.",
+      "poster": {
+        "image": "/poetry/poem-33/love-spell-bottle-nocturne.jpg",
+        "alt": "Chloe knocks from inside a cobalt star bottle. Forty-eight film stills fill the glass around her on a midnight blue poster.",
+        "width": 1200,
+        "height": 1800
+      }
     },
     "presentation": {
       "tone": "paper",
