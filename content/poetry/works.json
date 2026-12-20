@@ -1185,7 +1185,12 @@
     "visibility": "public",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "video_url": "/poetry/poem-33/love-spell-bottle.mp4",
+      "captions_url": "/poetry/poem-33/love-spell-bottle.en.vtt",
+      "preview_image": "/poetry/poem-33/poster.jpg",
+      "preview_alt": "Chloe tilts a cobalt star bottle over her closed eyelid.",
+      "credits": "Poem and self-portrait by Chloe Starr. Original shoot styling and creative direction by Tiffany Stewart. Archival glass and vapor from Germaine Dulac’s The Seashell and the Clergyman (1928). An OMPOM poetry film."
     },
     "presentation": {
       "tone": "paper",
@@ -1201,7 +1206,18 @@
         "date": null
       }
     ],
-    "display_number": "32"
+    "display_number": "32",
+    "film_page": {
+      "title": "Love Spell Bottle",
+      "description": "She wants someone to want her. She puts a drop of perfume on each eyelid and throws open the shutters. The courtyard is empty.",
+      "runtime": "46 seconds",
+      "aspect": "45 / 22",
+      "layout": "landscape",
+      "publication_status": "published",
+      "presentation": "authored",
+      "poster_width": 1440,
+      "poster_height": 704
+    }
   },
   {
     "id": "poetry-34",
