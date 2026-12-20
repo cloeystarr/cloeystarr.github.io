@@ -3,6 +3,7 @@
   "updated": "2026-12-19",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "taschka-had-already-booked-the-models",
     "i-gave-myself-the-window",
     "the-breakup-came-with-a-makeup-change",
     "lets-run-it-back-sanjaya-das",
@@ -5276,6 +5277,94 @@
       "reviewed": true,
       "review_date": "2026-12-19",
       "author_release_approval": "2026-12-19"
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/artist-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.taschkaturnquist.com/connect",
+      "sha256": "61e3569dd4569caa0ba63b3e572b94c0e1a406b0fe78ecab15b95b5c7dba5d76",
+      "width": 2316,
+      "height": 3088,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/natural-seated.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.taschkaturnquist.com/",
+      "sha256": "57d84d6b212b0edb0d8b47fdcf1f31c1264bfa7b2213c992de006db7a171380c",
+      "width": 527,
+      "height": 823,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/natural-bw.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.taschkaturnquist.com/",
+      "sha256": "89d420215d305043e3d9972b17b30e210ed422e7612edeb63e051aef0e99fcad",
+      "width": 527,
+      "height": 823,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/jordan-web.jpg": {
+      "kind": "quoted_source",
+      "source": "https://taschkaturnquist.wordpress.com/2013/12/16/www-taschkaturnquist-com-jordan-monaghan/",
+      "sha256": "ffff8dfeca8deeeaf50c333f6f67724b0479db2fcdb617ec386d74b6e25bac6a",
+      "width": 1200,
+      "height": 1800,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/you-forgot-to-look-01.jpg": {
+      "kind": "quoted_source",
+      "source": "https://contributormagazine.com/fashion-story-you-forgot-to-look/",
+      "sha256": "00e62a4328c995c7de1bc884a66ceab97a7d9408de4ee9b1e081a977795dbca3",
+      "width": 1700,
+      "height": 1200,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/you-forgot-to-look-03.jpg": {
+      "kind": "quoted_source",
+      "source": "https://contributormagazine.com/fashion-story-you-forgot-to-look/",
+      "sha256": "ed12f5cddd9cffced46e98eb6c8fcd3e560a3533e4a4e09ba49dbca46de0f1d0",
+      "width": 1700,
+      "height": 1200,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/original-reference-board.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.taschkaturnquist.com/",
+      "sha256": "f114658a90ee704583c9a3b9ff057de9133d1836246ff2a585fee0935a43f019",
+      "width": 2200,
+      "height": 1600,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.taschkaturnquist.com/connect",
+      "sha256": "989cbeda99730f3ef65810815af1c5fd625de2caffe7b7f2a8b72c89d87dc705",
+      "width": 1280,
+      "height": 720,
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
     }
   }
 }
