@@ -5365,6 +5365,105 @@
       "review_date": "2026-12-19",
       "author_release_approval": "2026-12-19",
       "method": "Credited artist work discussed directly in the spotlight; full photographic composition retained. Source reference board is a layout of originals, not a generated identity master."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-original-beauty-detail.jpg": {
+      "kind": "quoted_source",
+      "sha256": "aa035f967b0a96e641406229816cbe086f4910b4d5dd29e835c8eabff3e2460d",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 467,
+      "height": 350,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-original-raised-arms-detail.jpg": {
+      "kind": "quoted_source",
+      "sha256": "5affa2fa4c343b86aad36b1eaf64f8b2e2aaf0e9032ec8dddd877a5f7ccbcf7c",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 336,
+      "height": 425,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-front-v1.png": {
+      "kind": "ai_art",
+      "sha256": "0ba435581964295f796ac85ba5c07bcabf125c74ba8846a647454930e280b3f6",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 1085,
+      "height": 1450,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-facing-left-v1.png": {
+      "kind": "ai_art",
+      "sha256": "c2e3ce2a0439602c99c7da79e1c4705b6ae4c087178b057dcb5961cb3291cbe0",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 1086,
+      "height": 1448,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-facing-right-v1.png": {
+      "kind": "ai_art",
+      "sha256": "d1b21309b5219fdaaf066821a7804dcf4d93c32a8113ac3a2835bebd05cb9c03",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 1086,
+      "height": 1448,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-rear-v1.png": {
+      "kind": "ai_art",
+      "sha256": "38ae317c010aff80da77587eb1b6a3334acb65ed258716c487107fca52afecc2",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 1086,
+      "height": 1448,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-character-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "sha256": "0d900b0e87efa0703d4f50ed8638d61cc71c10c3cd02bd17cca0abde8df53f71",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 2520,
+      "height": 3600,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-pink-character-sheet-v1.png": {
+      "kind": "ai_art",
+      "sha256": "1d5e68f4cca8cfd66b912edb39aca12d48efc3781af8a12c7b1161e62ee8ea30",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 2520,
+      "height": 3600,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/jonyrose-had-plans/assets/jonyrose-podcast-cover.jpg": {
+      "kind": "ai_art",
+      "sha256": "f5770de18cc54d8e4b00a26f4800d564095c1fa8a5a2be6c7c03673e16562f8d",
+      "source": "JonyRose photographic source; Chloe Starr model and present-day character direction. Exact four-view references accepted by Chloe December19,2026.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19",
+      "width": 1280,
+      "height": 720,
+      "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
     }
   }
 }
