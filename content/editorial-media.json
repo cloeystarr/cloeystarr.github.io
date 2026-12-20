@@ -3,6 +3,7 @@
   "updated": "2026-12-19",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "could-we-be-in-love-on-the-same-day",
     "i-was-never-going-to-read",
     "taschka-had-already-booked-the-models",
     "i-gave-myself-the-window",
@@ -1582,7 +1583,7 @@
       "sha256": "a0cd0846969ba97cbc2de9d5f0dc5d5c46269633c278e04e03593bf5b05df1f0",
       "source": "https://www.youtube.com/watch?v=deQsLCgNn50",
       "reviewed": "2026-11-19",
-      "method": "Credited excerpt of KERNEL × Parallel Studios commissioned animation; title and credit from approved film",
+      "method": "Credited excerpt of KERNEL \u00d7 Parallel Studios commissioned animation; title and credit from approved film",
       "width": 1280,
       "height": 720
     },
@@ -1760,7 +1761,7 @@
       "sha256": "7288ab269245672bfb44e2e43d108350def8e5dd05d3bc88558a4613a5c1e582",
       "source": "/assets/editorial/mirror-parallel-universes-2026-11-29/original-courtyard-paintings.jpg",
       "reviewed": "2026-12-01",
-      "method": "Exact original courtyard photograph with Chloe’s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
+      "method": "Exact original courtyard photograph with Chloe\u2019s paintings; explicitly requested by Chloe December 1, 2026. Original preserved unchanged, full-size visually reviewed.",
       "width": 1066,
       "height": 1600
     },
@@ -1769,7 +1770,7 @@
       "sha256": "fe95bd6b31efe219478f41cd4f4a06528317b75b3a66f45c435dab8a5a33379a",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 565,
       "height": 539
     },
@@ -1778,7 +1779,7 @@
       "sha256": "a27ef971ddc9e33c7ac2eed336d3a53db8addbf8e1b475cb1cb367a22fa81e30",
       "reviewed": "2026-12-04",
       "source": "David T. Pang original photograph",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1066,
       "height": 1600
     },
@@ -1787,7 +1788,7 @@
       "sha256": "ffce9fdf9e9c0ee982ceecb79a6f27e6b27a2708c5246003f36c8930c7fe66d3",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1086,
       "height": 1448
     },
@@ -1796,7 +1797,7 @@
       "sha256": "195bcb44e230cfd4daa7068df2cc3965920c7cc89e35d50fada513c9c52a6855",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 513,
       "height": 467
     },
@@ -1805,7 +1806,7 @@
       "sha256": "cf09f27f43a79732f0adeed4ff53ff24412695fbefdeccdc179c364cdd20046a",
       "reviewed": "2026-12-04",
       "source": "Chloe Starr approved film look-development or new manga artwork",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1024,
       "height": 1536
     },
@@ -1814,7 +1815,7 @@
       "sha256": "384ffd10726a21b0922adf4a20948bd1b4e19265daa5eb8d1cc240e78488e9b3",
       "reviewed": "2026-12-04",
       "source": "David T. Pang original photograph",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 1066,
       "height": 1600
     },
@@ -1823,7 +1824,7 @@
       "sha256": "0dbcf9e7fe2249f8e61dd181d02d83960f591c3973fa149ea05f5c44790b34a2",
       "reviewed": "2026-12-04",
       "source": "Elizabeth Elder / @emackphoto; linked reference",
-      "method": "Exact reviewed asset, preserved unchanged at Chloe’s explicit request. Original-versus-AI comparison and adjacent credits.",
+      "method": "Exact reviewed asset, preserved unchanged at Chloe\u2019s explicit request. Original-versus-AI comparison and adjacent credits.",
       "width": 3113,
       "height": 4096
     },
@@ -1894,12 +1895,12 @@
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 2400,
       "height": 1600,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/david-portrait-v1.png": {
       "kind": "ai_photo",
       "sha256": "a4630efe482ae0b9293d1f48308abd3897dfc9727f732748c58ba92c38dd0614",
-      "source": "Editorial portrait from Tea Roots’ David Pang source photograph, with source likeness retained.",
+      "source": "Editorial portrait from Tea Roots\u2019 David Pang source photograph, with source likeness retained.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1122,
@@ -1910,12 +1911,12 @@
     "/assets/editorial/david-pang-after-the-photograph/green-original.jpg": {
       "kind": "quoted_source",
       "sha256": "7288ab269245672bfb44e2e43d108350def8e5dd05d3bc88558a4613a5c1e582",
-      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe\u2019s explicit request to show the camera originals beside the films.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1066,
       "height": 1600,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/olympia-original.jpg": {
       "kind": "quoted_source",
@@ -1925,12 +1926,12 @@
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1440,
       "height": 959,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/brandon-typewriter-editorial-v1.png": {
       "kind": "ai_photo",
       "sha256": "603c632d741592a2ddba3ba5a3018ec5fe037e88e8274eafa7ed3d1679ae19d8",
-      "source": "Brandon Caffey living-room source photograph, with Chloe’s direct shared-home identification.",
+      "source": "Brandon Caffey living-room source photograph, with Chloe\u2019s direct shared-home identification.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1536,
@@ -1941,12 +1942,12 @@
     "/assets/editorial/david-pang-after-the-photograph/white-original.jpg": {
       "kind": "quoted_source",
       "sha256": "384ffd10726a21b0922adf4a20948bd1b4e19265daa5eb8d1cc240e78488e9b3",
-      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe\u2019s explicit request to show the camera originals beside the films.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1066,
       "height": 1600,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/venus-original.jpg": {
       "kind": "quoted_source",
@@ -1956,7 +1957,7 @@
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1440,
       "height": 1800,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/venus-light-editorial-v1.png": {
       "kind": "ai_art",
@@ -2006,7 +2007,7 @@
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1440,
       "height": 1919,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/podcast-cover.jpg": {
       "kind": "ai_art",
@@ -2046,7 +2047,7 @@
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 3113,
       "height": 4096,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/venus-reclining-fashion-v1.png": {
       "kind": "ai_art",
@@ -2091,32 +2092,32 @@
     "/assets/editorial/david-pang-after-the-photograph/gold-original.jpg": {
       "kind": "quoted_source",
       "sha256": "41b7dfdcf4b0bdb86717b60e000fcd29cad5cc69f3d0cf567a130b41baf3ed4f",
-      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe\u2019s explicit request to show the camera originals beside the films.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 800,
       "height": 533,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/dark-original.jpg": {
       "kind": "quoted_source",
       "sha256": "caea5ecd26cb098bf274f564466345b353f9dd62e6dde920d3c80b740574a6c1",
-      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe\u2019s explicit request to show the camera originals beside the films.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1066,
       "height": 1600,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/river-original.jpg": {
       "kind": "quoted_source",
       "sha256": "cecbc1a5dce91f4743781ddbe5949d3f5afa6d8bc35acd2e311f12b2002ea538",
-      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe’s explicit request to show the camera originals beside the films.",
+      "source": "David T. Pang original photograph, quoted as the subject artwork at Chloe\u2019s explicit request to show the camera originals beside the films.",
       "reviewed": "2026-12-04",
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 1066,
       "height": 1600,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/assets/editorial/david-pang-after-the-photograph/wildfire-card.png": {
       "kind": "quoted_source",
@@ -2126,7 +2127,7 @@
       "author_acceptance": "Approved complete recut and publication December4,2026.",
       "width": 379,
       "height": 567,
-      "method": "Original artwork/reference preserved at the author’s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
+      "method": "Original artwork/reference preserved at the author\u2019s explicit request; quoted as the work under discussion, not relabelled as a new editorial photograph."
     },
     "/journal/what-is-an-old-photograph-worth-now/images/jonyrose-original-alternate.jpg": {
       "kind": "quoted_source",
@@ -2446,7 +2447,7 @@
     },
     "/journal/after-the-model-maker-moves-on/assets/coat.png": {
       "kind": "ai_art",
-      "source": "Chloe Starr’s supplied source material, interpreted as manga",
+      "source": "Chloe Starr\u2019s supplied source material, interpreted as manga",
       "sha256": "db370138cb71ef20bb232b67164109e39ee907f24c240c0bbef4fafde2f3c22c",
       "reviewed": "2026-12-12",
       "method": "Author-selected manga direction or established series composition; visually reviewed",
@@ -2464,7 +2465,7 @@
     },
     "/journal/after-the-model-maker-moves-on/assets/manga/arrival.png": {
       "kind": "ai_art",
-      "source": "Chloe Starr’s supplied source material, interpreted as manga",
+      "source": "Chloe Starr\u2019s supplied source material, interpreted as manga",
       "sha256": "828c034a1f69fe4a2875f77b850fb6fc13d6dcf72eed1b4ec8c79ed6908666f9",
       "reviewed": "2026-12-12",
       "method": "Author-selected manga direction or established series composition; visually reviewed",
@@ -2473,7 +2474,7 @@
     },
     "/journal/after-the-model-maker-moves-on/assets/manga/witch-room.png": {
       "kind": "ai_art",
-      "source": "Chloe Starr’s supplied source material, interpreted as manga",
+      "source": "Chloe Starr\u2019s supplied source material, interpreted as manga",
       "sha256": "41bc0aa626424205d169c744f67f4e1e22f36c7545c4224cf538ed44d9092cf7",
       "reviewed": "2026-12-12",
       "method": "Author-selected manga direction or established series composition; visually reviewed",
@@ -2618,7 +2619,7 @@
     "/assets/editorial/i-am-filled-with-light/podcast-cover.jpg": {
       "kind": "ai_art",
       "sha256": "15fdb5f76702f3919fe198bc87c0a4aa9b8772ec9b827d156caa572220570d1a",
-      "source": "Established author-approved Portals podcast series illustration, with this episode’s title and solo Ancient Witch credits",
+      "source": "Established author-approved Portals podcast series illustration, with this episode\u2019s title and solo Ancient Witch credits",
       "reviewed": "2026-12-13",
       "method": "Existing series artwork preserved; title, host label and runtime typeset in video render; full-size cover reviewed",
       "width": 1280,
@@ -2776,7 +2777,7 @@
     "/journal/katy-shayne-kept-the-strange-part/assets/podcast-cover.jpg": {
       "kind": "quoted_source",
       "sha256": "f613c18dc8e4ae7e72dd6314c61f3d8c61ca727c61f897d2b5d799dc05bfb305",
-      "source": "Original distribution layout quoting Katy Shayne’s 2017 KALTBLUT artwork with attached credit",
+      "source": "Original distribution layout quoting Katy Shayne\u2019s 2017 KALTBLUT artwork with attached credit",
       "reviewed": "2026-12-14",
       "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
       "width": 1280,
@@ -2785,7 +2786,7 @@
     "/journal/katy-shayne-kept-the-strange-part/assets/podcast-cover-v2.jpg": {
       "kind": "quoted_source",
       "sha256": "a1c160a16d3aa25224e68d58d173a5321803f3cfbc3120ee2344e57f01a7aba3",
-      "source": "Original distribution layout quoting Katy Shayne’s 2017 KALTBLUT artwork with attached credit",
+      "source": "Original distribution layout quoting Katy Shayne\u2019s 2017 KALTBLUT artwork with attached credit",
       "reviewed": "2026-12-14",
       "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
       "width": 1280,
@@ -2902,7 +2903,7 @@
     "/journal/cody-hamilton-and-the-240-glue-sticks/assets/podcast-cover.jpg": {
       "kind": "quoted_source",
       "sha256": "ce387d288667a6815a6c0580afd6a281e978c8aa72ff8a36a0f0284aa75a609b",
-      "source": "Reviewed episode cover quoting Cody Hamilton’s French Press photograph, with on-screen credit.",
+      "source": "Reviewed episode cover quoting Cody Hamilton\u2019s French Press photograph, with on-screen credit.",
       "reviewed": "2026-12-14",
       "method": "Specific intact artist work discussed in the exact illustrated spotlight and visual podcast approved by Chloe December14. Original source composition retained, no AI redraw.",
       "width": 1280,
@@ -3037,7 +3038,7 @@
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/crown-original.jpg": {
       "kind": "quoted_source",
       "sha256": "b5662fa5a0d638e2077647894a63d8322d7fa3bd50ddc8ac05f632c00302a584",
-      "source": "Original portrait matched to Chloe’s supplied image; October11,2012 camera date, matched shoot and gallery-delivery correspondence. Exact photographer credit provisional, as stated in article.",
+      "source": "Original portrait matched to Chloe\u2019s supplied image; October11,2012 camera date, matched shoot and gallery-delivery correspondence. Exact photographer credit provisional, as stated in article.",
       "width": 3861,
       "height": 2574
     },
@@ -3046,7 +3047,7 @@
       "sha256": "25f6f3cb027b6a62f49571848209a3dd383622dde59319aff963d05b14733fee",
       "width": 1000,
       "height": 1252,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3055,7 +3056,7 @@
       "sha256": "82a9df6bde441f64d490e0d84a16c9ea4e9409a463d1dedd22bf8d429092cff0",
       "width": 1000,
       "height": 1429,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3064,7 +3065,7 @@
       "sha256": "2ee21dde2c65fe914d0cf6ff9f4c652af23ee986daef266a1991d2846b2b20ac",
       "width": 1000,
       "height": 667,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3085,7 +3086,7 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-portrait.webp": {
       "kind": "quoted_source",
       "sha256": "d3f5468abe988f38a6b2575e83f309e07cc543c297eb95f8e77a5afe4e202916",
-      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "source": "Original photo captions and the photographer\u2019s official studio portfolio.",
       "width": 2500,
       "height": 2000,
       "revision": 2
@@ -3093,7 +3094,7 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/typewriter.jpg": {
       "kind": "quoted_source",
       "sha256": "bf03a0df6ecac1159d01e84a618764efa2da6586d82c3b3ae7dbf6f8336a3d2c",
-      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "source": "Original photo captions and the photographer\u2019s official studio portfolio.",
       "width": 2400,
       "height": 1600,
       "revision": 2
@@ -3108,7 +3109,7 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/champagne-headshot.webp": {
       "kind": "quoted_source",
       "sha256": "eae040ec718484d98dfd0b1fe27d33bb0be319e68b530ed04bd4819ea1fb3f88",
-      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "source": "Original photo captions and the photographer\u2019s official studio portfolio.",
       "width": 750,
       "height": 600,
       "revision": 2
@@ -3186,7 +3187,7 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-01.jpg": {
       "kind": "quoted_source",
       "sha256": "877f89a53872f16c52c67cdaebc4c72dce8218b016f7c63e8b4ebb3489f91911",
-      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "source": "Original photo captions and the photographer\u2019s official studio portfolio.",
       "width": 771,
       "height": 771,
       "revision": 2
@@ -3194,7 +3195,7 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/earlier-lace-02.jpg": {
       "kind": "quoted_source",
       "sha256": "f7f9512dbffd9e17af717918410bf83b84c65dda8eb400499fa21c2db656ace5",
-      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "source": "Original photo captions and the photographer\u2019s official studio portfolio.",
       "width": 1080,
       "height": 1080,
       "revision": 2
@@ -3202,7 +3203,7 @@
     "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-branstetter-podcast-cover-v2.jpg": {
       "kind": "quoted_source",
       "sha256": "e0e1a2709fae65983237e776d41ed1bf1b2808d5dfb13b10d683f7f22d27a4dd",
-      "source": "Original photo captions and the photographer’s official studio portfolio.",
+      "source": "Original photo captions and the photographer\u2019s official studio portfolio.",
       "width": 1280,
       "height": 720,
       "revision": 2
@@ -3476,7 +3477,7 @@
       "sha256": "b54b0b69bd27de68fde926dc883edae17a37345798114380ab86f1c6f4aabad6",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3485,7 +3486,7 @@
       "sha256": "3964d8f7f6d369d4da675df82f0e2471a4b3c2a0e121ab5d167d209f3d8b52a7",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3494,7 +3495,7 @@
       "sha256": "ac353a42e5fa53f46255f45d7f7b8ce02b43828959258d0dadc6180926ec1c01",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-black-lace-sheet-v1",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3506,7 +3507,7 @@
       "sha256": "14b9835e2b886def75dde9599fbf6cee86de1651bc239d47028dfea6dd60a6e0",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3515,7 +3516,7 @@
       "sha256": "825522227751b5c5d47845dab26f00313d7384b8c9459ac75369a274d8a29bce",
       "width": 3682,
       "height": 2455,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3524,7 +3525,7 @@
       "sha256": "e5b36709daed185ce7f4035c2ec86afb11fefdbe05ba8beeaba9dd3755ce196e",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-cardigan-sheet-v1",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3536,7 +3537,7 @@
       "sha256": "da03312452155f70b3734404b6d11581ea2cce374f2e27b87ccbef1287a8fe26",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3545,7 +3546,7 @@
       "sha256": "20aeb247cb0a40ee0c57e94fe28c387277f78ea787578689cd288a27e64c6bb2",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3554,7 +3555,7 @@
       "sha256": "57b62437094f45bd13bed779c53571efdc3b90ef0c327144cb2031b81cf70856",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-colorblock-sheet-v2",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3566,7 +3567,7 @@
       "sha256": "e79183af45263bdbf46762be4df1f7ad6c4d6faf6cd947988ff595939f01b4d0",
       "width": 1280,
       "height": 720,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3575,7 +3576,7 @@
       "sha256": "9575e557cf6b69b5d3fb5b52cfd41c1041d776a0f285ea0dc410d2b2cc797705",
       "width": 1024,
       "height": 1536,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-cream-night-front-v2",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3587,7 +3588,7 @@
       "sha256": "53ffda3c5f033a20d697a58aad68e17a716c9e688a45502922a0e70584a222d0",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3596,7 +3597,7 @@
       "sha256": "7a17470461d431ea8850284259f3c2ce3c2d4b73ee107598dd186a0c1e762048",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3605,7 +3606,7 @@
       "sha256": "319e342bd9819b6c5394d05d5df3f04c087ff73d726b95e8f9fd150ba5a5d4b5",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3614,7 +3615,7 @@
       "sha256": "55760cfb3b7491bc1838c6dee4838bf48cd74e3cb729deb5282e63a420107238",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3623,7 +3624,7 @@
       "sha256": "8d6fb49f23e71fe9dde644f903e9d9c76d439811b1b6b958d76df721de50d62b",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3632,7 +3633,7 @@
       "sha256": "3b99f8690fc858b5d668f21b5ca6f6dc9ae701d26c1fe2cf971cd91225e48c62",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-garage-sheet-v2",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3644,7 +3645,7 @@
       "sha256": "825522227751b5c5d47845dab26f00313d7384b8c9459ac75369a274d8a29bce",
       "width": 3682,
       "height": 2455,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3653,7 +3654,7 @@
       "sha256": "609e6ffd70a1663233e85b28d3c2280856bef951273bbcf8ea4d507b322e420d",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-metallic-sheet-v1",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3665,7 +3666,7 @@
       "sha256": "634bbba3c2691870e2b0cce0ed521cec76191dc5e263c5a0902a2b2c2836c6a8",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3674,7 +3675,7 @@
       "sha256": "d97b77eaddf5f4b673015dd79a4d2b93163162aa6731a43707b5d93735e4d07c",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3683,7 +3684,7 @@
       "sha256": "039dda6994b775045017e2015f1ae7f356b950bb4fa3c19cd4b076983bd504e2",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3692,7 +3693,7 @@
       "sha256": "cf4c23f23bb60de64d29cfd76fe278b12e6c16b2b96653411efe3f4f96966247",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-rose-sheet-v1",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3704,7 +3705,7 @@
       "sha256": "39377819c37633d5b968cb8b0ae54edb6194c8ed079ca6693a2b401bcf94df8c",
       "width": 1024,
       "height": 1536,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-sf-editorial-v2",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3716,7 +3717,7 @@
       "sha256": "553ce4bbd6b97a468f0aaa74629adcfee1277d09dc1b7d62f146f7fddd89d6b4",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3725,7 +3726,7 @@
       "sha256": "d27c421f7cad1423874f25096d328113c01781911b06a141a8dc25a3bf1d25ea",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3734,7 +3735,7 @@
       "sha256": "10588a5fe2655cf2f23927e6689a3306416ce3db5c85d9af84ec225304499460",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3743,7 +3744,7 @@
       "sha256": "c260ece5120f99a65dcf033dddc94737de6be39e79c47f7eae015375ac5137be",
       "width": 1218,
       "height": 1292,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-cathy-tall-hat-sheet-v2",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3755,7 +3756,7 @@
       "sha256": "d5d846c76c6350f6aad729f900d11811454cd914ce2590fa30c9d5502f9f4f4a",
       "width": 1254,
       "height": 1254,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "treatment": "cathy-approved-crown-four-view-v2",
       "reviewed": true,
       "review_date": "2026-12-17",
@@ -3767,7 +3768,7 @@
       "sha256": "b8ace0309a8362d03d7e861e6229ad86cae2fb7e1f04fc1ba30a0c746ea7a5c4",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3776,7 +3777,7 @@
       "sha256": "d97b77eaddf5f4b673015dd79a4d2b93163162aa6731a43707b5d93735e4d07c",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3785,7 +3786,7 @@
       "sha256": "634bbba3c2691870e2b0cce0ed521cec76191dc5e263c5a0902a2b2c2836c6a8",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3794,7 +3795,7 @@
       "sha256": "8c4c61646e33b1a788ff342b4149d1d67060b503fea2bb1faf614c9810ff0095",
       "width": 3861,
       "height": 2574,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3803,7 +3804,7 @@
       "sha256": "553ce4bbd6b97a468f0aaa74629adcfee1277d09dc1b7d62f146f7fddd89d6b4",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -3812,7 +3813,7 @@
       "sha256": "f053970bf80d8e2a1f0f4b7166107475fda2755436abc74286377d95881354a1",
       "width": 2574,
       "height": 3861,
-      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
+      "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu\u2019s official portfolio and biography: https://www.cathysunu.com/",
       "author_release_approval": "2026-12-17",
       "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
     },
@@ -4271,7 +4272,7 @@
       "sha256": "d01c80b8b12ed02079fcac33ecc491762f56af12f2626b323647140640ea76e7",
       "width": 1080,
       "height": 740,
-      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan\u2019s Reel. https://youtube.com/shorts/RASjz0dkIRU",
       "author_release_approval": "2026-12-17",
       "reviewed": true,
       "treatment": "star-thief-happywan-blue-hour",
@@ -4291,7 +4292,7 @@
       "sha256": "eaab5c70c0f707797e44d745c63e8d9e16a94f3e6e533ae9db213db1d1c76aae",
       "width": 960,
       "height": 720,
-      "source": "1895 film quotation, Louis Lumière, Workers Leaving the Lumière Factory, version I, Wikimedia Commons.",
+      "source": "1895 film quotation, Louis Lumi\u00e8re, Workers Leaving the Lumi\u00e8re Factory, version I, Wikimedia Commons.",
       "author_release_approval": "2026-12-17"
     },
     "/journal/star-thief/art/yellow.jpg": {
@@ -4323,7 +4324,7 @@
       "sha256": "9c286ddf257dc028dbd3feea1704e5d6e0bc0c6833b7a1fdf597cde5e805c295",
       "width": 1080,
       "height": 740,
-      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan\u2019s Reel. https://youtube.com/shorts/RASjz0dkIRU",
       "author_release_approval": "2026-12-17",
       "reviewed": true,
       "treatment": "star-thief-happywan-angel",
@@ -4351,7 +4352,7 @@
       "sha256": "b89b599ced5b4746770c11e25dab73c3d8499c1fb3c1bd21379bf158174018da",
       "width": 1080,
       "height": 740,
-      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan\u2019s Reel. https://youtube.com/shorts/RASjz0dkIRU",
       "author_release_approval": "2026-12-17",
       "reviewed": true,
       "treatment": "star-thief-happywan-reach",
@@ -4379,7 +4380,7 @@
       "sha256": "499f988149b6de0f130d2b02c957883a56ad0cbe96464b3779a7b3e0dbf24e1b",
       "width": 1080,
       "height": 740,
-      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan’s Reel. https://youtube.com/shorts/RASjz0dkIRU",
+      "source": "Chloe Starr, Star Thief, HappyWan AI performance recast of Danielle Marcan\u2019s Reel. https://youtube.com/shorts/RASjz0dkIRU",
       "author_release_approval": "2026-12-17",
       "reviewed": true,
       "treatment": "star-thief-happywan-sunlight",
@@ -4938,7 +4939,7 @@
     },
     "/journal/i-gave-myself-the-window/assets/chain.jpg": {
       "kind": "ai_art",
-      "source": "Exact frame from Chloe Starr’s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
+      "source": "Exact frame from Chloe Starr\u2019s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
       "sha256": "2df9c73bf04723b3d0b77ece189bc6b710827802dcf0c734acaa93d5faf86990",
       "width": 1080,
       "height": 1350,
@@ -4946,7 +4947,7 @@
     },
     "/journal/i-gave-myself-the-window/assets/window.jpg": {
       "kind": "ai_art",
-      "source": "Exact frame from Chloe Starr’s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
+      "source": "Exact frame from Chloe Starr\u2019s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
       "sha256": "7c976f8a9ca58cf7acc95888fee95aa04b21a3dd1c591b263f816fccdf4cfa6c",
       "width": 1080,
       "height": 1350,
@@ -4954,7 +4955,7 @@
     },
     "/journal/i-gave-myself-the-window/assets/crown.jpg": {
       "kind": "ai_art",
-      "source": "Exact frame from Chloe Starr’s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
+      "source": "Exact frame from Chloe Starr\u2019s23second Time to Pretend, SHA256a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6; original photographic references JonyRose; new concert/window reconstructions inspired by Them Terribles Dreamers, Adam Hootnick / Resonance Interactive.",
       "sha256": "0ccadddec0a181e702b1e806a71ca4bb1e7393544466b3eadab1d557bd478703",
       "width": 1080,
       "height": 1350,
@@ -5018,7 +5019,7 @@
     },
     "/journal/monika-makes-room-for-the-noise/assets/monika-portrait.webp": {
       "kind": "quoted_source",
-      "source": "Karen Graham / Karen Melissa Photography, public Monika sound portrait story. Source retained privately; excerpt for critical discussion, not archive evidence of Chloe’s attendance.",
+      "source": "Karen Graham / Karen Melissa Photography, public Monika sound portrait story. Source retained privately; excerpt for critical discussion, not archive evidence of Chloe\u2019s attendance.",
       "sha256": "f221e53be30bece23c9fb4ddb697bed5161fd8f563bcc28423dae1b2c19c0f53",
       "width": 1200,
       "height": 1800,
@@ -5028,7 +5029,7 @@
     },
     "/journal/monika-makes-room-for-the-noise/assets/monika-sound.webp": {
       "kind": "quoted_source",
-      "source": "Karen Graham / Karen Melissa Photography, public Monika sound portrait story. Source retained privately; excerpt for critical discussion, not archive evidence of Chloe’s attendance.",
+      "source": "Karen Graham / Karen Melissa Photography, public Monika sound portrait story. Source retained privately; excerpt for critical discussion, not archive evidence of Chloe\u2019s attendance.",
       "sha256": "312dc7bd4be7ddada0538a0218dd265ab34bf703d020f29f62358c27a065fd51",
       "width": 1200,
       "height": 1800,
@@ -5273,7 +5274,7 @@
       "sha256": "05309ee73421d2f310403e5dab24c4294b34063990771c582f05b73cbba25d16",
       "width": 1200,
       "height": 1800,
-      "source": "Star Thief, Chloe Starr’s HappyWan AI recast of Danielle Marcan’s film and animation. https://www.youtube.com/shorts/RASjz0dkIRU",
+      "source": "Star Thief, Chloe Starr\u2019s HappyWan AI recast of Danielle Marcan\u2019s film and animation. https://www.youtube.com/shorts/RASjz0dkIRU",
       "method": "Authored poster assembled from the recast bedroom sequence using original star masks, cutouts and typography.",
       "reviewed": true,
       "review_date": "2026-12-19",
@@ -5519,6 +5520,87 @@
       "reviewed": true,
       "review_date": "2026-12-19",
       "source": "Original AI-illustrated imagined binding for this essay, not a publisher cover"
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/pulse.jpg": {
+      "kind": "ai_art",
+      "sha256": "6be78c408edcb2c5a544f15679433908bea92f06a39fd9549f72a8197f490eb2",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1440,
+      "height": 704
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/court.jpg": {
+      "kind": "ai_art",
+      "sha256": "f0f0b334cf7d2326613e322a7e6a68606d785d4da2ff09175ca9ca4640cbd197",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1440,
+      "height": 704
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/series-art.png": {
+      "kind": "ai_art",
+      "sha256": "1af7b45c24e48638ab74e019c03ef40442f140ff5cbbe8b2642872c4c9f2ef6b",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/knock.jpg": {
+      "kind": "ai_art",
+      "sha256": "205e81de1a35dd31001a1217aea5e7ac71355f4e1af59997de24ccbd8d28d936",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1440,
+      "height": 704
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/Nocturne.jpg": {
+      "kind": "ai_art",
+      "sha256": "3a07f72411aa776b4211875bf7ed2efc762dd0962c13dcbb7ce43e0ab3577b98",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1200,
+      "height": 1800
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/heel.jpg": {
+      "kind": "ai_art",
+      "sha256": "e79e50a0a2cb2581780699eb37b5111699f83f9b9f150eccbbf83fc1b3bd892c",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1440,
+      "height": 704
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/shutters.jpg": {
+      "kind": "ai_art",
+      "sha256": "b8bb3fde3258e24b875cdca5aae0b42c6ed732b88bb35d2f7890d30704e2ea8b",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1440,
+      "height": 704
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/angel.jpg": {
+      "kind": "ai_art",
+      "sha256": "9c286ddf257dc028dbd3feea1704e5d6e0bc0c6833b7a1fdf597cde5e805c295",
+      "source": "/journal/star-thief/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1080,
+      "height": 740
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/mark.jpg": {
+      "kind": "ai_art",
+      "sha256": "f9d187bb03587a235b6ee6435d0108321975318bd15df67643543c71ff3e1cbd",
+      "source": "/poetry/poem-33/",
+      "reviewed": "2026-12-19",
+      "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
+      "width": 1440,
+      "height": 704
     }
   }
 }
