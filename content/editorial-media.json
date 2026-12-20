@@ -77,7 +77,8 @@
     "jennifer-gave-the-devil-a-roommate",
     "monika-makes-room-for-the-noise",
     "jetta-blaine-past-the-candles",
-    "sarah-knapik-close-the-journal"
+    "sarah-knapik-close-the-journal",
+    "mark-sandstorm-before-the-music-starts"
   ],
   "assets": {
     "/assets/editorial/box-episode03/episode-poster.webp": {
@@ -5072,6 +5073,198 @@
       "reviewed": "2026-12-19",
       "method": "Unaltered source excerpt except web format and size; no generated likeness",
       "author_release_approval": "Chloe explicitly requests autonomous healer story after setting Mario aside and site, Medium, web-only Substack publication, no emails or notifications."
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/mark-selkie-reference-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "bb10dd42920a457ce8a4595950a76044fc740fcb3a616d1dbf443c7dcb92f9c9",
+      "width": 3600,
+      "height": 1490,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/selkie-right.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "4804c9dd55b75fea8726a85d9ec095306508828f09853a23de1e9661c6423cc8",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/deep-pedi.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "e05b353fdc5a015dbebc0705004419fc5dceecc217322cf735e965062ccc46f2",
+      "width": 1440,
+      "height": 1440,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-close-wildrose-v3.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "2f6862fa8c4be48f9f2339123a5ca81c6e7e4bd67e68d5b2ed3abfc74b3bf367",
+      "width": 1122,
+      "height": 1402,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/miaou-rear.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "16dc4836e334685a6ace59df4c513c1f5bd7c6f8f66abb1d8314341a84639097",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-wide-selkie-v3.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "8b6fee437448f75dac7a7cc3412afd96a8754debd49ec503d2ed742f5a5e7a93",
+      "width": 1126,
+      "height": 1397,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/rae-dance.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "65a3a9f982c8355ebb1cdd9f9d0456d3cfc1aa2a7f8deaa1572f01de54d9a060",
+      "width": 3840,
+      "height": 2560,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/mark-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "388a8dd9967efb909f7b9328c1e19416b421bdcdbd09142d1ca27ea8ef1db5ad",
+      "width": 612,
+      "height": 612,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/mark-wildrose-reference-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "3737d51ffd48e78d898fcfd0eaf33e42bfee002d3e88d5b466409fa1e2037cb3",
+      "width": 3600,
+      "height": 1490,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/miaou-left.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "b17fdd8aadf723f509259cfd0e9f82455ee42ea019dcafc343b1a577d889b3e1",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/wildrose-right.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "76c7257047ebec559c9618677696a0a8ad3e3ebb5ca17747bbb755765d508bd8",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-hands-real-face-v3.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "0b54c70fafd8e49ee804ccd15638522855c0f23a7a8e6afa296744c72f314c95",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/podcast-cover.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "61f1e1dc55e4d12b8c8d60dbe18e042f30ab538e164a7a20e34b4f12e69437f1",
+      "width": 1280,
+      "height": 720,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/wildrose-rear.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "cef3a859d2aeed283804f5a78066668e517216c95f83273c86e53645e98479dd",
+      "width": 1122,
+      "height": 1402,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/selkie-rear.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "803b57459eb134131882373a891c99551fd6871d9f4918aa04482fe01069e10e",
+      "width": 1124,
+      "height": 1399,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-hands-original.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "231748a3619faa5437cc58e5dd545ff5fb2b8bbc35c4649832be122bf78934b2",
+      "width": 1080,
+      "height": 1337,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/ancient-exe.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "01723c7cdca8d8f95ec10a9747809af07d65dc9a02847dad08e4e2247286e95e",
+      "width": 1440,
+      "height": 959,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/flygerian-jeff.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "82f5c3cda256552a6897767a9241c4e24e525b260388533457a824ba325d11a0",
+      "width": 1440,
+      "height": 960,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/rae-curtain-call.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "847f4e98827a65e931a8f048fb2652e54e2c0bad46f723b51e439ba59ee771b2",
+      "width": 3840,
+      "height": 2560,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/selkie-left.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "e181b3a37619d554758677f7aaeff28ddbf376f2d592fd1b1cb32c811b3a6b13",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/robert-margouleff.jpg": {
+      "kind": "quoted_source",
+      "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
+      "sha256": "0088abd35a85c5494b4185f0f2c9003ebaebce39da1fa9a5e22892958bd4c660",
+      "width": 1200,
+      "height": 800,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/wildrose-left.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "b5d791643415836c8405af4aa6d614b77a63230e9188409e9916c77ad226b603",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/mark-miaou-reference-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "64a7f104add8e1243557e783b5964316a2b0a27914af46419bb604401ffe4c57",
+      "width": 3600,
+      "height": 1490,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/references/miaou-right.png": {
+      "kind": "ai_art",
+      "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
+      "sha256": "682d40e515716857fe3dda5e22d41f695e0aa4c7675959fb2577cb621d1b8467",
+      "width": 1127,
+      "height": 1396,
+      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
     }
   }
 }
