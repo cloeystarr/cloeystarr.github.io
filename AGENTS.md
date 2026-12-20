@@ -11,3 +11,6 @@ For Portals prose, follow [the editorial voice standard](EDITORIAL-VOICE.md).
 Read Chloe's original writing before editing as her. No compulsory lessons,
 takeaways or morals. Preserve the authored journal editions and synchronize their
 content records; do not regenerate them from older section selections.
+
+
+Reader sharing: preserve bottom-of-article sharing on all new or rewritten journal pages. Include `/assets/editorial/article-sharing.css?v=20261220-1` in the head and deferred `/assets/editorial/article-sharing.js?v=20261220-1` before the body ends. No download flow. Native Instagram sharing depends on the reader’s device; LinkedIn opens its share composer. These controls do not authorize agent social posting.
