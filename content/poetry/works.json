@@ -176,7 +176,14 @@
       "preview_alt": "Locked opening cover for I Am Filled With Light, with complete yellow-and-red title and Chloe on the ridge",
       "credits": "Poem, voice and creative direction: Chloe Starr. Original photography: David T. Pang / Tea Roots.",
       "youtube_id": "7_g_ZEvKaIg",
-      "publication_date": "2026-12-13"
+      "publication_date": "2026-12-13",
+      "poster": {
+        "title": "I Am Filled With Light",
+        "image": "/poetry/poem-06/i-am-filled-with-light-poster.jpg",
+        "alt": "Chloe stands with luminous wings against a gold halo. A river runs through the skirt of her dress.",
+        "width": 1200,
+        "height": 1800
+      }
     },
     "presentation": {
       "tone": "paper",
@@ -343,7 +350,17 @@
     "visibility": "public",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "poster": {
+        "title": "Time to Pretend",
+        "image": "/poetry/poem-11/time-to-pretend-poster.jpg",
+        "alt": "A shower chain ends in a gold pendant. Above the waterline Chloe wears a crown. Below it her reflection has dark hair.",
+        "width": 1200,
+        "height": 1800
+      },
+      "runtime_seconds": 23,
+      "production_url": "/journal/i-gave-myself-the-window/",
+      "production_label": "Watch Time to Pretend and read “I pulled the chain and left the scene” ↗"
     },
     "presentation": {
       "tone": "midnight",
@@ -410,7 +427,14 @@
       "production_url": "/journal/coffee-photographs-become-a-film/",
       "credits": "Original photography: Katy Shayne. Poem, performance, voice and direction: Chloe Starr.",
       "preview_image": "/assets/poetry/coffee-cup-frame.jpg",
-      "preview_alt": "Chloe holding a patterned coffee cup, a frame from Coffee"
+      "preview_alt": "Chloe holding a patterned coffee cup, a frame from Coffee",
+      "poster": {
+        "title": "Coffee",
+        "image": "/poetry/coffee/coffee-poster.jpg",
+        "alt": "A gold-rimmed cup shows Chloe holding the same cup. Scenes from Coffee circle the base.",
+        "width": 1200,
+        "height": 1800
+      }
     },
     "presentation": {
       "tone": "turquoise",
@@ -582,7 +606,14 @@
       "credits": "Poem, recorded voice, self-portrait and art direction: Chloe Starr. Production edit and sound assembly: Codex.",
       "preview_image": "/assets/editorial/mirror-parallel-universes-2026-11-29/film-poster.jpg",
       "preview_alt": "Chloe in a magenta dress on a floating mirror, inside the film’s painted world",
-      "published_date": "2026-11-29"
+      "published_date": "2026-11-29",
+      "poster": {
+        "title": "Mirror Parallel Universes",
+        "image": "/poetry/poem-16/mirror-parallel-universes-poster.jpg",
+        "alt": "A pearl-framed hand mirror shows Chloe in a fuchsia dress stepping across a floating mirror. Tiny scenes encircle the glass.",
+        "width": 1200,
+        "height": 1800
+      }
     },
     "presentation": {
       "tone": "paper",

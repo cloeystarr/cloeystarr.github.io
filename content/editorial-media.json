@@ -5265,6 +5265,17 @@
       "width": 1127,
       "height": 1396,
       "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+    },
+    "/journal/star-thief/star-thief-poster.jpg": {
+      "kind": "ai_art",
+      "sha256": "05309ee73421d2f310403e5dab24c4294b34063990771c582f05b73cbba25d16",
+      "width": 1200,
+      "height": 1800,
+      "source": "Star Thief, Chloe Starr’s HappyWan AI recast of Danielle Marcan’s film and animation. https://www.youtube.com/shorts/RASjz0dkIRU",
+      "method": "Authored poster assembled from the recast bedroom sequence using original star masks, cutouts and typography.",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "author_release_approval": "2026-12-19"
     }
   }
 }

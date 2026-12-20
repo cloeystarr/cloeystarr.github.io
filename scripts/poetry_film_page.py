@@ -10,6 +10,17 @@ def figure(v,cls=''):
  return '<figure class="studio-image '+cls+'"><img src="'+E(v['src'])+'" width="'+str(v['width'])+'" height="'+str(v['height'])+'" alt="'+E(v['alt'])+'" loading="lazy" decoding="async"><figcaption>'+v['caption']+'</figcaption></figure>'
 def tweet(v):
  return '<figure class="studio-post"><figcaption>'+E(v['label'])+'</figcaption><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><p lang="en">'+E(v['text'])+'</p><a href="'+E(v['url'])+'">Chloe Starr · '+E(v['date'])+'</a></blockquote></figure>'
+def poster_styles(film):
+ return '<link rel="stylesheet" href="/assets/poetry/film-poster.css">' if film.get('poster') else ''
+
+def film_poster(film):
+ art=film.get('poster')
+ if not art:return ''
+ title=E(art['title']);src=E(art['image']);alt=E(art['alt'])
+ return (f'<figure class="film-poster"><a href="{src}" aria-label="Open the full-size {title} poster">'
+         f'<img src="{src}" width="{int(art["width"])}" height="{int(art["height"])}" alt="{alt}" loading="lazy" decoding="async"></a>'
+         f'<figcaption>{title} · <a href="{src}">View full poster</a></figcaption></figure>')
+
 def render(r,records):
  f=r['film'];d=r['film_page'];title=d['title'];url='/poetry/'+r['slug']+'/'
  vertical=asset('/assets/poetry/vertical.css');style=asset('/assets/poetry/film-pages.css');js=asset('/assets/poetry/film-pages.js')
@@ -23,7 +34,7 @@ def render(r,records):
   original='<div class="poem-original mirror-poem">'+E(rest)+'</div>'
  hero='<header class="work-opening page-width"><h1>'+E(title)+'<span class="punctuation" aria-hidden="true">.</span></h1><p class="work-byline">Chloe Starr · '+E(d['runtime'])+'</p></header>'
  film='<section class="cinema" id="film" aria-label="'+E(title)+' film"><div class="cinema-width"><figure class="film-stage vertical-stage"><div class="film-frame" style="--frame-ratio:'+E(d['aspect'])+';--frame-width:'+E(d['width_factor'])+'"><button class="youtube-facade" data-youtube-id="'+f['youtube_id']+'" aria-label="Play '+E(title)+'"><img src="'+E(f['preview_image'])+'" width="'+str(d['poster_width'])+'" height="'+str(d['poster_height'])+'" alt="'+E(f['preview_alt'])+'" fetchpriority="high"><span class="large-play" aria-hidden="true">▶</span></button></div><figcaption><a href="https://www.youtube.com/watch?v='+f['youtube_id']+'">Watch on YouTube</a></figcaption></figure></div></section>'
- poem='<section id="poem" class="page-width written-poem" aria-label="Poem by Chloe Starr"><h2>Poem</h2>'+original+'<a class="production-link" href="#making-of">About the film</a></section>'
+ poem='<section id="poem" class="page-width written-poem" aria-label="Poem by Chloe Starr"><h2>Poem</h2>'+original+film_poster(f)+'<a class="production-link" href="#making-of">About the film</a></section>'
  blocks='<section id="making-of" class="making-of page-width" aria-labelledby="making-title"><div class="section-heading"><p class="section-label">From the studio</p><h2 id="making-title">'+E(d['making_title'])+'</h2></div>'
  for b in d['blocks']:
   if b['type']=='prose':blocks+='<div class="studio-copy">'+(''if not b.get('title')else'<h3>'+E(b['title'])+'</h3>')+''.join('<p>'+t+'</p>'for t in b['paragraphs'])+'</div>'
@@ -39,6 +50,6 @@ def render(r,records):
   text=p['text'].split('\n')[0];return text if len(text)<90 else text[:87]+'…'
  nextwork='<nav class="other-poems page-width" aria-label="Other poems">'+''.join('<a href="/poetry/'+p['slug']+'/"><small>'+('Previous poem'if j==0 else'Next poem')+'</small><span>'+E(label(p))+'</span></a>'for j,p in enumerate(near))+'</nav>'
  description=d['description']
- head='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="'+('#83e1d9'if r['slug']=='coffee'else'#f5f5f2')+'"><title>'+E(title)+' | Chloe Starr</title><meta name="description" content="'+E(description)+'"><link rel="canonical" href="https://chloestarr.me'+url+'"><meta property="og:type" content="article"><meta property="og:title" content="'+E(title)+' | Chloe Starr"><meta property="og:description" content="'+E(description)+'"><meta property="og:url" content="https://chloestarr.me'+url+'"><meta property="og:image" content="https://chloestarr.me'+E(f['preview_image'])+'"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="'+E(base)+'"><link rel="stylesheet" href="'+E(composition)+'"><link rel="stylesheet" href="'+E(style)+'"><link rel="stylesheet" href="'+E(vertical)+'"></head>'
+ head='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="'+('#83e1d9'if r['slug']=='coffee'else'#f5f5f2')+'"><title>'+E(title)+' | Chloe Starr</title><meta name="description" content="'+E(description)+'"><link rel="canonical" href="https://chloestarr.me'+url+'"><meta property="og:type" content="article"><meta property="og:title" content="'+E(title)+' | Chloe Starr"><meta property="og:description" content="'+E(description)+'"><meta property="og:url" content="https://chloestarr.me'+url+'"><meta property="og:image" content="https://chloestarr.me'+E(f['preview_image'])+'"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="'+E(base)+'"><link rel="stylesheet" href="'+E(composition)+'"><link rel="stylesheet" href="'+E(style)+'"><link rel="stylesheet" href="'+E(vertical)+'">'+poster_styles(f)+'</head>'
  footer='<footer class="site-footer"><a href="/poetry/">All poems</a><a href="/portals/">Portals</a><a href="https://ompom.ai">ompom.ai ↗</a></footer>'
  return head+'<body class="'+E(r['presentation']['tone'])+' poem-film-page '+r['slug']+'"><a class="skip" href="#main">Skip to poem</a>'+HEADER+'<main id="main">'+hero+film+poem+blocks+credits+nextwork+'</main>'+footer+'<script src="'+E(player)+'"></script><script src="'+E(js)+'" defer></script></body></html>'

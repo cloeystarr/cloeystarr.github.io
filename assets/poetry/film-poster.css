@@ -1,0 +1,6 @@
+/* Companion prints are separate from the player and its preview. */
+main figure.film-poster{display:block;max-width:480px;width:100%;margin:46px auto 38px;padding:0}
+main figure.film-poster>a{display:block;line-height:0;border:0}
+main figure.film-poster img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+main figure.film-poster figcaption{display:block;font:500 15px/1.6 Chloe,Arial,sans-serif;text-align:center;color:inherit;margin:13px 0 0}
+main figure.film-poster figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}

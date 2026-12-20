@@ -2,7 +2,7 @@
 from pathlib import Path
 from poetry_navigation import HEADER as NAV
 import json,re,html,hashlib,sys
-from poetry_film_page import render as render_film_page
+from poetry_film_page import render as render_film_page, film_poster, poster_styles
 SELECTED=set(sys.argv[sys.argv.index("--only")+1:]) if "--only" in sys.argv else None
 ROOT=Path(__file__).resolve().parents[1]
 POETRY_CSS_VERSION=hashlib.sha256((ROOT/'assets/poetry/vertical.css').read_bytes()).hexdigest()[:12]
@@ -21,8 +21,8 @@ assert len({r['id'] for r in records})==len(records) and len({r['slug'] for r in
 for r in records:
  assert r['text_sha256']==hashlib.sha256(r['text'].encode()).hexdigest()
  if 'source_entry_index' in r:assert r['source_text_sha256']==hashlib.sha256(original[r['source_entry_index']]['text'].encode()).hexdigest()
-def shell(title,url,body,cls=''):
- return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(title)+' | Chloe Starr</title><link rel="canonical" href="https://chloestarr.me'+url+'"><link rel="stylesheet" href="/assets/editorial/portals-system.css"><link rel="stylesheet" href="/assets/poetry/compositions.css"><link rel="stylesheet" href="/assets/poetry/vertical.css?v='+POETRY_CSS_VERSION+'"></head><body class="'+cls+'"><a class="skip" href="#main">Skip to poem</a>'+NAV+body+'<footer class="site-footer"><a href="/poetry/">All poems</a><a href="/portals/">Portals</a><a href="https://ompom.ai">ompom.ai ↗</a></footer><script src="/assets/editorial/portals-system.js"></script></body></html>'
+def shell(title,url,body,cls='',styles=''):
+ return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(title)+' | Chloe Starr</title><link rel="canonical" href="https://chloestarr.me'+url+'"><link rel="stylesheet" href="/assets/editorial/portals-system.css"><link rel="stylesheet" href="/assets/poetry/compositions.css"><link rel="stylesheet" href="/assets/poetry/vertical.css?v='+POETRY_CSS_VERSION+'">'+styles+'</head><body class="'+cls+'"><a class="skip" href="#main">Skip to poem</a>'+NAV+body+'<footer class="site-footer"><a href="/poetry/">All poems</a><a href="/portals/">Portals</a><a href="https://ompom.ai">ompom.ai ↗</a></footer><script src="/assets/editorial/portals-system.js"></script></body></html>'
 def label(r):
  if r.get('film_page',{}).get('title'):return r['film_page']['title']
  if r['slug']=='coffee':return 'Coffee'
@@ -46,10 +46,13 @@ for i,r in enumerate(records):
   main=main.replace('</article>','<figure id="film" class="poem-photograph film-stage"><button class="youtube-facade" data-youtube-id="'+r['film']['youtube_id']+'" aria-label="Play '+E(label(r))+'"><img src="'+E(r['film'].get('preview_image','/assets/poetry-films/coffee-poster.jpg'))+'" alt="'+E(r['film'].get('preview_alt',label(r)))+'"><span aria-hidden="true">▶</span></button><figcaption>'+E(r['film']['credits'])+'</figcaption></figure></article>')
   main+='<section class="poem-context"><a href="'+r['film']['production_url']+'">Photography, performance &amp; production writing</a></section>'
 
+ main+=film_poster(r['film'])
  main+='<details class="poem-provenance"><summary>Context &amp; provenance</summary><p>Poem by Chloe Starr. From the existing poetry collection.</p>'+('<p>Written in 2012. Film edition: 2026.</p>'if r['slug']=='coffee'else'')+'</details>'
+ if r['film'].get('production_label'):
+  main+='<p class="poem-film"><a href="'+E(r['film']['production_url'])+'">'+E(r['film']['production_label'])+'</a></p>'
  browse=[p for p in records if p['visibility'] in {'featured','public'}]; at=next((j for j,p in enumerate(browse) if p['id']==r['id']),None); near=[browse[j]for j in [at-1,at+1]if 0<=j<len(browse)]if at is not None else []
  main+='<nav class="story-neighbours" aria-label="Other poems">'+''.join('<a href="/poetry/'+p['slug']+'/">'+E(label(p))+'</a>'for p in near)+'</nav></main>'
- out=ROOT/path.strip('/')/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(shell(label(r),path,main,r['presentation']['tone']))
+ out=ROOT/path.strip('/')/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(shell(label(r),path,main,r['presentation']['tone'],poster_styles(r['film'])))
  if r['visibility'] in {'featured','public'}:links.append('<a id="poem-'+str(i)+'" href="'+path+'"><span>'+E(label(r))+'</span></a>')
 if SELECTED is not None:
  print('Built selected authored poems:', ', '.join(sorted(SELECTED)), '; exact source text checks passed.');sys.exit(0)
