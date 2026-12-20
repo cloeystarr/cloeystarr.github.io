@@ -3,6 +3,7 @@
   "updated": "2026-12-19",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "i-was-never-going-to-read",
     "taschka-had-already-booked-the-models",
     "i-gave-myself-the-window",
     "the-breakup-came-with-a-makeup-change",
@@ -5464,6 +5465,60 @@
       "width": 1280,
       "height": 720,
       "method": "Original-photo portrait detail, otherwise exact accepted generated reference or unchanged layout of accepted references. Original face anchor and original photographs retained privately."
+    },
+    "/journal/i-was-never-going-to-read/assets/hero-v5.jpg": {
+      "kind": "ai_art",
+      "width": 1881,
+      "height": 836,
+      "sha256": "94f735e22e6de4d1c347e1d94205569339d269ccc4ea9e8cd88cf1aec320eecf",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "source": "Original AI illustration of paper pilgrims for this essay"
+    },
+    "/journal/i-was-never-going-to-read/assets/changes-v5.jpg": {
+      "kind": "ai_art",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "36d3a65868305346414d71428d8a9548b1b3f277554337f44f57fbccaedd77f9",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "source": "Original AI-illustrated imagined binding for this essay, not a publisher cover"
+    },
+    "/journal/i-was-never-going-to-read/assets/captain-chloe.png": {
+      "kind": "ai_art",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "55c11ac2a7087cf4c2ef8219fbc5db5ef13b8fcbe1cd3153c2390109c6ecf4ea",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "source": "Chloe Starr, approved AI-generated Star Trek interpretation"
+    },
+    "/journal/i-was-never-going-to-read/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4381f1e39717b87df2694614597b9733116f1bc8c2be9f9d5093254f30f4c492",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "source": "Portals series artwork, with current episode title"
+    },
+    "/journal/i-was-never-going-to-read/assets/software-v5.jpg": {
+      "kind": "ai_art",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "2e0a93b139f95c061d685fa8185a248eb6eeda5c97f0c8cb21c48488a63e468d",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "source": "Original AI-illustrated imagined binding for this essay, not a publisher cover"
+    },
+    "/journal/i-was-never-going-to-read/assets/emma-v5.jpg": {
+      "kind": "ai_art",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "041e90fcb5b19c806c710b1e2fae6ef0189cbbcbfabd386a14dfe7481c717256",
+      "reviewed": true,
+      "review_date": "2026-12-19",
+      "source": "Original AI-illustrated imagined binding for this essay, not a publisher cover"
     }
   }
 }
