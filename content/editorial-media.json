@@ -76,7 +76,8 @@
     "marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda",
     "jennifer-gave-the-devil-a-roommate",
     "monika-makes-room-for-the-noise",
-    "jetta-blaine-past-the-candles"
+    "jetta-blaine-past-the-candles",
+    "sarah-knapik-close-the-journal"
   ],
   "assets": {
     "/assets/editorial/box-episode03/episode-poster.webp": {
@@ -5051,6 +5052,26 @@
       "reviewed": "2026-12-19",
       "method": "Unaltered source excerpt except web format and size; no generated likeness",
       "author_release_approval": "Chloe explicitly requests autonomous Jetta story and site, Medium, web-only Substack publication, no emails or notifications."
+    },
+    "/journal/sarah-knapik-close-the-journal/assets/sarah-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Sarah Knapik public Devotion page, selected source photograph discussed in profile. Photographer not stated on inspected page; not Chloe attendance evidence.",
+      "sha256": "638dbc7db38ddc3f16182c060db2818583276257f22b39b4bf8117839e59b41b",
+      "width": 934,
+      "height": 1400,
+      "reviewed": "2026-12-19",
+      "method": "Unaltered source excerpt except web format and size; no generated likeness",
+      "author_release_approval": "Chloe explicitly requests autonomous healer story after setting Mario aside and site, Medium, web-only Substack publication, no emails or notifications."
+    },
+    "/journal/sarah-knapik-close-the-journal/assets/sarah-water.jpg": {
+      "kind": "quoted_source",
+      "source": "Sarah Knapik public Devotion page, selected source photograph discussed in profile. Photographer not stated on inspected page; not Chloe attendance evidence.",
+      "sha256": "4c30a5374b4d9a7e99ae3ee095c595f1fd1f0f7a94f79576232df4350658c610",
+      "width": 1200,
+      "height": 800,
+      "reviewed": "2026-12-19",
+      "method": "Unaltered source excerpt except web format and size; no generated likeness",
+      "author_release_approval": "Chloe explicitly requests autonomous healer story after setting Mario aside and site, Medium, web-only Substack publication, no emails or notifications."
     }
   }
 }
