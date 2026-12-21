@@ -85,6 +85,13 @@
     "mark-sandstorm-before-the-music-starts"
   ],
   "assets": {
+    "/poetry/poem-11/time-to-pretend-poster.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Time to Pretend film poster from Poem 11, unchanged.",
+      "sha256": "c6879e514c02478ae94e829ae26eee84ccf7a4d86a9ef3fb8e78b398b65fbe96",
+      "width": 1200,
+      "height": 1800
+    },
     "/assets/editorial/box-episode03/episode-poster.webp": {
       "kind": "ai_art",
       "sha256": "05bd4ef3ec369e4087f42a97d705ef50d9762253e984af9179715f134ad2860c",
