@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "github-wrapped",
     "austin-texas-population-whoever-just-walked-in",
     "oliver-caspersen-has-another-part-for-me",
     "who-put-the-record-on",
@@ -5920,6 +5921,102 @@
       "sha256": "cdad5a3e0092ec67fa767a49d604c21b4b80bbaa7cfd5cb343e73e43473fcb22",
       "width": 1280,
       "height": 720
+    },
+    "/journal/github-wrapped/assets/chart.png": {
+      "kind": "diagram",
+      "width": 1360,
+      "height": 765,
+      "sha256": "ce360d2969b4e215095b14cdc835a68efe030963da17b70495f5744a297ad150",
+      "source": "Nine repo credits across ten documented film production jobs by Chloe Starr",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6b23c977621055922ef4478614aa17e6a3ac888d026963cf71476dc34d85d66a",
+      "source": "Portals series art with Chloe Starr and Ancient Witch",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/release.jpg": {
+      "kind": "ai_art",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "fb731b1d5a30438aa039115e07ec35598070c905da7047a33388e1b0845fba39",
+      "source": "Time to Pretend, AI-assisted poetry film by Chloe Starr from JonyRose photographs. Pink B Couture.",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/curls.jpg": {
+      "kind": "ai_art",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "9f1b21c4731278989e0bd8b87abb678a1616b130f8671f36901c66de90fb4ae7",
+      "source": "Time to Pretend, AI-assisted poetry film by Chloe Starr from JonyRose photographs. Pink B Couture.",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/spill.jpg": {
+      "kind": "ai_art",
+      "width": 540,
+      "height": 810,
+      "sha256": "7786e228a8ee3348d5a4ffeb520f8f3db96ad1ce71239becdf5caa4fec3f881f",
+      "source": "Coffee paper theatre from Katy Shayne photographs",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/nave.jpg": {
+      "kind": "ai_art",
+      "width": 680,
+      "height": 382,
+      "sha256": "515b77968c747022a7d73fbc36c9140aa629721765d2beec7abe050db85d7454",
+      "source": "OMPOM cathedral render",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/orchard.jpg": {
+      "kind": "ai_art",
+      "width": 608,
+      "height": 1018,
+      "sha256": "68dc48f5045e85b8e556bf3a11d7d27b468456025d1b1528287d475e0bdb3dd4",
+      "source": "Coffee synthetic orchard test, references by Katy Shayne",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/sleeve.jpg": {
+      "kind": "diagram",
+      "width": 680,
+      "height": 570,
+      "sha256": "d4ce466215d5219843084aeaa6e043e1386839b7f96a6ca754719c600d73adcf",
+      "source": "Coffee wall and orchard test comparison, references by Katy Shayne",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/flame.jpg": {
+      "kind": "ai_art",
+      "width": 680,
+      "height": 1208,
+      "sha256": "e018d2e3f9f6855df585e562a44286c861847741e466b0c4cc3b89907373f7d4",
+      "source": "Chloe Starr, The Oracle animation study",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/hand.jpg": {
+      "kind": "ai_art",
+      "width": 680,
+      "height": 850,
+      "sha256": "1daca21f00384dbb8a7652ea989a39091a6691a7d259795f3a1ddb3604f539f9",
+      "source": "Time to Pretend AI poetry film, references by JonyRose",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/hem.jpg": {
+      "kind": "diagram",
+      "width": 740,
+      "height": 832,
+      "sha256": "2f38f5e8442678345b5aa606ca7715aac005ed93a35780b4d33ef97c9926292b",
+      "source": "Paired Blender renders, 33 mm and 30 mm",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/github-wrapped/assets/matte.jpg": {
+      "kind": "diagram",
+      "width": 740,
+      "height": 506,
+      "sha256": "b3f1aaa69a8fa1d3bba397229f8bd9f12f77e2170523166a8b853636d71e6f5e",
+      "source": "Coffee mask comparison, references by Katy Shayne",
+      "reviewed": "2026-12-21"
     }
   }
 }

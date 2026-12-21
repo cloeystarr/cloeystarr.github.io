@@ -1,0 +1,48 @@
+[hidden]{display:none!important}
+.board{--thumb:52px;--name:130px;--score:26px;padding:24px;--gap:16px}
+.board h2{margin-bottom:8px}
+.intro{margin-bottom:19px;font-size:.88rem;line-height:1.35}
+.theatre{display:grid;grid-template-columns:1.12fr 1fr;align-items:start;gap:var(--gap)}
+.board .months{margin-left:calc(var(--thumb) + var(--name));font-size:.61rem;margin-bottom:8px}
+.board .row{grid-template-columns:var(--thumb) var(--name) minmax(0,1fr) var(--score);padding:6px 0;min-height:60px;border-bottom:1px solid #ffffff38}
+.board .row b{font:700 16px/1.05 DM,sans-serif;letter-spacing:-.045em}
+.board .row strong{font-size:22px;text-align:center}
+.board .row .cells{gap:2px;margin:0 2px}
+.board .row .cells i{height:18px;border-radius:2px}
+.board .row .mini{display:block;margin:0;position:relative;width:43px;height:46px;background:#201846;border-radius:4px;overflow:hidden}
+.board .mini img{object-fit:cover;width:100%;height:100%}
+.board .mini:after{content:'';position:absolute;bottom:3px;right:3px;border:5px solid transparent;border-left:8px solid white;border-right:0;filter:drop-shadow(0 0 2px #000)}
+.board .mini:has(svg):after{display:none}
+.mini .sound{height:100%;width:100%;color:var(--acid)}
+.board .row[aria-expanded=true]{background:#26176d;box-shadow:inset -3px 0 var(--acid);color:var(--acid)}
+.board .row:is(:hover,:focus-visible){outline:2px solid var(--acid);outline-offset:1px}
+.screen{background:#1b1632;color:white;padding:15px;scroll-margin:12px}
+.dock,.unit{scroll-margin:10px;min-width:0}
+.dock:empty{display:none}
+.bar,.options,.seeks,.pitch{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.bar{justify-content:space-between;font-weight:bold;margin-bottom:10px}
+.screen button{border:0;color:white;background:#40385d;cursor:pointer;padding:9px 11px;border-radius:4px;font:700 .75rem/1.2 DM,sans-serif}
+.screen button[aria-pressed=true]{background:var(--acid);color:var(--ink)}
+.screen button:focus-visible,.screen button:hover{outline:2px solid white}
+.screen .fold{font:25px/1 Arial;padding:5px 10px}
+.screen small{font-size:.64rem;letter-spacing:.04em;color:var(--coral);margin-top:13px}
+.screen h3{font-size:1.3rem;letter-spacing:-.04em;line-height:1.04;margin:6px 0}
+.screen p,.screen .links a{font-size:.82rem;line-height:1.36;margin:9px 0 13px}
+.source{font-size:.69rem;line-height:1.35;color:#d5ceec;margin:10px 0}
+.screen details{border-top:1px solid #ffffff40}
+.screen summary{padding:8px 0;font-size:.76rem}
+.screen .links a{display:block;padding:6px 0;margin:0}
+video{display:block;max-width:100%;width:100%;height:auto;background:#0d0b17;object-fit:contain;max-height:67svh}
+video::cue{font:normal 13px/1.3 sans-serif}
+.screen video{height:clamp(272px,43svh,388px)}
+.screen video:is([data-cut=nave],[data-cut=easel]){height:auto;aspect-ratio:16/9}
+.screen video[data-cut=sleeve]{height:auto;aspect-ratio:1216/1018}
+.sample>.sound{margin:14px 0;color:var(--acid)}
+.seeks,.pitch{margin-top:10px}
+.pitch span{font-size:.8rem;color:var(--acid);padding:2px}
+.pitch span.note{background:var(--acid);color:var(--ink)}
+.static main{max-width:804px}
+.board figcaption{margin-top:18px}
+@media(min-width:810px){.web .board,.static .board{width:min(94vw,985px);margin-left:50%;transform:translateX(-50%)}.dock{position:sticky;top:10px}.list{position:sticky;top:10px}.dock:not(:has(.screen:not([hidden]))){display:none}.theatre:not(:has(.screen:not([hidden]))){display:block}.board .row .cells i{height:22px}}
+@media(max-width:809px){.theatre{display:block}.board{padding:16px;--thumb:49px;--name:33%;--score:22px}.screen{margin:0 -6px 10px;padding:13px}.board .row b{font-size:clamp(13px,3.5vw,17px)}.board .row .mini{width:42px;height:43px}.board .row .cells{gap:1px}.board .months{font-size:.58rem}.board .row strong{font-size:18px}.board .cap small{letter-spacing:.02em}.screen video{height:clamp(245px,38svh,360px)}.screen .options button{padding:9px 8px}.screen .bar{margin:0}.screen p{margin:6px 0 10px}.screen small{margin-top:10px}.options{margin-top:9px}}
+@media(max-width:374px){.board{--thumb:38px;--name:36%;--score:19px;padding:13px}.board .row .mini{width:34px;height:38px}.board .row b{font-size:12.5px}.board .months{font-size:9px}.screen .options button{font-size:12px}}
