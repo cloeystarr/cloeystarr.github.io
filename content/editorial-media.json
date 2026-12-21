@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "oliver-caspersen-has-another-part-for-me",
     "who-put-the-record-on",
     "i-thought-forgetting-you-would-feel-better-than-this",
     "software-factories",
@@ -87,6 +88,83 @@
     "mark-sandstorm-before-the-music-starts"
   ],
   "assets": {
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/venusian-published-thumbnail.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.youtube.com/watch?v=Wg1LiFAWIBU",
+      "width": 720,
+      "height": 404,
+      "sha256": "6f8909c8be80d5ade850f724fb3b2f80271b58c26bbed538b32288caa05c721a",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-caspersen.jpg": {
+      "kind": "quoted_source",
+      "source": "https://canvasrebel.com/meet-oliver-caspersen/",
+      "width": 914,
+      "height": 1080,
+      "sha256": "4ff5943690d81e35f4479dbd0a041a48fb90af5cd3ee75b172bb8887a821f5be",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/godard-exchange.jpg": {
+      "kind": "diagram",
+      "source": "Chloe Starr original correspondence typography and established Ancient Witch series cover for this spotlight",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "93a001008fc110d6a1949cd545e6ef369a22a7506762d1791a67a4ad3b3cfcd1",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/western-trailer-thumbnail.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.youtube.com/watch?v=7BbSEcYK2cM",
+      "width": 720,
+      "height": 404,
+      "sha256": "68c2103bedc2cde46761b9e3916406a713cf61582a03dc086160eb1ae73b8074",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/carrion.png": {
+      "kind": "quoted_source",
+      "source": "https://michaelzaikohall.com/films/",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a2c671fec1103e917011bd545d816bdea2bc1c76e5c8b9871a87f9226b7a4c10",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/alien-voice-exchange.jpg": {
+      "kind": "diagram",
+      "source": "Chloe Starr original correspondence typography and established Ancient Witch series cover for this spotlight",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4dd42c9aef8fb2cf8fb6b3bb65c821cc28d112a9eaecfc932798d1dfaa9acb99",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-podcast-cover.jpg": {
+      "kind": "diagram",
+      "source": "Chloe Starr original correspondence typography and established Ancient Witch series cover for this spotlight",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3c856bcbfe98f5de6b27399d96aab6d8d1ac503a6ce98732be6ea396f7c3921b",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact credited work discussed in the profile; preserve the artist’s source integrity. Text excerpts set in type, not an inbox screenshot. Portrait image medium not established."
+    },
     "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/episode.png": {
       "kind": "ai_art",
       "width": 1280,
