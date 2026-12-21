@@ -897,8 +897,8 @@
     "id": "poetry-23",
     "slug": "poem-23",
     "historical_number": "22",
-    "text": "Oh m triple G. I hate how fucking small this town is. I hope I have\nhid myself well enough with all this red lips and sunglasses. I’m so\ntired of running into people that know me but I don’t can to see it is\nlike it is all planned for Heightened Dramatic Irony.",
-    "text_sha256": "60c2a8b8d0fc5aed18249b84f4710c587af4a6747e420fc345e48ae3a40edd5d",
+    "text": "Oh m triple G. I hate how fucking small this town is. I hope I have\nhid myself well enough with all this red lips and sunglasses. I’m so\ntired of running into people that know me but I don’t care to see it is\nlike it is all planned for Heightened Dramatic Irony.",
+    "text_sha256": "5f18e2848587a1717554d4fe0c2cd7bca69494ac099fd3c246d0dc387a0b7734",
     "author": "Chloe Starr",
     "source": "script.js: originalPoetry.poems",
     "creation_date": null,
@@ -913,13 +913,19 @@
       "scale": "reading"
     },
     "source_entry_index": 22,
-    "source_text_sha256": "60c2a8b8d0fc5aed18249b84f4710c587af4a6747e420fc345e48ae3a40edd5d",
+    "source_text_sha256": "5f18e2848587a1717554d4fe0c2cd7bca69494ac099fd3c246d0dc387a0b7734",
     "versions": [
       {
         "id": "writing-v1",
         "text_sha256": "60c2a8b8d0fc5aed18249b84f4710c587af4a6747e420fc345e48ae3a40edd5d",
         "publication": "Existing website edition",
         "date": null
+      },
+      {
+        "id": "writing-v2",
+        "text_sha256": "5f18e2848587a1717554d4fe0c2cd7bca69494ac099fd3c246d0dc387a0b7734",
+        "publication": "Author correction",
+        "date": "2026-12-21"
       }
     ],
     "display_number": "22"
