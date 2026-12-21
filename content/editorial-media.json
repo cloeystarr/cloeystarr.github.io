@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "software-factories",
     "could-we-be-in-love-on-the-same-day",
     "i-was-never-going-to-read",
     "taschka-had-already-booked-the-models",
@@ -5601,6 +5602,70 @@
       "method": "Exact still or accepted poster from approved poetry film; existing companion series art preserved.",
       "width": 1440,
       "height": 704
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-character-sheet-series-approved-v1.jpg": {
+      "kind": "ai_art",
+      "width": 3000,
+      "height": 3520,
+      "sha256": "753c9336a564259b23599fbe3338d835e46d5f8790d274bf7108bdb14b5c64e1",
+      "source": "Existing approved character sheet in tiffany-stewart-underground-runway from the published shoot series",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/eric-character-sheet-series-approved-v1.jpg": {
+      "kind": "ai_art",
+      "width": 3000,
+      "height": 3520,
+      "sha256": "f3fa1de4de97325b33606467d7c662035b7955fef3337129600415b550abc8e6",
+      "source": "Existing approved character sheet in eric-morales-kept-the-weeds-in-the-picture from the published shoot series",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/ali-character-sheet-series-approved-v1.jpg": {
+      "kind": "ai_art",
+      "width": 3000,
+      "height": 3520,
+      "sha256": "7add17ce9214bb4c5266c90297399b22962896ce1a63a8355086efd2c12889b6",
+      "source": "Existing approved character sheet in ali-sohrab-gives-the-portrait-a-cover-story from the published shoot series",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/taschka-character-sheet-series-approved-v1.jpg": {
+      "kind": "ai_art",
+      "width": 3000,
+      "height": 3520,
+      "sha256": "191352a48ec2af90b2a3de97e71aa7de52b53af680218549d390d2e593a80c4f",
+      "source": "Existing approved character sheet in taschka-had-already-booked-the-models from the published shoot series",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/adriana-character-sheet-series-approved-v1.jpg": {
+      "kind": "ai_art",
+      "width": 3000,
+      "height": 3520,
+      "sha256": "151164a15b28ba1d0ee079bd77ca69007aa9beb25773aa24de9aec30ebcce14f",
+      "source": "Existing approved character sheet in adriana-lafarga-put-the-camera-in-the-picture from the published shoot series",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/software-factories/assets/towel.jpg": {
+      "kind": "approved_search_still",
+      "width": 1200,
+      "height": 2134,
+      "sha256": "8c496c401fab0511d27b492617e9cb8b111eba27d1d05fdaeaa9361029795f80",
+      "source": "Chloe Starr, original Alchemy Springs footage, November 6, 2026. Approved only in the software factories search results.",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/software-factories/assets/comparison.png": {
+      "kind": "diagram",
+      "width": 1200,
+      "height": 1420,
+      "sha256": "97b7d1858dbc22d5ad222c447111b1d11880bd35e136c1adf7a451bd085bffce",
+      "source": "Static rendering of the approved comparison for article syndication, with estimated hours.",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/software-factories/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e6059be002870fab331bc73110a5a242e2d7379962c048730fa931be5a0d2db6",
+      "source": "Portals series illustration, Chloe Starr and Ancient Witch, with episode title",
+      "reviewed": "2026-12-21"
     }
   }
 }

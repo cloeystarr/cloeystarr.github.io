@@ -12,6 +12,10 @@ import hashlib,json,re,subprocess,sys
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=json.loads((ROOT/'content/editorial-media.json').read_text())
 ASSETS=MANIFEST['assets']
+# Only the three exact portraits in the approved software-factories search widget.
+# The two treated photos remain valid only in their source stories and this result set.
+FINDER_REUSE = {'/assets/editorial/treatments-2026-11/box-editorial-v5.jpg': ('3228c33593e93189e3e044774f51a4c0ea063a2aec8114a1c66fb6287a07a900', 'ai-will-replace-you-please-save-our-ceo'), '/assets/editorial/kernel-2026-11-18/fit-flash-drag-v5.png': ('71a2be150602901734039b91da53d6466a4e809368afa489e513bf11eec71c46', 'eight-months-for-an-ai-ad')}
+FINDER_STILL = ('/journal/software-factories/assets/towel.jpg', '8c496c401fab0511d27b492617e9cb8b111eba27d1d05fdaeaa9361029795f80')
 class Page(HTMLParser):
  def __init__(self,text):
   super().__init__();self.tags=[];self.feed(text)
@@ -29,6 +33,12 @@ def check(url,where,tag=None):
  path=ROOT/src.lstrip('/')
  if not path.is_file():errors.append(f'{where}: missing {src}');return
  if hashlib.sha256(path.read_bytes()).hexdigest()!=asset['sha256']:errors.append(f'{where}: reviewed asset changed: {src}')
+ in_finder = where in ('software-factories','software-factories source') and tag is not None and tag.get('data-search-result')=='event'
+ if asset['kind']=='approved_search_still':
+  if not in_finder or (src,asset['sha256'])!=FINDER_STILL:errors.append(f'{where}: unauthorized search still: {src}')
+  counts[asset['kind']]+=1;use[src].add(where);return
+ if src in FINDER_REUSE and where.removesuffix(' source')=='software-factories':
+  if not in_finder or asset['sha256']!=FINDER_REUSE[src][0]:errors.append(f'{where}: unapproved search result: {src}')
  if asset['kind'] not in {'ai_photo','ai_art','quoted_source','interface','diagram'}:errors.append(f'{where}: invalid classification: {src}')
  if asset['kind']=='ai_photo':
   if not asset.get('treatment') or not asset.get('reviewed'):errors.append(f'{where}: missing executed-treatment review: {src}')
@@ -70,6 +80,7 @@ for p in data['posts']:
 for src,places in use.items():
  if ASSETS[src]['kind']!='ai_photo':continue
  stories={p.removesuffix(' source')for p in places if p!='Portals'}
+ if src in FINDER_REUSE and stories=={'software-factories',FINDER_REUSE[src][1]}:continue
  if len(stories)>1:errors.append(f'Photo recycled across stories: {src}: {sorted(stories)}')
 if errors:
  print('\n'.join(errors));sys.exit(1)
