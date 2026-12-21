@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "i-thought-forgetting-you-would-feel-better-than-this",
     "software-factories",
     "could-we-be-in-love-on-the-same-day",
     "i-was-never-going-to-read",
@@ -85,6 +86,69 @@
     "mark-sandstorm-before-the-music-starts"
   ],
   "assets": {
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/above.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "5d4f7ce3000c00a201d3df5c89c7e22c8b03365d7fd3c76b4bc23b6093e6cf23",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/breath.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "21a5fa39839ddefb3f42472a04e1af2e817c3809eb2350a700725f1576c509bf",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/canopy.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "6aab8a7b6b97566687a53a3cc15e09c84d0be120757d01c44e4986e55e1a160b",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/empty-woods.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "0be95952594f9f4fb945614ea5d8b7caf8af7a75c3978261f4bc4337c3b72461",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/feeling-strained-and-drained-poster.jpg": {
+      "kind": "ai_art",
+      "source": "Approved film poster based on the final film.",
+      "sha256": "117541e20111290189b0dd90564052b28c0c999227ce0fe1e0cbd2e05961c124",
+      "width": 1200,
+      "height": 1800
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/open.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "2002b3e39ddb037f1662cb4127e1f4a6b76fa4463fa6fee312209846dc57059d",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/roses.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "d1130a112dbfec9ae7e5534be80ef5671e0d6bec39ad09eb16d18e27520cf445",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/shut.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "1fdd533dc45a73a781141a02e268e3448b2b2b6b5c2a32bb815619372bcb316e",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/thread.jpg": {
+      "kind": "ai_art",
+      "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
+      "sha256": "ddcd41647a6e8d15935035a7cc94a8e494fca0687728154b04ee995d65f31db2",
+      "width": 1344,
+      "height": 768
+    },
     "/poetry/poem-11/time-to-pretend-poster.jpg": {
       "kind": "ai_art",
       "source": "Approved Time to Pretend film poster from Poem 11, unchanged.",
