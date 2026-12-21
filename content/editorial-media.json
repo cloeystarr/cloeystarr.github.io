@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "who-put-the-record-on",
     "i-thought-forgetting-you-would-feel-better-than-this",
     "software-factories",
     "could-we-be-in-love-on-the-same-day",
@@ -5744,6 +5745,38 @@
       "height": 720,
       "sha256": "e6059be002870fab331bc73110a5a242e2d7379962c048730fa931be5a0d2db6",
       "source": "Portals series illustration, Chloe Starr and Ancient Witch, with episode title",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/who-put-the-record-on/assets/record.png": {
+      "kind": "diagram",
+      "width": 1360,
+      "height": 765,
+      "sha256": "71029bb40f6636e8bf64a79bc0c8f3748794e291816728bd06f5cd66a6f9a7bf",
+      "source": "Record sleeve and excerpt from Chloe Starr\u2019s college paper",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/who-put-the-record-on/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3370422d8fc1272a1e850eb11076955e3d7eee480a60876b2d584d9d6ec075f1",
+      "source": "Portals series illustration, Chloe Starr and Ancient Witch",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/who-put-the-record-on/assets/summers.png": {
+      "kind": "diagram",
+      "width": 1360,
+      "height": 1670,
+      "sha256": "1e54871d019076ef1511dc7595dc368759d1dc1327b3ecf4fb11658cdffe9b83",
+      "source": "The two summers. Henry James excerpts and Chloe Starr\u2019s reading.",
+      "reviewed": "2026-12-21"
+    },
+    "/journal/who-put-the-record-on/assets/window.png": {
+      "kind": "diagram",
+      "width": 1360,
+      "height": 474,
+      "sha256": "5ffbec794f4483387c7e5469e942ca42f9f149de6b4ad79b2c1fd7e8a832021a",
+      "source": "Bly and the imagined return to the fire. Chloe Starr with AI assistance.",
       "reviewed": "2026-12-21"
     }
   }

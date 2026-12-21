@@ -1,0 +1,97 @@
+@font-face{font-family:DM;src:url(/journal/i-was-never-going-to-read/assets/DMSans.ttf);font-display:swap}
+*{box-sizing:border-box}
+:root{--paper:#f7f1e6;--ink:#24201d;--red:#972717;--dim:#615550;--line:#c4b7a2}
+body{margin:0 auto;color:var(--ink);background:var(--paper);font:20px/1.58 DM,system-ui,sans-serif}
+nav,main,footer{width:min(89%,680px);margin:auto}
+nav,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding:1em 0}
+nav,footer,.line,figcaption,summary,small{font:500 15px/1.45 DM,sans-serif;color:var(--dim)}
+a,summary{color:var(--red);text-underline-offset:.15em;cursor:pointer}
+h1,h2,blockquote{font:normal clamp(54px,9.8vw,94px)/.99 Georgia,serif;letter-spacing:-.045em;text-wrap:balance}
+h1{margin:.4em 0 .25em}h1 i{color:var(--red)}
+h2{font-size:clamp(32px,5vw,45px)}
+p{margin:1.1em auto}p.first{margin-top:1.6em;font:normal 1.32em/1.29 Georgia,serif}
+figure{margin:1.7em 0}figcaption{margin-top:.8em}
+.sleeve{position:relative;isolation:isolate;background:#da472e;overflow:hidden;padding:1em;color:#fff4d8}
+.sleeve svg{position:absolute;width:86%;right:-32%;height:auto;top:50%;transform:translateY(-50%);z-index:-1}
+.sleeve .paper{width:71%;background:#fffbef;padding:1.1em;color:#30201f;box-shadow:1px 6px 9px #23080442;transform:rotate(-1.8deg);margin:6% 0 6% 2%}
+.paper small,.cue,.legend{font:600 clamp(11px,2vw,14px)/1.3 DM,system-ui;letter-spacing:.07em;text-transform:uppercase}
+.paper small{color:var(--red)}
+blockquote{font-size:clamp(21px,4.3vw,35px);line-height:1.2;letter-spacing:-.025em;margin:.6em 0 .35em}
+mark{background:#ffe3a3;color:inherit} .legend{color:var(--dim)}
+.line a{margin-left:auto}
+details{border-block:1px solid var(--line);margin:1.6em auto}summary{padding:.9em 0}details p{font-size:.93em;margin:.2em 0 1em}
+.script{padding:1em;background:#211e1b;color:#ffeeda}
+.script header{display:flex;gap:.5em;margin-bottom:1em}
+.script button{flex:1;border:1px solid #ac9a7f;background:transparent;color:#fff3d9;font:600 16px DM,sans-serif;padding:.53em;cursor:pointer}
+.script button[aria-pressed=true]{background:#ffdb8f;border-color:#ffdb8f;color:#211e1b}
+.cue{color:#ffc57c;display:block;margin:.8em 0 .4em}
+.script q{font:normal clamp(22px,3vw,30px)/1.3 Georgia,serif}
+.script .row{padding:0 0 .65em;border-top:1px solid #675b4b}
+.cue b{color:#fff1df}
+.plates svg{width:100%;height:auto;display:block}
+aside{padding:.8em 0;border-block:1px solid var(--line);font:normal 1.24em/1.35 Georgia,serif}
+audio{width:100%}#listen{border-top:2px solid var(--ink);margin-top:2.3em;padding-top:1.5em}#listen h2{margin:.4em 0}#listen img{max-width:100%;margin-top:15px}
+footer{padding:2em 0;border-top:1px solid var(--line);margin-top:3em}
+@media(max-width:600px){body{font-size:18px}.paper small{font-size:10px}.sleeve{padding:.58em}.sleeve .paper{padding:.7em;width:75%}.sleeve svg{width:116%;right:-55%}nav,.line{font-size:14px}h1{font-size:clamp(50px,13vw,75px)}}
+[hidden]{display:none!important}
+.extract{margin:1.8em 0;padding:.85em 0 1em 1.1em;border-left:3px solid var(--red);background:linear-gradient(to right,#f1e6d2,transparent)}
+.extract figcaption{margin:0;color:var(--red);font-size:.74em;font-weight:600;letter-spacing:.015em}
+.extract blockquote{font-size:clamp(23px,4.1vw,32px);line-height:1.26;margin:.4em .4em 0 0}
+
+/* The two summers */
+#two-summers{scroll-margin-block-start:1em;margin:2.1em 0}
+#two-summers h2{margin:0 0 .45em;text-align:center;font-style:italic}
+.summer-view{width:100%;height:auto;display:block}
+#two-summers table{width:100%;border-spacing:0;table-layout:fixed;text-align:left;font:400 clamp(15px,2.6vw,18px)/1.38 DM,system-ui,sans-serif}
+#two-summers th{padding:.45em .35em;font:400 clamp(21px,4.7vw,30px)/1.1 Georgia,serif;letter-spacing:-.03em;text-align:center;color:#fff8ea;background:#763722}
+#two-summers th+th{background:#24444b;border-left:2px solid var(--paper)}
+#two-summers td{position:relative;padding:1em 1.45em;vertical-align:top;border-bottom:1px solid #c7bbab;background:#f6e7d4;text-wrap:pretty}
+#two-summers td+td{background:#e3ebe6;border-left:1px solid #b6afa1}
+#two-summers strong{display:block;font:650 .77em/1.25 DM,system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8b351b;margin-bottom:.45em}
+#two-summers td+td strong{color:#265057}
+#two-summers td+td::before{content:'';position:absolute;left:-.25em;top:50%;width:.45em;height:.45em;background:#8c6747;transform:translateY(-50%) rotate(45deg);outline:3px solid var(--paper)}
+#two-summers tr:last-child td{background:#763722;color:#fff7ea;border:0}
+#two-summers tr:last-child td+td{background:#24444b;border-left:2px solid var(--paper)}
+#two-summers tr:last-child strong{color:#ffe4ad}
+#two-summers tr:last-child td+td::before{display:none}
+@media(max-width:540px){
+ #two-summers{margin-inline:-2vw}
+ #two-summers td{padding:.85em .9em}
+ #two-summers strong{font-size:.76em;letter-spacing:.025em}
+ #two-summers th{font-size:clamp(18px,5.4vw,23px)}
+ #two-summers figcaption{padding-inline:2vw}
+}
+
+/* Matched passages in the fourth reading copy */
+#two-summers td:has(q){padding:clamp(13px,3vw,21px) clamp(12px,3vw,26px) 2.5em}
+#two-summers td q{display:block;font:400 clamp(19px,3.7vw,27px)/1.24 Georgia,serif;letter-spacing:-.018em;quotes:"“" "”";text-wrap:pretty}
+#two-summers td mark{background:#ffd882;color:#301d0e;padding:0 .035em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#two-summers td a{position:absolute;bottom:.86em;font-size:.78em;text-decoration-thickness:1px;color:#78371a}
+#two-summers td+td a{color:#28515b}
+#two-summers tr:last-child td a{color:#fff9e9}
+#two-summers td a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#two-summers td:has(q) strong{margin-bottom:.65em;text-wrap:balance}
+@media(max-width:480px){
+ #two-summers td q{font-size:clamp(17px,5vw,21px)}
+ #two-summers td:has(q) strong{min-height:2.45em;display:flex;align-items:end;letter-spacing:.01em}
+ #two-summers td a{font-size:13px}
+}
+
+/* Allow room for the longer quotations without stacking the two voices. */
+#two-summers.passages td q{font-size:clamp(18px,3.2vw,24px);line-height:1.32;letter-spacing:-.01em}
+#two-summers.passages td mark{white-space:nowrap}
+#two-summers.passages td strong{min-height:1.3em}
+#two-summers.passages td a{bottom:.7em}
+@media(max-width:560px){
+ #two-summers.passages td:has(q){padding:13px 11px 2.45em}
+ #two-summers.passages td q{font-size:clamp(16px,4.65vw,20px);line-height:1.3}
+ #two-summers.passages td strong{display:flex;min-height:2.55em;align-items:end;letter-spacing:.015em}
+}
+
+.episode{margin:1em 0}.episode button{position:relative;display:block;border:0;width:100%;padding:0;background:#090b12;cursor:pointer}
+#listen .episode img{width:100%;height:auto;margin:0;display:block}
+.episode span{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);color:#35170a;background:#ffdb8f;border-radius:50%;font-size:25px;padding:.5em .55em .5em .7em}
+.episode iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.idea a{display:block;text-decoration:none;color:inherit}
+.idea small{display:block;color:var(--red);margin-top:.65em;text-decoration:underline}
