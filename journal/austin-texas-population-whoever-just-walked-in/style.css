@@ -1,0 +1,27 @@
+@font-face{font-family:DM;src:url(assets/DMSans.ttf);font-weight:100 900}
+@font-face{font-family:Bod;src:url(assets/BodoniModa.ttf);font-weight:400 900}
+*{box-sizing:border-box}
+:root{--ink:#202e25;--ruby:#8c3027;--dim:#605c50;--rule:#89795c70;background:#f8f2e6;color:var(--ink);font:20px/1.67 DM,Arial,sans-serif}
+body{margin:0}main,nav{width:min(88%,684px);margin:auto}nav,.bar{display:flex;gap:10px 14px;flex-wrap:wrap;justify-content:space-between;align-items:center}nav{margin-top:14px;border-bottom:4px double var(--ink);padding:14px 0}nav a,.bar,small{font:700 12px/1.4 DM,sans-serif;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--ruby)}a:hover,small,summary{color:var(--ruby)}
+header{text-align:center;padding:34px 0 6px}h1,h2,h3{font:600 clamp(42px,6.5vw,70px)/1.04 Bod,Georgia,serif;letter-spacing:-.05em;text-wrap:balance;margin:18px 0}
+header i{font:italic 23px/1.4 Georgia,serif;color:var(--ruby)}
+h2{font-size:clamp(36px,5vw,48px);margin-top:52px}h3{font-size:34px}
+p{margin:1.1em 0}
+figure{width:min(96vw,910px);position:relative;left:50%;transform:translateX(-50%);margin:38px 0 34px}img,video{display:block;width:100%;height:auto;aspect-ratio:7/4;background:#1e2723}figcaption,footer,details,.meta{font:16px/1.5 DM,sans-serif;color:var(--dim)}figcaption{text-align:center;padding:12px 9px 0}
+#film{scroll-margin:16px}button,summary{cursor:pointer;font:600 16px/1.5 DM,sans-serif}#film button{position:relative;padding:0;display:block;width:100%;border:0}button span{position:absolute;left:4%;bottom:7%;background:#fff5df;color:#302113;border-radius:45px;padding:10px 18px}
+video[hidden],button[hidden]{display:none!important}
+.cc{display:block;min-height:3.35em;text-align:center;padding:7px 12px;background:#102820;color:#fff;font:500 clamp(14px,2vw,17px)/1.35 DM,sans-serif;white-space:pre-line}
+.cc[hidden]{display:none}
+#film .switch{background:none;border:0;margin:auto;color:var(--ruby);text-decoration:underline;text-underline-offset:3px;padding:8px}
+.poem{border-block:4px double var(--ink);padding:24px 0 28px;margin:34px 0} .poem h2{margin:0 0 13px}.poem p{font:22px/1.62 Georgia,serif;margin:15px 0;white-space:pre-wrap}.poem a{font-size:16px}
+blockquote{font:italic clamp(21px,4vw,29px)/1.45 Georgia,serif;color:var(--ruby);margin:32px 0;border-left:2px solid var(--ruby);padding-left:22px}blockquote p{margin:.55em 0}
+.print{width:min(94%,470px);margin-top:60px}.print img{aspect-ratio:2/3;box-shadow:0 6px 22px #493b2629}
+#podcast,footer{border-top:4px double var(--rule);margin:50px 0 25px;padding:28px 0;scroll-margin-top:12px}#podcast h2{margin:12px 0}audio{width:100%;display:block;margin-top:18px}summary{padding:12px 0}footer{padding-bottom:48px}
+:focus-visible{outline:3px solid #ae3811;outline-offset:4px}
+@media(max-width:650px){:root{font-size:18px}header{padding-top:18px}header i{font-size:19px}nav{gap:7px}nav a,small{font-size:11px;letter-spacing:.6px}figure{width:100vw;margin:24px 0}figcaption{font-size:14px}button span{font-size:14px;padding:6px 12px}.poem p{font-size:20px}h2{margin-top:38px}}
+.newsletter{background:#fffdf8}.newsletter figure{width:100%}.newsletter .print{width:min(100%,450px)}.newsletter header{text-align:left}.newsletter h1{font-size:clamp(38px,6vw,55px)}.newsletter article>p{font-family:Georgia,serif;font-size:1.05em}
+
+#podcast button{position:relative;display:block;border:0;padding:0;width:100%}
+#podcast img,.player iframe{aspect-ratio:16/9}
+.player iframe{display:block;border:0;width:100%;height:auto;background:#101923}
