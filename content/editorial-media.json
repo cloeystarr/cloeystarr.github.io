@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "junna-liao-has-another-picture-in-mind",
     "github-wrapped",
     "austin-texas-population-whoever-just-walked-in",
     "oliver-caspersen-has-another-part-for-me",
@@ -6017,6 +6018,83 @@
       "sha256": "b3f1aaa69a8fa1d3bba397229f8bd9f12f77e2170523166a8b853636d71e6f5e",
       "source": "Coffee mask comparison, references by Katy Shayne",
       "reviewed": "2026-12-21"
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/white-jacket-backpack.jpg": {
+      "kind": "quoted_source",
+      "source": "Chloe Starr original Instagram export, explicitly credited to Junna Liao / @junnaimage; post February9,2019; capture date unknown.",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "de1eceb044f20a938fec5bd75754051cb27a1b696b74c5e797357f9ea4c3b8e1",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/blue-cap-display.jpg": {
+      "kind": "quoted_source",
+      "source": "Chloe Starr original Instagram export, explicitly credited Junna Liao / @junnaimage; post February12,2019. Source-preserving presentation crop, original pixels unchanged.",
+      "width": 1080,
+      "height": 805,
+      "sha256": "cf553f19c8b9317818ec888305b0684ec8f8e4c9a993f135f37712505a22b4bb",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/junna-current-portrait.webp": {
+      "kind": "quoted_source",
+      "source": "https://mmdcalchemy.com/about/",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "fd9240db4be2b3d375abed722e2a4b63575e1361d59788d06300497bd0eefc93",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/samples.jpg": {
+      "kind": "diagram",
+      "source": "Chloe Starr original correspondence typography and synthetic Ancient Witch series cover",
+      "width": 1600,
+      "height": 1050,
+      "sha256": "006226e3dfeb15781459ace6973b9221a321c6d5d654a894d02ba2a426dfaa55",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/junna-podcast-cover.jpg": {
+      "kind": "diagram",
+      "source": "Chloe Starr original correspondence typography and synthetic Ancient Witch series cover",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e40897ca069e6bdebc197c0f061f16cdb4ce16c5d388673f99e2992250c921a5",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/junna-white-jacket-character-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr character study based on Junna Liao photography",
+      "width": 2400,
+      "height": 2600,
+      "sha256": "5fbda73d87b379b24e3e7cdaa15d6d3268e0bb825cdaba51213aa4d6486ad0eb",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/junna-blue-beret-character-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr character study based on Junna Liao photography",
+      "width": 2400,
+      "height": 2600,
+      "sha256": "4c0547f489cb44d870e698c74e0bb37b5a96dbac949aebbc995d7be18125e5df",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
     }
   }
 }
