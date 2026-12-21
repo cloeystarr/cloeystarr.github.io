@@ -86,6 +86,14 @@
     "mark-sandstorm-before-the-music-starts"
   ],
   "assets": {
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d45a99cc8757f76d31d9782e7f0125c56302bb4c6f99421f2fdc84b878d95b73",
+      "source": "Portals series illustration of Chloe Starr and Ancient Witch with the episode title, Who Made That Sound?",
+      "reviewed": "2026-12-21"
+    },
     "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/above.jpg": {
       "kind": "ai_art",
       "source": "Frame from the approved AI-assisted OMPOM poetry film feeling strained and drained, Poem 17. Chloe Starr. Photographic references by Tara Swan / Dream Capture Images.",
