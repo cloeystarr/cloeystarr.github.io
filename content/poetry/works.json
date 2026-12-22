@@ -436,7 +436,10 @@
         "alt": "A gold-rimmed cup shows Chloe holding the same cup. Scenes from Coffee circle the base.",
         "width": 1200,
         "height": 1800
-      }
+      },
+      "video_url": "/poetry/coffee/coffee-moving.mp4",
+      "captions_url": "/poetry/coffee/coffee.en.vtt",
+      "runtime_seconds": 52.75
     },
     "presentation": {
       "tone": "turquoise",
@@ -1271,7 +1274,7 @@
         "width": 1200,
         "height": 1800
       },
-      "youtube_id": "rurXN1_tfdc",
+      "youtube_id": "7vBSckCe1Gc",
       "production_url": "/journal/could-we-be-in-love-on-the-same-day/"
     },
     "presentation": {
