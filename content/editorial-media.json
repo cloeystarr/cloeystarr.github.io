@@ -3,6 +3,7 @@
   "updated": "2026-12-22",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "well-ill-let-you-go",
     "love-always-cally",
     "could-you-say-that-again-in-front-of-everybody",
     "morgan-chidsey-found-me-an-emergency-exit",
@@ -6505,6 +6506,83 @@
       "height": 1050,
       "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "8ebc5c008385ad1d9bf84c8a665087c1ab83f17a765612fefaa0b8615f5e48d1"
+    },
+    "/journal/well-ill-let-you-go/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "Series illustration of Chloe Starr and Ancient Witch for Poem 21.",
+      "sha256": "a14d3af58e9fd2917360994dc5b83e7fc99eecad1bd5b10968d79dce84299763",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/well-ill-let-you-go/assets/clasp.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "8a0ea16d3a4834caca61d2de1d062360f2a142cb81e26af48703f061e907e48e",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/look.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "64ff6203bee9e7c67ad0c2ea6a4a6d7c007e97309283d510893df8516b4143ca",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/lift.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "1c61be9a4103fb6eeed506deb9c8659a19e6706840e2556275e2f7cb7d148bd8",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/cover.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "21ab5507c06f392b3602e306a92f51be2b9b7302832ded34f746cfcd701c7d3b",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/exit.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "e7300c5d470c3ec222a05b9bf7020fc17eefb88d69d8b4c211acd0ea74219286",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/stairs.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "e55445d6c2fc70466cb36e1f55d5cea671691727fdfe4ca93d06e0adb67f7577",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/last-ring.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "b1cb1830357c8e14642f7dd1d384873fefdf170673ca326edf2e73518d811b93",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/smile.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "d6b83f51f25372546f563ca876e487395797480638b8f55783de629d0c7f9eb1",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/heel.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "bfcb254ef3756048d0b0b337c0033363a480e61cbc7b6e999d39d8176c39fd02",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/well-ill-let-you-go/assets/emergency-exit-poster.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Poem 21, AI-assisted film by Chloe Starr and OMPOM. Original photography by Morgan Chidsey.",
+      "sha256": "ffae49988bbed588821dcc29abd451a7669fa4d1d5d279fdcb5c94f30af512a8",
+      "width": 1200,
+      "height": 1800
     }
   }
 }
