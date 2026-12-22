@@ -6114,8 +6114,8 @@
     },
     "/journal/did-you-hear-that/assets/at-night-cover.jpg": {
       "kind": "ai_art",
-      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
-      "sha256": "c41296cce690cda603e375fd0e6660a5e5778a6d37534af79e704ad1d843bcde",
+      "source": "Title artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "0ec737012df0d537e8bbc095d8c19868931c5ef1ab0694ccbe6dc343da0291b8",
       "width": 1920,
       "height": 1080
     },
@@ -6248,6 +6248,20 @@
       "review_date": "2026-12-21",
       "author_release_approval": "2026-12-21",
       "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/austin-texas-population-whoever-just-walked-in/assets/small-town-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Title artwork from Small Town, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Katy Shayne.",
+      "sha256": "0e3de83abfdf0d358ff2b95af5c3c9f82905dbc360ff85bca9620c0ae4a6400d",
+      "width": 1920,
+      "height": 1080
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/feeling-strained-and-drained-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Title artwork from feeling strained and drained, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Tara Swan / Dream Capture Images.",
+      "sha256": "6c1921edb3da68fdf553dd9f6000f7060c2a138c74a3574c8dd6821cf77f58f3",
+      "width": 1920,
+      "height": 1080
     }
   }
 }

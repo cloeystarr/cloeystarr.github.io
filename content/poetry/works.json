@@ -360,7 +360,9 @@
       },
       "runtime_seconds": 23,
       "production_url": "/journal/i-gave-myself-the-window/",
-      "production_label": "Watch Time to Pretend and read “I pulled the chain and left the scene” ↗"
+      "production_label": "Watch Time to Pretend and read “I pulled the chain and left the scene” ↗",
+      "youtube_id": "yJ8JRw4FOrY",
+      "preview_image": "/journal/i-gave-myself-the-window/assets/chain.jpg"
     },
     "presentation": {
       "tone": "midnight",
@@ -720,7 +722,16 @@
     "visibility": "public",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "runtime_seconds": 40.875,
+      "youtube_id": "T2DaCFIFD1Q",
+      "production_url": "/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+      "preview_image": "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/feeling-strained-and-drained-cover.jpg",
+      "poster": {
+        "title": "feeling strained and drained",
+        "image": "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/feeling-strained-and-drained-poster.jpg",
+        "alt": "Chloe’s face in the branches above a clearing strewn with dried roses."
+      }
     },
     "presentation": {
       "tone": "paper",
@@ -782,7 +793,18 @@
     "visibility": "public",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "video_url": "/journal/did-you-hear-that/assets/at-night.mp4",
+      "captions_url": "/journal/did-you-hear-that/assets/at-night.en.vtt",
+      "runtime_seconds": 27,
+      "youtube_id": "hzE36Z3G4vo",
+      "production_url": "/journal/did-you-hear-that/",
+      "preview_image": "/journal/did-you-hear-that/assets/at-night-cover.jpg",
+      "poster": {
+        "title": "At Night",
+        "image": "/journal/did-you-hear-that/assets/at-night-poster.jpg",
+        "alt": "At Night film poster. Chloe and her shadow beside an elevator panel with 19 illuminated."
+      }
     },
     "presentation": {
       "tone": "paper",
@@ -912,7 +934,16 @@
     "visibility": "public",
     "writing_state": "published",
     "film": {
-      "state": "not_registered"
+      "state": "finished",
+      "runtime_seconds": 38.75,
+      "youtube_id": "LLJXP3vM9nQ",
+      "production_url": "/journal/austin-texas-population-whoever-just-walked-in/",
+      "preview_image": "/journal/austin-texas-population-whoever-just-walked-in/assets/small-town-cover.jpg",
+      "poster": {
+        "title": "Small Town",
+        "image": "/journal/austin-texas-population-whoever-just-walked-in/assets/small-town-poster.jpg",
+        "alt": "Small Town as a newspaper front page. The diner portrait above three film frames of a glance, a wave and a retreat."
+      }
     },
     "presentation": {
       "tone": "paper",
@@ -1239,7 +1270,9 @@
         "alt": "Chloe knocks from inside a cobalt star bottle. Forty-eight film stills fill the glass around her on a midnight blue poster.",
         "width": 1200,
         "height": 1800
-      }
+      },
+      "youtube_id": "rurXN1_tfdc",
+      "production_url": "/journal/could-we-be-in-love-on-the-same-day/"
     },
     "presentation": {
       "tone": "paper",
