@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "morgan-chidsey-found-me-an-emergency-exit",
     "did-you-hear-that",
     "junna-liao-has-another-picture-in-mind",
     "github-wrapped",
@@ -6159,6 +6160,94 @@
       "sha256": "9cf94fcda364bc0d82607170c60570219c102a7a5777222a5876d7eb79b315aa",
       "width": 1344,
       "height": 768
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/stairs.jpg": {
+      "kind": "quoted_source",
+      "source": "Chloe Starr’s original Instagram export explicitly credits Morgan Chidsey / @aseaoflove; same shoot confirmed by Chloe, exact capture date unresolved.",
+      "width": 800,
+      "height": 1000,
+      "sha256": "b8f83aa221c570d2b43db5b50cee390c2137d11cd6c5d502d386e77bcc2cfd88",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/car.jpg": {
+      "kind": "quoted_source",
+      "source": "Chloe Starr’s original Instagram export explicitly credits Morgan Chidsey / @aseaoflove; second look from same shoot, exact capture date unresolved.",
+      "width": 1080,
+      "height": 1087,
+      "sha256": "f307c11b6ab5d277c1676c9be36610cce53bd563aacae968acb8eec524942b25",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/hammock.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.aseaoflove.com/",
+      "width": 1067,
+      "height": 1600,
+      "sha256": "8564468e92367a2279e01231e55fc7afbe6d1953ea498ca0618ee7fc61ffd53b",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/couple.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.aseaoflove.com/",
+      "width": 1440,
+      "height": 1440,
+      "sha256": "adc5bfc361fbdee99dbb89755384d69deef5b5704f86adbc071bc7a42acee9a6",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-portrait.webp": {
+      "kind": "quoted_source",
+      "source": "https://megan-willis-8fmf.squarespace.com/blog/2016/7/26/most-loved-a-sea-of-love",
+      "width": 1500,
+      "height": 1001,
+      "sha256": "14933dd59f8a64d9005882d123b52fa3fa7880a21896f08d9681740d64533534",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-podcast-cover.jpg": {
+      "kind": "diagram",
+      "source": "Chloe Starr original typography/source montage for narrated commentary",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b037dd911de3b5309582b88d5be94220cc58f794baaa8a5731afc51ed30a63d0",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-olive-character-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr character studies based on Morgan Chidsey originals",
+      "width": 2400,
+      "height": 3140,
+      "sha256": "93a2b0770d03169123ae53f7733332b7fa54f40e949f4ea8cb3a1614c9b3a003",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-black-cap-character-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr character studies based on Morgan Chidsey originals",
+      "width": 2400,
+      "height": 3140,
+      "sha256": "306f8ca1f3e067b258e978c513e52e2d29bf933b14354436c582124447d4460e",
+      "reviewed": true,
+      "review_date": "2026-12-21",
+      "author_release_approval": "2026-12-21",
+      "method": "The original photographic works are the explicit subjects of this approved artist profile, retained intact under Chloe’s source/credit preservation direction. New character interpretations are separate and individually author-reviewed; not substituted for documentary originals."
     }
   }
 }
