@@ -3,6 +3,7 @@
   "updated": "2026-12-22",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "wharton-summer",
     "well-ill-let-you-go",
     "love-always-cally",
     "could-you-say-that-again-in-front-of-everybody",
@@ -6583,6 +6584,115 @@
       "sha256": "ffae49988bbed588821dcc29abd451a7669fa4d1d5d279fdcb5c94f30af512a8",
       "width": 1200,
       "height": 1800
+    },
+    "/journal/wharton-summer/assets/charity-opening-01.jpg": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "12fb1a4eee341baa543bde364ce86abe7da013ef6e810a8f3fb12c9a4038274e",
+      "source": "Chloe Starr as Charity Royall looking at a satin shoe. Storyboard from a Brandon Caffey portrait.",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/summer-charity-01.png": {
+      "kind": "ai_art",
+      "width": 1374,
+      "height": 1145,
+      "sha256": "1924ad03fa4db35c00502814b66c7d7508676861f454f4418cc9ede93fd12a6e",
+      "source": "Six AI-assisted storyboard panels by Chloe Starr, character reference from Brandon Caffey’s portrait.",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5b877d84cdf0b0c5b0930ccf5514bc94756aab25834e253b470f4b454cb0d338",
+      "source": "Chloe Starr and Ancient Witch, Portals episode art",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/inheritance.png": {
+      "kind": "diagram",
+      "width": 1130,
+      "height": 1446,
+      "sha256": "5283510948c408096783ecb83d667ab52c1cafb8ab6e6a47f56649fdc350d54c",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · inheritance",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/writers.png": {
+      "kind": "diagram",
+      "width": 1112,
+      "height": 732,
+      "sha256": "b76ff466166eb9556c6dd4870573b270702a32e5e95c8fa2a612896dec82f136",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · writers",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/budget.png": {
+      "kind": "diagram",
+      "width": 1130,
+      "height": 2084,
+      "sha256": "13429187aac9917e26dbb231f22f04b94194910cc5dda0fa6f886fc44040beab",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · budget",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/cost.png": {
+      "kind": "diagram",
+      "width": 1004,
+      "height": 791,
+      "sha256": "5c494ee7216ced16f8563d46f3abad1039a0070326374be0e2292a7d0cb6b497",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · cost",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/ledger.png": {
+      "kind": "diagram",
+      "width": 1130,
+      "height": 338,
+      "sha256": "1ebefb865f52df5df85495123500dc41af99b655677beb6762c3bc047cacb3df",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · ledger",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/travel.png": {
+      "kind": "diagram",
+      "width": 1112,
+      "height": 716,
+      "sha256": "5e5b0fdcb6da054b6c88459c3c96d221ac547cce9e208982eecd8b185ccd6785",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · travel",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/care.png": {
+      "kind": "diagram",
+      "width": 1112,
+      "height": 600,
+      "sha256": "c9f1c3c2c52203b6010b40bf33df7bf0d8252335205c1a61e6ddc5b431031864",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · care",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/ring.png": {
+      "kind": "diagram",
+      "width": 1112,
+      "height": 420,
+      "sha256": "51e5473d80f4a8248b3fff39337b02446061cfcfcdd19886c5dedef9502777c4",
+      "source": "Edith Wharton, Summer · illustrated essay by Chloe Starr · ring",
+      "reviewed": true,
+      "review_date": "2026-12-22"
+    },
+    "/journal/wharton-summer/assets/wharton-worlds-work-1905.jpg": {
+      "kind": "quoted_source",
+      "width": 867,
+      "height": 1583,
+      "sha256": "e086eb62d8960e8c750913048106d16e75e4e11da26e5bc8e88515bb2a638230",
+      "source": "https://commons.wikimedia.org/wiki/File:Picture_of_Edith_Wharton.jpg",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "method": "Author-approved exception for this exact credited historical plate from The World’s Work, 1905. Preserve the original print unchanged."
     }
   }
 }
