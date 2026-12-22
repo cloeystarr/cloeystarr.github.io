@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "did-you-hear-that",
     "junna-liao-has-another-picture-in-mind",
     "github-wrapped",
     "austin-texas-population-whoever-just-walked-in",
@@ -6095,6 +6096,69 @@
       "review_date": "2026-12-21",
       "author_release_approval": "2026-12-21",
       "method": "Exact historical artist work discussed and approved for this spotlight. Original photography retained under Chloe’s source-preservation direction; no invented retouch. Generated character studies separately labeled and explicitly accepted."
+    },
+    "/journal/did-you-hear-that/assets/knuckles.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "9609b4a8b06e329fef500e4948b70e44278429c3b8c86246624008179c187ddf",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/did-you-hear-that/assets/at-night-poster.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "4d35df16d1ee4772b13ed40b0bb0a4143d446a59497849002b9bfe43051decb3",
+      "width": 1200,
+      "height": 1800
+    },
+    "/journal/did-you-hear-that/assets/at-night-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "c41296cce690cda603e375fd0e6660a5e5778a6d37534af79e704ad1d843bcde",
+      "width": 1920,
+      "height": 1080
+    },
+    "/journal/did-you-hear-that/assets/listening.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "47d8192d305e3525ced50dd6c4492798bc609ae17546bbd3bb74a0ab9d9c7ece",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/did-you-hear-that/assets/hush.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "56a6335a863a14ebb838ab6a96a353b6f8c158d4a973ed60002c74b8478c895a",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/did-you-hear-that/assets/turn.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "b1e9044e9a00972e641a3745823e4660941d338f03561dec4f28fbb6b9a6ec19",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/did-you-hear-that/assets/shadow.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "d7109cc46c0c8417f6c8d4049305f902c5e3adde95056bcf8d3880e18d9f5af7",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/did-you-hear-that/assets/third.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "423d46b91ff50bf837db77b1456c7000557b63d3e45f8310c75f48199219f9fc",
+      "width": 1344,
+      "height": 768
+    },
+    "/journal/did-you-hear-that/assets/silence.jpg": {
+      "kind": "ai_art",
+      "source": "Film still or frame-based artwork from At Night, an AI-assisted poetry film by Chloe Starr and OMPOM. Original photography by Cathy Sunu.",
+      "sha256": "9cf94fcda364bc0d82607170c60570219c102a7a5777222a5876d7eb79b315aa",
+      "width": 1344,
+      "height": 768
     }
   }
 }
