@@ -773,8 +773,8 @@
     "id": "poetry-19",
     "slug": "poem-19",
     "historical_number": "18",
-    "text": "at night. i can hear the demons all about climbing up and down\nwalls murmured voices though the hell",
-    "text_sha256": "caf69328946c4390a838b2618383b2ddeda31228c581f8319706474a0738d787",
+    "text": "at night. i can hear the demons all about climbing up and down\nwalls murmured voices thru the hell",
+    "text_sha256": "819bd7bc21470055794457f27ad303dc7e43f40216c47b1552226f3cc78826e3",
     "author": "Chloe Starr",
     "source": "script.js: originalPoetry.poems",
     "creation_date": null,
@@ -789,13 +789,19 @@
       "scale": "display"
     },
     "source_entry_index": 18,
-    "source_text_sha256": "caf69328946c4390a838b2618383b2ddeda31228c581f8319706474a0738d787",
+    "source_text_sha256": "819bd7bc21470055794457f27ad303dc7e43f40216c47b1552226f3cc78826e3",
     "versions": [
       {
         "id": "writing-v1",
         "text_sha256": "caf69328946c4390a838b2618383b2ddeda31228c581f8319706474a0738d787",
         "publication": "Existing website edition",
         "date": null
+      },
+      {
+        "id": "writing-v2",
+        "text_sha256": "819bd7bc21470055794457f27ad303dc7e43f40216c47b1552226f3cc78826e3",
+        "publication": "Author correction",
+        "date": "2026-12-21"
       }
     ],
     "display_number": "18"
