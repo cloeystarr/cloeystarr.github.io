@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "love-always-cally",
     "could-you-say-that-again-in-front-of-everybody",
     "morgan-chidsey-found-me-an-emergency-exit",
     "did-you-hear-that",
@@ -6333,6 +6334,177 @@
       "sha256": "d250f42c6f2ac8065d9ab9e1fd0121db91e514eb39529d8ae6b05e797b2f4557",
       "width": 768,
       "height": 1024
+    },
+    "/journal/love-always-cally/assets/cally-cafe.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "59b03b5856a473f957b90f3bfa2081a1c625d1714871816fe5c4251624013561",
+      "width": 1672,
+      "height": 941,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "e3aef4e7bca5382cd6d31047bdbc71afba1e5da146c351b3b4efee9c8df8c9bc"
+    },
+    "/journal/love-always-cally/assets/delusions-storyboard-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "a476bab52e5ab098a8dca06b051077338c0c17eaea67b6de69b06ae9a6f1a0e2",
+      "width": 1448,
+      "height": 1086,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "df341fb918f74b766abf18ca0a0d6863b49a734c12f72dfc52eb5fd3e54655ac"
+    },
+    "/journal/love-always-cally/assets/delusions-black-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "12a7c5962962b44c89e07aef5e493d1c07dd6de9a608afe74cbd3cff5fdfe96d",
+      "width": 1800,
+      "height": 2110,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "12a7c5962962b44c89e07aef5e493d1c07dd6de9a608afe74cbd3cff5fdfe96d"
+    },
+    "/journal/love-always-cally/assets/black-front-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "48ff5ba429b733da03a7a98aa4f820d12e26ee619cb46ad0e0b97af426ac5486",
+      "width": 1199,
+      "height": 1312,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "634dd6533d805719166b8c2f070a5ee8b43ed08f93066a90330106e0ceaeae5d"
+    },
+    "/journal/love-always-cally/assets/black-left-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "d1b08eaa3c581b47fe2239cc7da949edb32159445718548a668ddf77a1cad02b",
+      "width": 1199,
+      "height": 1312,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "0779e4009f26f48e6c124d539da9970b9477b6e6d5e3a2d86534e6967ca871e6"
+    },
+    "/journal/love-always-cally/assets/black-three-quarter-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "2a960b67b365a6b0acd7cd23c86a5692fe478fc8cd1cd18739f2f478ebcd1e8a",
+      "width": 1199,
+      "height": 1312,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "fbaa33dc1f5b8faee04d0f1201470596954eaebed4a5a0868e56684fb4ba0064"
+    },
+    "/journal/love-always-cally/assets/black-body-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "b94278095a174ca789bf3f51441e393cb1800de73f7b2f8f39d2ab929fb70407",
+      "width": 1024,
+      "height": 1536,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "5c1840cb558f62a4f3f82f46863433cc3f4881fdd75a15256d4d58ef033c08ec"
+    },
+    "/journal/love-always-cally/assets/black-back-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "bce8c5463667c56676d36da3eb5b8a786339492f2c42436b3b579f17ede19a89",
+      "width": 1024,
+      "height": 1536,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "19c3f3f99e04d0ce76e26828ef3732eaeb4ab6a69d0f596f99d28883089d21bf"
+    },
+    "/journal/love-always-cally/assets/delusions-zebra-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "ce1e18acd5e56071a9710ef950b8b5cb55d278f14006ef885dda29b6b87d1819",
+      "width": 1800,
+      "height": 1040,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "ce1e18acd5e56071a9710ef950b8b5cb55d278f14006ef885dda29b6b87d1819"
+    },
+    "/journal/love-always-cally/assets/zebra-front-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "afc0e5a7fb12497bc6969d6a6c0133605866c57a4c6f461d2e3e089e4156e8fd",
+      "width": 1199,
+      "height": 1312,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "a9ca83d300df3d9933cb33f2a097969ead8a1fe6e769e4ecc968c77c9fd8395e"
+    },
+    "/journal/love-always-cally/assets/zebra-left-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "7e7a4f750e1e358d3f341f52e1237c8c47b77c6aa9bf1fcd12f0ce6372211a77",
+      "width": 1199,
+      "height": 1312,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "5ada55982c6fe4e611b6e6fe9fdf56590076626509aa229433e181db16685989"
+    },
+    "/journal/love-always-cally/assets/zebra-three-quarter-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "ac8f387fdd4f76552712dfeed1c081f15a4256fce38c61ab24f62a016ef80cdf",
+      "width": 1199,
+      "height": 1312,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "c0af62b3a4779a8e1bca6fc8a400c22d670a4c91b6b185fd8439833d24790f78"
+    },
+    "/journal/love-always-cally/assets/delusions-sleep-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "c2b5a3ea0aae7960092495e557dd36acea872b4b6608714cd6d3d938eea54a69",
+      "width": 1800,
+      "height": 1040,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "c2b5a3ea0aae7960092495e557dd36acea872b4b6608714cd6d3d938eea54a69"
+    },
+    "/journal/love-always-cally/assets/sleep-front-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "61c0cc59daeabf9367081c6d8926eb6e37ed8b6414c1c49cc229798519c2485e",
+      "width": 1086,
+      "height": 1448,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "fdb9dfbd72882e375e22c7c9bf09449458694b7acd25ef6e04d70979c6d4ba1d"
+    },
+    "/journal/love-always-cally/assets/sleep-left-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "e18995af753d634da02cedccc90dc0fb3cb3ecb16f036036de0e34f0cf41decd",
+      "width": 1086,
+      "height": 1448,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "ec2cef1a0908131b7bd6d92e26c9c465d96fc60621c2c078f2e109135e0b8db4"
+    },
+    "/journal/love-always-cally/assets/sleep-three-quarter-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "8e6b7a2e057add71ee437e114f84e75a200856c5bd5f12d1463e7ad43f1c3de7",
+      "width": 1086,
+      "height": 1448,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "2093d5decd462fbb290b4da27f8d3ecc10d7ce52ff6be825f48e35e41bf897bf"
+    },
+    "/journal/love-always-cally/assets/delusions-floral-sheet-v1.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "773568e971e007461c201a58dbf604d90aac90b2e07a7c6eba6bddc16681ac52",
+      "width": 1800,
+      "height": 1040,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "773568e971e007461c201a58dbf604d90aac90b2e07a7c6eba6bddc16681ac52"
+    },
+    "/journal/love-always-cally/assets/floral-period-v5.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "0cedc28e34808a88db0fa13cc272349b9467383c2dd3581e85e2a3dc2b5d6b59",
+      "width": 1498,
+      "height": 1050,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "88e16f6c26156b4c4db80df214038d110976dea6de04c51fad16d40d3961c2e0"
+    },
+    "/journal/love-always-cally/assets/floral-front-neutral-v6.jpg": {
+      "kind": "ai_art",
+      "source": "Approved Delusions reconstruction/reference, Chloe Starr studio. Original film: Leandra Ryan; cinematography Whit Worrell and Emmett Kerr-Parkinson. Original source and generation provenance retained privately.",
+      "sha256": "6d5174131b041caf59ad0f7f9d753acdef1bd8e308cbf9d140e3e3a2d6fd34c7",
+      "width": 1498,
+      "height": 1050,
+      "author_release_approval": "Current conversation: look good just post and move to the next",
+      "original_review_asset_sha256": "8ebc5c008385ad1d9bf84c8a665087c1ab83f17a765612fefaa0b8615f5e48d1"
     }
   }
 }
