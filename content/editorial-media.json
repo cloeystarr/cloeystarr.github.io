@@ -3,6 +3,7 @@
   "updated": "2026-12-22",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "tianna-paniagua-gave-the-hat-some-room",
     "wharton-summer",
     "well-ill-let-you-go",
     "love-always-cally",
@@ -6700,6 +6701,100 @@
       "reviewed": true,
       "review_date": "2026-12-22",
       "method": "Author-approved exception for this exact credited historical plate from The World’s Work, 1905. Preserve the original print unchanged."
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-paniagua-podcast-cover.jpg": {
+      "kind": "ai_photo",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "624479acc380e71c84af8f0041c878a7995f1d18ab8a346184192cbea0fe02a6",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "method": "Executed AI-assisted interpretation; author-approved exact portrait/sheet, accepted front/profile panels preserved.",
+      "treatment": "tianna-tianna-paniagua-podcast-cover"
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-blue-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 3360,
+      "height": 1680,
+      "sha256": "496990ff1f419c558585fc5f0454749be153957698490bc4acd3a4f49e0f8059",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "method": "Executed AI-assisted interpretation; author-approved exact portrait/sheet, accepted front/profile panels preserved.",
+      "treatment": "tianna-tianna-blue-character-sheet-v1"
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-hat-editorial-v1.png": {
+      "kind": "ai_photo",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "8657eb5669c2e5e955520ccae93015ec1c616c2979606e3493d535e0455efbc2",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "method": "Executed AI-assisted interpretation; author-approved exact portrait/sheet, accepted front/profile panels preserved.",
+      "treatment": "tianna-tianna-hat-editorial-v1"
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-leopard-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 3360,
+      "height": 1680,
+      "sha256": "67c338192c055eabf02dfe7345e4681acae7355add4d4905c755684d49112b52",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "method": "Executed AI-assisted interpretation; author-approved exact portrait/sheet, accepted front/profile panels preserved.",
+      "treatment": "tianna-tianna-leopard-character-sheet-v1"
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-covered-blue-front-v1.png": {
+      "kind": "ai_photo",
+      "width": 1052,
+      "height": 1495,
+      "sha256": "f66f38330165fe97ebfe70023350f69e0d0fe2d9922130c65d983d33872b8843",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "method": "Executed AI-assisted interpretation; author-approved exact portrait/sheet, accepted front/profile panels preserved.",
+      "treatment": "tianna-tianna-covered-blue-front-v1"
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-headshot-original.private.jpg": {
+      "kind": "quoted_source",
+      "width": 1000,
+      "height": 953,
+      "sha256": "dfb2dda52720d9c57ce31bd8ac9c463ed1fa4def23b9de6e79b024830df9c4bc",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua recovered April 2012 delivery; Chloe Starr subject.",
+      "method": "Intact clothed original explicitly selected in approved spotlight."
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-lace-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 3360,
+      "height": 1680,
+      "sha256": "925d3582b608255ec5d594f4e92a2f879047a72885a5a2baacfa5851595970a9",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "method": "Executed AI-assisted interpretation; author-approved exact portrait/sheet, accepted front/profile panels preserved.",
+      "treatment": "tianna-tianna-lace-character-sheet-v1"
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-leopard-original.private.jpg": {
+      "kind": "quoted_source",
+      "width": 690,
+      "height": 1000,
+      "sha256": "3f900a65a79fdbd9661e7b4701de53e681eb95599fc15f702b225c739510df1c",
+      "reviewed": true,
+      "review_date": "2026-12-22",
+      "author_release_approval": "2026-12-22",
+      "source": "Tianna Paniagua recovered April 2012 delivery; Chloe Starr subject.",
+      "method": "Intact clothed original explicitly selected in approved spotlight."
     }
   }
 }
