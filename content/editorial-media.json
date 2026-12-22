@@ -3,6 +3,7 @@
   "updated": "2026-12-21",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "could-you-say-that-again-in-front-of-everybody",
     "morgan-chidsey-found-me-an-emergency-exit",
     "did-you-hear-that",
     "junna-liao-has-another-picture-in-mind",
@@ -6262,6 +6263,76 @@
       "sha256": "6c1921edb3da68fdf553dd9f6000f7060c2a138c74a3574c8dd6821cf77f58f3",
       "width": 1920,
       "height": 1080
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "Portals illustration of Chloe Starr and Ancient Witch for Labels.",
+      "sha256": "57a91a369997ea272678785464a581cefe8916240edc0ff9dd7cd63e31492eb7",
+      "width": 1280,
+      "height": 720
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/labels-cover.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "5a5a8de4e743fd7fa5c86774c5acb6423effd7e1147d6f7ca999cc5e43ec32e4",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/pendant.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "108363be72c87f069b37641c8a4f0427f97b352a296ff9e78a7d241265f23a0f",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/waist.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "60099d5d901137baaca390739e34c82e5e5b08fbca5b31bcd7317bd7c06fc083",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/labels-poster.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "1294130bbe37bd0c05a5f41a6e23f0d8d3d6042b689009844d8b7011af986ba3",
+      "width": 1200,
+      "height": 1800
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/walk.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "23f7129625063d1dca598dc75755a2df6abbcf9ada1402d1949219e9463251de",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/plate.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "51472129d087a7c08a5615b91392938c9e2c2632849826136b1d547cc25df6a1",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/gaze.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "2b173239cc1fde307dc9fb6c20e8aa29989fb0611fdcc5fbdc1d9d7f4227443f",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/spotlight.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "7731d1ec1a75f7a5c31a4a6ee9d2459a83d71a9899c71440b0b539a17987c9cd",
+      "width": 768,
+      "height": 1024
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/heel.jpg": {
+      "kind": "ai_art",
+      "source": "Frame or poster from Labels, AI-assisted film by Chloe Starr and OMPOM. Original styling and creative direction by Tiffany Stewart. Photographer unknown.",
+      "sha256": "d250f42c6f2ac8065d9ab9e1fd0121db91e514eb39529d8ae6b05e797b2f4557",
+      "width": 768,
+      "height": 1024
     }
   }
 }
