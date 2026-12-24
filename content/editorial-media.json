@@ -3,6 +3,7 @@
   "updated": "2026-12-22",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "i-brought-my-own-chair",
     "tianna-paniagua-gave-the-hat-some-room",
     "wharton-summer",
     "well-ill-let-you-go",
@@ -6795,6 +6796,48 @@
       "author_release_approval": "2026-12-22",
       "source": "Tianna Paniagua recovered April 2012 delivery; Chloe Starr subject.",
       "method": "Intact clothed original explicitly selected in approved spotlight."
+    },
+    "/journal/i-brought-my-own-chair/assets/still-202.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 11 film frame or print. Original photography by Steven Branstetter. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1b38a55cec86054296336b54d5c63fb6d161b7d2138a2b714cd3e023ae6781ff"
+    },
+    "/journal/i-brought-my-own-chair/assets/still-348.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 11 film frame or print. Original photography by Steven Branstetter. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0a6df23c9d2326a2175378e70acf1db92a5744e822579d10c449cb9574689f8a"
+    },
+    "/journal/i-brought-my-own-chair/assets/cover.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 11 film frame or print. Original photography by Steven Branstetter. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0d9ff9ee717f202de09431ed22c05f2dd77fc8f87afeb54a652465a6bfa8eabe"
+    },
+    "/journal/i-brought-my-own-chair/assets/still-56.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 11 film frame or print. Original photography by Steven Branstetter. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "208bcf985998724850daadce8da3dc21d0b761ad51e79fc44295be0ea209922d"
+    },
+    "/journal/i-brought-my-own-chair/assets/Being-alone-Chandelier-web.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 11 film frame or print. Original photography by Steven Branstetter. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 1800,
+      "sha256": "1296d0a6e7c2e24021fe7079b214dcff71a82790302087c9a1c52d14df658b58"
+    },
+    "/journal/i-brought-my-own-chair/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "Series illustration for How long are you staying? Chloe Starr and Ancient Witch.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d8a9ad924510bc2f25f020f2d2d45d37ec94de6fd764e887f7815b5692ebac44"
     }
   }
 }

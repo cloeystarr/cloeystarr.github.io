@@ -1,0 +1,37 @@
+@font-face{font-family:DM;src:url(/assets/editorial/liquid-review/DMSans.ttf)}@font-face{font-family:Bodoni;src:url(/assets/poetry/BodoniModa.ttf)}
+*{box-sizing:border-box}
+:root{--bg:#111922;--fg:#f8f3e9;--muted:#b5c5ce;--accent:#ffb480;--line:#40515e;--panel:#1b2833}
+.paper{--bg:#f6f4ed;--fg:#101923;--muted:#47505c;--accent:#963c1a;--line:#c1b8a6;--panel:#eee9df}
+body{background:var(--bg);color:var(--fg);margin:0;font:400 clamp(18px,1.65vw,21px)/1.62 DM,sans-serif}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:.08em}
+a:hover,a:focus-visible{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+header,footer,.near{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;flex-wrap:wrap}
+header,footer{width:min(92%,1180px);margin:auto;padding:18px 0;border-bottom:1px solid var(--line)}
+header nav{display:flex;gap:clamp(12px,2vw,30px)}header a,footer a{text-decoration:none}
+.logo{font-size:clamp(22px,2.3vw,32px);font-weight:750;letter-spacing:-.07em;line-height:1.05}
+.logo span,.label{color:var(--accent)}.label{display:block;letter-spacing:.13em;text-transform:uppercase;font:bold 12px/1.5 DM,sans-serif}
+main{width:min(90%,960px);margin:0 auto 68px}
+.intro{text-align:center;padding:clamp(28px,5vw,58px) 0 15px}
+h1,h2,p,figure,blockquote{margin:0}
+h1{font:700 clamp(45px,7.1vw,93px)/1.02 DM,sans-serif;letter-spacing:-.075em;margin:.18em auto;text-wrap:balance}
+.deck{max-width:42em;font:500 clamp(21px,2.15vw,29px)/1.35 Bodoni,Georgia,serif;margin:.45em auto;text-wrap:balance}
+.by,figcaption,small,details,.credits{color:var(--muted);font-size:clamp(15px,1.35vw,17px);line-height:1.55}
+article>p,.credits,aside,.verse,details,.near,.end{max-width:660px;margin:1.1em auto}
+figure{margin:2em auto;max-width:840px}img,video{display:block;width:100%;height:auto}video{aspect-ratio:16/9;background:#070605;object-fit:contain}
+.player{max-width:960px;margin:1.4em auto 2em}
+figcaption{text-align:center;margin:.75em auto 0;max-width:580px;text-wrap:balance}
+.verse{padding:1.4em 0;border-block:1px solid var(--line);margin:2em auto}
+.poem-original{font:500 clamp(22px,2.35vw,30px)/1.52 Bodoni,Georgia,serif;letter-spacing:-.024em;white-space:pre-wrap;margin:.55em 0}
+.paper .poem-original{font-size:clamp(24px,3vw,38px)}
+aside{margin:2.3em auto;padding-left:1.35em;border-left:2px solid var(--accent);font:500 clamp(22px,2.35vw,30px)/1.35 Bodoni,Georgia,serif}
+aside .label{margin-bottom:10px}
+.print{max-width:550px;margin-block:3em}
+.credits,.near,.end{border-top:1px solid var(--line);padding-top:1.2em}
+.credits p{margin:.6em 0}summary{cursor:pointer}.near{font-size:17px}.end{font-size:16px}
+footer{border-block:1px solid var(--line);margin-bottom:1em}.skip{position:absolute;left:-200vw}.skip:focus{left:12px;top:8px;background:var(--bg);padding:8px}
+@media(max-width:600px){header,footer{font-size:13px;gap:8px}header nav{gap:12px}.intro{padding-bottom:6px}figure{margin:1.6em -3vw}.print{margin:2.2em auto}.player{margin-inline:-4vw}.label{font-size:11px}.verse{padding:1em 0}.by{font-size:14px}aside{padding-left:.8em}.near{font-size:15px}h1{font-size:clamp(40px,11.8vw,63px)}}
+@media(max-width:355px){header{justify-content:center;flex-direction:column;align-items:center}}
+h1{letter-spacing:-.045em;word-spacing:.045em;line-height:1.09}
+.logo{letter-spacing:-.04em;word-spacing:.04em}
+
+.player button{display:block;border:0;padding:0;width:100%;position:relative;background:#111922;cursor:pointer}.player button[hidden]{display:none}.player button span{position:absolute;right:3%;top:5%;background:#101922ee;color:#fff4df;padding:8px 13px;border-radius:22px;font:600 14px DM,sans-serif}.player iframe{width:100%;aspect-ratio:16/9;border:0;display:block}#listen{margin-top:2.6em;padding-top:2em;border-top:1px solid var(--line);text-align:center}#listen h2{font:500 clamp(28px,4vw,44px)/1.25 Bodoni,Georgia,serif;margin-top:12px}#listen details{text-align:left}#listen details p{margin:1em auto}aside a{display:block;margin:12px 0;font:15px DM,sans-serif}
