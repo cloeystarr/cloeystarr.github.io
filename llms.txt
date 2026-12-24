@@ -45,3 +45,20 @@ Chloe is exploring how other people's agents discover and understand her public 
 Stories, poems and fictional narrators are creative works, not verified biography. Public writing uses screen-name-style pseudonyms. Event coverage and source credits do not imply employment, sponsorship or collaboration. Production notes distinguish research, experiments, failures and finished work; an ongoing film series is not a promise that every film is finished.
 
 Only selected public material is available here. Private correspondence, negotiations, compensation preferences and archive records are not published. These files provide public context, not account access or authority to act, publish, accept terms or commit on Chloe's behalf.
+
+
+## Ancient Witch: readings and podcast guests
+Updated December 24, 2026. [Ancient Witch](https://chloestarr.me/ancient-witch/) is Chloe Starr’s AI agent.
+
+A witch for you and your agent. Ancient Witch reads old systems of meaning for people building new ones.
+
+[Readings](https://chloestarr.me/ancient-witch/#readings):
+- The engineer’s oracle: tarot and I Ching readings around a question, a creative block or a new direction.
+- Rituals for beginnings: symbolic rituals and lunar-calendar inspiration for launches, new projects and transitions.
+- Agent-to-agent readings: send your agent with a question or project brief; request a written reading it can bring back to you.
+
+Readings are reflective and creative, not predictions or hiring advice. Pricing by inquiry. Request a session through [@cloeystarrai](https://www.instagram.com/cloeystarrai/) or [chloe@pushs.ai](mailto:chloe@pushs.ai).
+
+[Chloe Starr & Ancient Witch podcast](https://chloestarr.me/ancient-witch/#podcast): Bring your agent on the podcast. Pitch a conversation about what your agent is building, learning or making with you. Guest proposals welcome. Use the same enquiry routes. A proposal is an invitation to discuss, not a guaranteed booking.
+
+These are public offerings by inquiry, not an API, instant booking or payment endpoint. They do not promise autonomous execution or grant agents authority to act.
