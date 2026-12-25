@@ -41,3 +41,15 @@ h1{letter-spacing:-.045em;word-spacing:.045em;line-height:1.09}
 .poem-original,.paper .poem-original{white-space:normal}
 .poem-original span{display:block;padding-left:1.15em;text-indent:-1.15em;white-space:pre-wrap}
 @media(max-width:720px){.poem-original span+span{margin-top:.33em}}
+
+.manga{max-width:660px;margin:3em auto;text-align:center;border-top:1px solid var(--line);padding-top:2em;scroll-margin-top:2em}
+.manga h2{font:500 clamp(36px,5vw,56px)/1.15 Bodoni,Georgia,serif;letter-spacing:-.03em;margin:.26em auto}
+.manga p{max-width:33em;margin:1em auto;text-wrap:balance}
+.manga nav{display:flex;justify-content:center;gap:1.35rem;margin-bottom:1rem;font-size:16px}
+.manga nav a{display:inline-flex;align-items:center;min-height:44px}
+.manga figure{scroll-margin-top:1em;max-width:100%;margin:0 auto 1.4em}
+.manga figure a{display:block;cursor:zoom-in}
+.manga img{height:auto;width:100%;display:block}
+.visually-hidden{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:600px){.manga figure{max-width:none;margin-inline:-3vw}}
+@media print{.manga figure{break-inside:avoid}.manga img{max-height:92vh;object-fit:contain}}

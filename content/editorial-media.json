@@ -6973,6 +6973,27 @@
       "width": 1280,
       "height": 720,
       "sha256": "a931bc7e81eb59c36a9baf34d59302116527b49b11cbbf36b2882db41cdc72a4"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/sand-1.jpg": {
+      "sha256": "0f90004e48b44783e17b118bbdfdd52bdac63179fde186c4a3b8652a5d2a688d",
+      "width": 1120,
+      "height": 1930,
+      "kind": "ai_art",
+      "source": "Sand Study, page 1. Chloe Starr and OMPOM. AI-assisted color manga. Original photography by Luke Miller."
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/sand-2.jpg": {
+      "sha256": "8e87beffc374ef164eafe1f2085361529e9ef6b97c297a8075ce3d3cd8025ed1",
+      "width": 1120,
+      "height": 1930,
+      "kind": "ai_art",
+      "source": "Sand Study, page 2. Chloe Starr and OMPOM. AI-assisted color manga. Original photography by Luke Miller."
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/sand-3.jpg": {
+      "sha256": "b1de2ecf31f406bda3a432b69ac7a2a47ac2d36e687654908e5d84b975e318cf",
+      "width": 1120,
+      "height": 1930,
+      "kind": "ai_art",
+      "source": "Sand Study, page 3. Chloe Starr and OMPOM. AI-assisted color manga. Original photography by Luke Miller."
     }
   }
 }
