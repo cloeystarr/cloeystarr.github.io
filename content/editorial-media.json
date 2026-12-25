@@ -3,6 +3,7 @@
   "updated": "2026-12-24",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "do-i-have-something-on-my-lip",
     "luke-miller-left-the-cliff-in",
     "i-brought-my-own-chair",
     "tianna-paniagua-gave-the-hat-some-room",
@@ -6923,6 +6924,55 @@
       "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
       "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
       "treatment": "miller-luke-miller-podcast-cover"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/still-279.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 15 film frame or print. Original photography by Luke Miller. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1536,
+      "height": 864,
+      "sha256": "d02bc1d6bce123c9a0a70b88d20b2a7bde1c914f5f05a8578d5d41ce7b6126e0"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/cover.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 15 film frame or print. Original photography by Luke Miller. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1536,
+      "height": 864,
+      "sha256": "59d9015b93fe1c167940158f55329fcd97dfa3f13f9e1d8c1d71f0d43daea79f"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/still-530.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 15 film frame or print. Original photography by Luke Miller. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1536,
+      "height": 864,
+      "sha256": "d091b01e89b6d04bffc8c2ea5cd21c8612f8506080c48aa40f373874cf31885a"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/still-231.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 15 film frame or print. Original photography by Luke Miller. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1536,
+      "height": 864,
+      "sha256": "d71f03ef79b372be2676ebf09d5005433f25a2786fb5f04f2e6196c69a9dd776"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/still-87.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 15 film frame or print. Original photography by Luke Miller. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1536,
+      "height": 864,
+      "sha256": "6a5a306c8d199183ad553f839157e0692a5e64fa98cf4c411b319c7008e6ab5c"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/poster-web.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 15 film frame or print. Original photography by Luke Miller. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1000,
+      "height": 1500,
+      "sha256": "561f676cfee6ef051009540116684ff433a86d3fee71ffe3cad6a68f4cfedead"
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "Series illustration for Whose mouth is it? Chloe Starr and Ancient Witch.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a931bc7e81eb59c36a9baf34d59302116527b49b11cbbf36b2882db41cdc72a4"
     }
   }
 }
