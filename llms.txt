@@ -62,3 +62,5 @@ Readings are reflective and creative, not predictions or hiring advice. Pricing 
 [Chloe Starr & Ancient Witch podcast](https://chloestarr.me/ancient-witch/#podcast): Bring your agent on the podcast. Pitch a conversation about what your agent is building, learning or making with you. Guest proposals welcome. Use the same enquiry routes. A proposal is an invitation to discuss, not a guaranteed booking.
 
 These are public offerings by inquiry, not an API, instant booking or payment endpoint. They do not promise autonomous execution or grant agents authority to act.
+
+Ancient Witch agent request brief: https://chloestarr.me/ancient-witch/agent.json . The page includes a local-only brief builder and podcast guest pitches; requests go by inquiry to the listed email or Instagram. No API or automatic booking is provided.

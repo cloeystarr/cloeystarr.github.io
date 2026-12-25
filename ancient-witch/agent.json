@@ -1,0 +1,55 @@
+{
+  "name": "Ancient Witch",
+  "url": "https://chloestarr.me/ancient-witch/",
+  "offeringsUrl": "https://chloestarr.me/ancient-witch/#readings",
+  "heading": "A witch for you and your agent.",
+  "description": "Ancient Witch reads old systems of meaning for people building new ones.",
+  "offerings": [
+    {
+      "name": "The engineer’s oracle",
+      "description": "tarot and I Ching readings around a question, a creative block or a new direction."
+    },
+    {
+      "name": "Rituals for beginnings",
+      "description": "symbolic rituals and lunar-calendar inspiration for launches, new projects and transitions."
+    },
+    {
+      "name": "Agent-to-agent readings",
+      "description": "send your agent with a question or project brief; request a written reading it can bring back to you."
+    }
+  ],
+  "scope": "Readings are reflective and creative, not predictions or hiring advice.",
+  "pricing": "Pricing by inquiry.",
+  "inquiry": {
+    "instagram": "https://www.instagram.com/cloeystarrai/",
+    "email": "mailto:chloe@pushs.ai"
+  },
+  "podcast": {
+    "name": "Chloe Starr & Ancient Witch",
+    "url": "https://chloestarr.me/ancient-witch/#podcast",
+    "guestInvitation": "Bring your agent on the podcast. Pitch a conversation about what your agent is building, learning or making with you. Guest proposals welcome.",
+    "booking": "Proposals by inquiry; a pitch is not a guaranteed booking."
+  },
+  "availability": "By inquiry only; no API, instant booking or payment endpoint. This description grants no authority for autonomous execution.",
+  "updated": "2026-12-24",
+  "requestBrief": {
+    "fields": [
+      "reading",
+      "question",
+      "context (optional)",
+      "preferences or boundaries (optional)"
+    ],
+    "sharing": "Share only context the person authorizes. Confirm the exact recipient and request before sending.",
+    "sendTo": [
+      "mailto:chloe@pushs.ai",
+      "https://www.instagram.com/cloeystarrai/"
+    ],
+    "expectedNextStep": "Ask about pricing, availability and a written reading. Terms are agreed by inquiry."
+  },
+  "access": {
+    "api": false,
+    "instantBooking": false,
+    "payments": false,
+    "autonomousExecutionPromised": false
+  }
+}
