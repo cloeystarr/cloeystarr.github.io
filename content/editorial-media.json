@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "luke-miller-left-the-cliff-in",
     "i-brought-my-own-chair",
     "tianna-paniagua-gave-the-hat-some-room",
     "wharton-summer",
@@ -6838,6 +6839,90 @@
       "width": 1280,
       "height": 720,
       "sha256": "d8a9ad924510bc2f25f020f2d2d45d37ec94de6fd764e887f7815b5692ebac44"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/miller-chocolate-editorial-v3.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "8bf14622a091d3aae3b7212ed6e602429eb19b47f287087467c49424a2830ed2",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-miller-chocolate-editorial-v3"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/miller-chocolate-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 3400,
+      "height": 1860,
+      "sha256": "e935c8f39c2d43bfa3ccb64708b7857c53155d113d4bb2c6f1d863e1dafbc8e1",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-miller-chocolate-character-sheet-v1"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/miller-grey-editorial-v3.png": {
+      "kind": "ai_photo",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f54a6953421b523beb36f04696ba89b07de81493024ea088a26fbf338afa7ee0",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-miller-grey-editorial-v3"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/miller-grey-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 3400,
+      "height": 1860,
+      "sha256": "41b119eaa679883b589ff3fd4c25c9b6d5cac1f9bc489da506526cc92bb8c5e6",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-miller-grey-character-sheet-v1"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/miller-pale-blue-editorial-v3.png": {
+      "kind": "ai_photo",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1f9e1af4a3559863fbea5d57aedf04880740a99afa60b9ac96e6b862febcd764",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-miller-pale-blue-editorial-v3"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/miller-pale-blue-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 3400,
+      "height": 1860,
+      "sha256": "6d94311d86a7e8035f9e7c9cf02f7201e79e300c5b0d7bf07a14b5782249fc0d",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-miller-pale-blue-character-sheet-v1"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/luke-miller-podcast-cover.jpg": {
+      "kind": "ai_photo",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b586f87ec9136133346c66acd479a9985ec8fbdce19eca5906b4ed886ffa42f6",
+      "reviewed": true,
+      "review_date": "2026-12-24",
+      "author_release_approval": "2026-12-24",
+      "source": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "method": "Executed, exact author-accepted covered image/reference sheet. Photographer originals remain private.",
+      "treatment": "miller-luke-miller-podcast-cover"
     }
   }
 }
