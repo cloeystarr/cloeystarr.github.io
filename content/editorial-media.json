@@ -3,6 +3,8 @@
   "updated": "2026-12-26",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "you-couldve-waited-for-me",
+    "my-agent-is-on-x",
     "astral-body",
     "ariel-dubov-has-another-use-for-a-one-piece",
     "do-i-have-something-on-my-lip",
@@ -7234,6 +7236,83 @@
       "width": 1280,
       "height": 720,
       "sha256": "eed5abf7fcf2c02bbf01ebc3bb7255c5e323ef2776f50450d59e6a088d37612a"
+    },
+    "/journal/you-couldve-waited-for-me/assets/still-161.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "41e32832715dba22af165eed8d044a990919648ea423df420a2ffdc393a6c1c9"
+    },
+    "/journal/you-couldve-waited-for-me/assets/still-107.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "fd6334da8159eb5421eb5c53a92736b905cf7776646c80794b7b1f0f331083c0"
+    },
+    "/journal/you-couldve-waited-for-me/assets/manga-3.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 1440,
+      "sha256": "a1d6240e3587ee1977e33284ef9885bd1eef272fbfb97131a26d686bf3b2806c"
+    },
+    "/journal/you-couldve-waited-for-me/assets/manga-2.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 1440,
+      "sha256": "34d45372b93ddb8b5e9c10f15db6bc32cba088845662d699bdfb958f4c358aff"
+    },
+    "/journal/you-couldve-waited-for-me/assets/manga-1.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 1440,
+      "sha256": "06bce39b0fbd6f1cb0e789acf003d750b851eb0ca3f2036111e9b4fd60cc5314"
+    },
+    "/journal/you-couldve-waited-for-me/assets/still-650.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "8e92c040d6a39c787975ff1605f958a3f20c204d5e6df81a6e40f11516f93279"
+    },
+    "/journal/you-couldve-waited-for-me/assets/still-336.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "ca8ac8e3498f5ea3ef9c3aeb7065742b62ccba49c85b9901bf686461707acb40"
+    },
+    "/journal/you-couldve-waited-for-me/assets/cover.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "a62b8d3631a1b37ed7154b615f7d7f1822c4502ed74e9ea61c9e6fc1aaabd9ea"
+    },
+    "/journal/you-couldve-waited-for-me/assets/still-227.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "b76bd14bfead02b2e24aad78525a46aaba26988734ec6f53beafe4dc5fdb6f99"
+    },
+    "/journal/you-couldve-waited-for-me/assets/still-381.jpg": {
+      "kind": "ai_art",
+      "source": "i miss you ghost film still or early color manga study. Original reference photography by Amy V. Cooper. Hair and makeup by Maggie Bosworth. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 720,
+      "sha256": "0ca9d3f45d4a1e780a159161f0b108d4a1b3783c95e03c1de117160d14030011"
+    },
+    "/journal/you-couldve-waited-for-me/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "Series illustration for Who sets the pace? Chloe Starr and Ancient Witch.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "864f4027f16216f1bd64a263c49033d42e0c3b1acc16e08506a19882b37c09e7"
     }
   }
 }
