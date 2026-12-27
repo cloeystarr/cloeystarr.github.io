@@ -3,6 +3,7 @@
   "updated": "2026-12-26",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "a-private-era",
     "you-couldve-waited-for-me",
     "astral-body",
     "ariel-dubov-has-another-use-for-a-one-piece",
@@ -7312,6 +7313,24 @@
       "width": 1280,
       "height": 720,
       "sha256": "864f4027f16216f1bd64a263c49033d42e0c3b1acc16e08506a19882b37c09e7"
+    },
+    "/journal/a-private-era/assets/invite-only.png": {
+      "kind": "ai_art",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "7a33d33f37f3b260bf80e435819b17ec8e0e0b2eb8bb4245bdfdb11ab851d4a8",
+      "source": "Invite only · Original OpenAI ImageGen illustration for Chloe Starr",
+      "reviewed": true,
+      "review_date": "2026-12-26"
+    },
+    "/journal/a-private-era/assets/episode.png": {
+      "kind": "ai_art",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f346d1b56c15dbc752bc7f3d0e354e4431319a3121f7c896de2e5e127817c497",
+      "source": "Portals series illustration · Chloe Starr and Ancient Witch · AI-assisted",
+      "reviewed": true,
+      "review_date": "2026-12-26"
     }
   }
 }
