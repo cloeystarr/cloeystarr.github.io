@@ -6998,7 +6998,7 @@
       "source": "Sand Study, page 3. Chloe Starr and OMPOM. AI-assisted color manga. Original photography by Luke Miller."
     },
     "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/ariel-dubov-portrait.jpg": {
-      "kind": "photo",
+      "kind": "quoted_source",
       "width": 500,
       "height": 500,
       "sha256": "97b0024c1f70a77acb07dd87da2894394f0de48cbdfd499d0648a7c7014ca44c",
@@ -7018,7 +7018,7 @@
       "treatment": "ariel-05-white-editorial"
     },
     "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/olivia-heusser-by-ariel-dubov.jpeg": {
-      "kind": "photo",
+      "kind": "quoted_source",
       "width": 2399,
       "height": 1600,
       "sha256": "020b1c5b03f4ed364c7801d4bd8b56e2bb025d173ababae8b3d0e0e37a3bfefd",
@@ -7028,7 +7028,7 @@
       "treatment": "ariel-olivia-heusser-by-ariel-dubov"
     },
     "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/imbodhi-cobalt-collection.jpg": {
-      "kind": "photo",
+      "kind": "quoted_source",
       "width": 500,
       "height": 666,
       "sha256": "58ec007ef3e3da6fe1bdbfd8fc946811b00220f727cd71eb3b483efd7ddbe29a",
