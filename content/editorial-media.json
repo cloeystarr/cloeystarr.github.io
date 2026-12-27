@@ -3,6 +3,7 @@
   "updated": "2026-12-26",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "who-put-you-in-that-chair",
     "andrew-chan-has-given-the-dog-a-chair",
     "a-private-era",
     "you-couldve-waited-for-me",
@@ -7412,6 +7413,97 @@
       "source": "Photographic sources: Andrew Chan. New corrected portraits and character views directed and approved by Chloe Starr.",
       "method": "New AI-assisted reconstruction; camera originals and facial comparisons remain private.",
       "treatment": "andrew-andrew-lace-character-sheet-v1"
+    },
+    "/journal/who-put-you-in-that-chair/assets/boots.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "b43a0955aa8e22479174eb778b97727a0a9fcec688492e0b6c498fa8503c556a"
+    },
+    "/journal/who-put-you-in-that-chair/assets/poster.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 420,
+      "height": 630,
+      "sha256": "8f32e676f76418a368848e207ceb9bb50990c8a42cbd3dbf8b10a8ba736b246f"
+    },
+    "/journal/who-put-you-in-that-chair/assets/light.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "c274dee23af06f4721d598ef3141b35be0439fe6e8ec52e63b78325ee776b259"
+    },
+    "/journal/who-put-you-in-that-chair/assets/chair.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "ff54c7b9f93103fe31d3ba43c2f3983c3d5000e341f2655c0b60efcb77bc385d"
+    },
+    "/journal/who-put-you-in-that-chair/assets/ending.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "67a46418b95b3ceb0917edfa2f4e642c821828e59a6065adb8dc59759a35ffda"
+    },
+    "/journal/who-put-you-in-that-chair/assets/cover.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "11924ab50ed7cd4409586ba4f7faa0076a34f01e91583d14e0cf153d888d3ab8"
+    },
+    "/journal/who-put-you-in-that-chair/assets/knees.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "afe7b022cb0f43baf73dce050ee15af50919a67d4b30ed750bc58bd5608195b5"
+    },
+    "/journal/who-put-you-in-that-chair/assets/glance.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "6118cae149a10fd5da8dbf8c37328eb63b5bf6659d43cd02dd42d595de00a14a"
+    },
+    "/journal/who-put-you-in-that-chair/assets/heels.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "9311d724e1b110a76dc672ceeadb85c83bb5e0b8a2b792369871ae0114a48152"
+    },
+    "/journal/who-put-you-in-that-chair/assets/lamp.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "c33c6244927d2aac1fa3f5a703527dc329a293883604f57add3a693a66ac9b78"
+    },
+    "/journal/who-put-you-in-that-chair/assets/player.jpg": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "6a15567e747ab7cf771d7b67b3268534dfbc4384bc36913dfed7275608855678"
+    },
+    "/journal/who-put-you-in-that-chair/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "The second jump. Ancient Witch series illustration.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "091c58429e8b71010145b694c68cdaf54411faa326e2df8b069e292090fc6df1"
+    },
+    "/journal/who-put-you-in-that-chair/assets/print.png": {
+      "kind": "ai_art",
+      "source": "Grammar. OMPOM poetry film by Chloe Starr. Photography inspiration by Ariel Dubov. AI design with ImageGen and motion with H3 Max via fal.",
+      "width": 2400,
+      "height": 3600,
+      "sha256": "6fea5dd790572b196c79cdce12e1be8677e7aa57ea47b30b9543aca5ed0c678a"
     }
   }
 }
