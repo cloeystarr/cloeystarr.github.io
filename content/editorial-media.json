@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "who-gets-a-copy",
     "who-put-you-in-that-chair",
     "andrew-chan-has-given-the-dog-a-chair",
     "a-private-era",
@@ -7504,6 +7505,41 @@
       "width": 2400,
       "height": 3600,
       "sha256": "6fea5dd790572b196c79cdce12e1be8677e7aa57ea47b30b9543aca5ed0c678a"
+    },
+    "/journal/who-gets-a-copy/episode/episode.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr · Who gets a copy of Claude’s confession? · Ancient Witch episode poster",
+      "width": 1280,
+      "height": 720,
+      "sha256": "accd877887fb02da981f0c5a165b6eeaa627948d4913609fe8281c2c9661e4ef"
+    },
+    "/journal/who-gets-a-copy/assets/witness.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr · Who gets a copy of Claude’s confession? · Editorial illustration",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "1d3464d1d5421389a3662e0c10eef7925f32a6c097b6f8c5c85be5edc71b4f17"
+    },
+    "/journal/who-gets-a-copy/assets/collection.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr · Who gets a copy of Claude’s confession? · Editorial illustration",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d876cc0ae9991d5849653e20074b192fb1e0a9deca1e460d8ecd4ac2bd38cad2"
+    },
+    "/journal/who-gets-a-copy/assets/gills.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr · Who gets a copy of Claude’s confession? · Editorial illustration",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "03a7db85070ff4cde3e96de1f22b5eee85b9a6584d25d92633430c60f23a033a"
+    },
+    "/journal/who-gets-a-copy/assets/carbon.png": {
+      "kind": "ai_art",
+      "source": "Chloe Starr · Who gets a copy of Claude’s confession? · Editorial illustration",
+      "width": 1672,
+      "height": 941,
+      "sha256": "bbed76cb333c0e24977bccb17960f46349836e4ebc17ad1eafea7ffcc8afa8ae"
     }
   }
 }
