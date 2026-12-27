@@ -3,6 +3,7 @@
   "updated": "2026-12-26",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "astral-body",
     "ariel-dubov-has-another-use-for-a-one-piece",
     "do-i-have-something-on-my-lip",
     "luke-miller-left-the-cliff-in",
@@ -7135,6 +7136,104 @@
       "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
       "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
       "treatment": "ariel-ariel-grey-wine-character-sheet-v2"
+    },
+    "/journal/astral-body/assets/still-388.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 810,
+      "sha256": "71f5839ec13feac9a41269b117000a9c44c09f6d52a0b2fea44d9e29c7b9be1d"
+    },
+    "/journal/astral-body/assets/still-161.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 810,
+      "sha256": "8231a95b5f4723f4f0dcf14c8044f0be89bb1720a8e334f9577a0cfebd5010f5"
+    },
+    "/journal/astral-body/assets/manga-3.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 2352,
+      "sha256": "1e4fddfee2c8fffc69651c1713590fb0b1e22438e6325ed5de753d1bade154da"
+    },
+    "/journal/astral-body/assets/manga-2.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 2352,
+      "sha256": "c9122e4cb9184518096cf738c7505f5abc50402cf88776c490547aa5ce801039"
+    },
+    "/journal/astral-body/assets/manga-1.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 2352,
+      "sha256": "285a11b1479ec46f8e44e0f7b3338b2e6812bca9f9f1b97a1b8b2b17a62bd04d"
+    },
+    "/journal/astral-body/assets/manga-5.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 2352,
+      "sha256": "5ffb8f75f884a80f464928934d5f148043f2e590758501082dd53e8af547aff4"
+    },
+    "/journal/astral-body/assets/manga-4.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 2352,
+      "sha256": "c9181fec1dace46ca2809f726d67300af5a15ffaf2c6544b935e7e77c998f5fd"
+    },
+    "/journal/astral-body/assets/cover.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 810,
+      "sha256": "a1daedee697737ec152e62cc4e4d2abb4c342ed5a58f141b627d88a2e5f3993b"
+    },
+    "/journal/astral-body/assets/manga-6.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 2352,
+      "sha256": "2ad0ef51d2edec1ff9be98aefd31044b7fb0f79bd615f941d7abc39a1b93afa2"
+    },
+    "/journal/astral-body/assets/still-94.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 810,
+      "sha256": "58c90dddecb39afa6757e1387584ab36d07a275ad876cd641763897e10043133"
+    },
+    "/journal/astral-body/assets/still-551.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 810,
+      "sha256": "1f58a07ec25ed49f596dbe6c6e04bc7a90f205e229a666e9b40e0cfdd82b4604"
+    },
+    "/journal/astral-body/assets/still-624.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1440,
+      "height": 810,
+      "sha256": "dce5d0eea24169fe9e73ae64216c8f16ccb88551235d3617415b0b86562e477a"
+    },
+    "/journal/astral-body/assets/poster-web.jpg": {
+      "kind": "ai_art",
+      "source": "Poem 35 film frame or print. Original photography by Sarkis (@_sarkism), New York. AI-assisted film by Chloe Starr and OMPOM.",
+      "width": 1200,
+      "height": 1800,
+      "sha256": "1dbba615d596ba9dc7ab2068cac3aab278cc12a9f68751eeefac67923c5c7b87"
+    },
+    "/journal/astral-body/assets/episode.png": {
+      "kind": "ai_art",
+      "source": "Series illustration for Which one of you is home? Chloe Starr and Ancient Witch.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "eed5abf7fcf2c02bbf01ebc3bb7255c5e323ef2776f50450d59e6a088d37612a"
     }
   }
 }

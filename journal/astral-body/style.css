@@ -1,0 +1,62 @@
+@font-face{font-family:DM;src:url(/assets/editorial/liquid-review/DMSans.ttf)}@font-face{font-family:Bodoni;src:url(/assets/poetry/BodoniModa.ttf)}
+*{box-sizing:border-box}
+:root{--bg:#111922;--fg:#f8f3e9;--muted:#b5c5ce;--accent:#ffb480;--line:#40515e;--panel:#1b2833}
+.paper{--bg:#f6f4ed;--fg:#101923;--muted:#47505c;--accent:#963c1a;--line:#c1b8a6;--panel:#eee9df}
+body{background:var(--bg);color:var(--fg);margin:0;font:400 clamp(18px,1.65vw,21px)/1.62 DM,sans-serif}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:.08em}
+a:hover,a:focus-visible{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+header,footer,.near{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;flex-wrap:wrap}
+header,footer{width:min(92%,1180px);margin:auto;padding:18px 0;border-bottom:1px solid var(--line)}
+header nav{display:flex;gap:clamp(12px,2vw,30px)}header a,footer a{text-decoration:none}
+.logo{font-size:clamp(22px,2.3vw,32px);font-weight:750;letter-spacing:-.07em;line-height:1.05}
+.logo span,.label{color:var(--accent)}.label{display:block;letter-spacing:.13em;text-transform:uppercase;font:bold 12px/1.5 DM,sans-serif}
+main{width:min(90%,960px);margin:0 auto 68px}
+.intro{text-align:center;padding:clamp(28px,5vw,58px) 0 15px}
+h1,h2,p,figure,blockquote{margin:0}
+h1{font:700 clamp(45px,7.1vw,93px)/1.02 DM,sans-serif;letter-spacing:-.075em;margin:.18em auto;text-wrap:balance}
+.deck{max-width:42em;font:500 clamp(21px,2.15vw,29px)/1.35 Bodoni,Georgia,serif;margin:.45em auto;text-wrap:balance}
+.by,figcaption,small,details,.credits{color:var(--muted);font-size:clamp(15px,1.35vw,17px);line-height:1.55}
+article>p,.credits,aside,.verse,details,.near,.end{max-width:660px;margin:1.1em auto}
+figure{margin:2em auto;max-width:840px}img,video{display:block;width:100%;height:auto}video{aspect-ratio:16/9;background:#070605;object-fit:contain}
+.player{max-width:960px;margin:1.4em auto 2em}
+figcaption{text-align:center;margin:.75em auto 0;max-width:580px;text-wrap:balance}
+.verse{padding:1.4em 0;border-block:1px solid var(--line);margin:2em auto}
+.poem-original{font:500 clamp(22px,2.35vw,30px)/1.52 Bodoni,Georgia,serif;letter-spacing:-.024em;white-space:pre-wrap;margin:.55em 0}
+.paper .poem-original{font-size:clamp(24px,3vw,38px)}
+aside{margin:2.3em auto;padding-left:1.35em;border-left:2px solid var(--accent);font:500 clamp(22px,2.35vw,30px)/1.35 Bodoni,Georgia,serif}
+aside .label{margin-bottom:10px}
+.print{max-width:550px;margin-block:3em}
+.credits,.near,.end{border-top:1px solid var(--line);padding-top:1.2em}
+.credits p{margin:.6em 0}summary{cursor:pointer}.near{font-size:17px}.end{font-size:16px}
+footer{border-block:1px solid var(--line);margin-bottom:1em}.skip{position:absolute;left:-200vw}.skip:focus{left:12px;top:8px;background:var(--bg);padding:8px}
+@media(max-width:600px){header,footer{font-size:13px;gap:8px}header nav{gap:12px}.intro{padding-bottom:6px}figure{margin:1.6em -3vw}.print{margin:2.2em auto}.player{margin-inline:-4vw}.label{font-size:11px}.verse{padding:1em 0}.by{font-size:14px}aside{padding-left:.8em}.near{font-size:15px}h1{font-size:clamp(40px,11.8vw,63px)}}
+@media(max-width:355px){header{justify-content:center;flex-direction:column;align-items:center}}
+h1{letter-spacing:-.045em;word-spacing:.045em;line-height:1.09}
+.logo{letter-spacing:-.04em;word-spacing:.04em}
+
+.player button{display:block;border:0;padding:0;width:100%;position:relative;background:#111922;cursor:pointer}.player button[hidden]{display:none}.player button span{position:absolute;right:3%;top:5%;background:#101922ee;color:#fff4df;padding:8px 13px;border-radius:22px;font:600 14px DM,sans-serif}.player iframe{width:100%;aspect-ratio:16/9;border:0;display:block}#listen{margin-top:2.6em;padding-top:2em;border-top:1px solid var(--line);text-align:center}#listen h2{font:500 clamp(28px,4vw,44px)/1.25 Bodoni,Georgia,serif;margin-top:12px}#listen details{text-align:left}#listen details p{margin:1em auto}aside a{display:block;margin:12px 0;font:15px DM,sans-serif}
+
+.verse{max-width:850px}.poem-original,.paper .poem-original{font-size:clamp(18px,2.05vw,25px);line-height:1.62;letter-spacing:-.012em}
+.night{--bg:#071a20;--accent:#efbf81;--line:#39525a}
+.poem-original,.paper .poem-original{white-space:normal}
+.poem-original span{display:block;padding-left:1.15em;text-indent:-1.15em;white-space:pre-wrap}
+@media(max-width:720px){.poem-original span+span{margin-top:.33em}}
+
+article>p.question{font:550 clamp(26px,3.15vw,38px)/1.33 Bodoni,Georgia,serif;margin:1.35em auto}
+.notes{padding-block:1.25em;border-block:1px solid var(--line);margin-block:3em;font-size:17px}.notes summary{font-weight:600;color:var(--accent)}.notes p{margin:1em 0}
+article>.verse{margin-block:1.45em}
+article>aside{max-width:660px;font:450 clamp(17px,1.65vw,19px)/1.48 DM,sans-serif;margin-block:2em;color:var(--muted);border-color:var(--line)}
+.night,body:not(.paper){--bg:#100e19;--fg:#faf5eb;--accent:#ffcc85;--muted:#c8bfdb;--line:#443950}
+h1{font-size:clamp(39px,6vw,80px);letter-spacing:-.054em;line-height:1.01;max-width:12em}
+.intro{padding-top:clamp(20px,3.9vw,48px)}
+.manga{text-align:center;margin:3em auto 2.5em;padding:2.3em 0 0;border-top:1px solid var(--line)}
+.manga h2{font:600 clamp(28px,4vw,45px)/1.18 Bodoni,serif;letter-spacing:-.045em;margin:.22em auto}
+.manga p{color:var(--muted);font-size:15px}
+.manga nav{display:flex;justify-content:center;margin:1.3em 0;gap:4px}
+.manga nav a{font-size:16px;display:grid;place-items:center;width:43px;height:43px;border:1px solid var(--line);border-radius:50%;text-decoration:none}
+.manga nav a:hover{background:var(--accent);color:var(--bg)}
+.manga figure{width:min(100%,600px);margin:1.3em auto 2em;scroll-margin-top:12px}
+.episode{padding:1.3em 0;border-top:1px solid var(--line);color:var(--fg);font-size:18px}
+.episode summary{font:600 1.4em/1.4 Bodoni,serif}.episode .label{display:inline-block;margin-right:1em}.episode h3{font-size:14px;color:var(--accent);margin:2em 0 .8em}.episode p{margin:1em auto}
+.verse{max-width:915px}.poem-original,.paper .poem-original{font-size:clamp(18px,2vw,24px)}
+@media(max-width:600px){h1{font-size:clamp(36px,10.1vw,54px)}.deck{font-size:20px}.intro{padding-bottom:4px}.manga figure{margin-inline:-3vw;width:96vw}.player{margin-top:1.1em}}
