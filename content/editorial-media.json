@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "ariel-dubov-has-another-use-for-a-one-piece",
     "do-i-have-something-on-my-lip",
     "luke-miller-left-the-cliff-in",
     "i-brought-my-own-chair",
@@ -6994,6 +6995,146 @@
       "height": 1930,
       "kind": "ai_art",
       "source": "Sand Study, page 3. Chloe Starr and OMPOM. AI-assisted color manga. Original photography by Luke Miller."
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/ariel-dubov-portrait.jpg": {
+      "kind": "photo",
+      "width": 500,
+      "height": 500,
+      "sha256": "97b0024c1f70a77acb07dd87da2894394f0de48cbdfd499d0648a7c7014ca44c",
+      "reviewed": true,
+      "source": "Credited artist/brand public source, as captioned in this article.",
+      "method": "Source photograph retained with its existing credit.",
+      "treatment": "ariel-ariel-dubov-portrait"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/05-white-editorial.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "b8f5b28e28eb410fe4c2425ad9af4df408fe8ef3724d39df2fb54a3c660636fc",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-05-white-editorial"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/olivia-heusser-by-ariel-dubov.jpeg": {
+      "kind": "photo",
+      "width": 2399,
+      "height": 1600,
+      "sha256": "020b1c5b03f4ed364c7801d4bd8b56e2bb025d173ababae8b3d0e0e37a3bfefd",
+      "reviewed": true,
+      "source": "Credited artist/brand public source, as captioned in this article.",
+      "method": "Source photograph retained with its existing credit.",
+      "treatment": "ariel-olivia-heusser-by-ariel-dubov"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/imbodhi-cobalt-collection.jpg": {
+      "kind": "photo",
+      "width": 500,
+      "height": 666,
+      "sha256": "58ec007ef3e3da6fe1bdbfd8fc946811b00220f727cd71eb3b483efd7ddbe29a",
+      "reviewed": true,
+      "source": "Credited artist/brand public source, as captioned in this article.",
+      "method": "Source photograph retained with its existing credit.",
+      "treatment": "ariel-imbodhi-cobalt-collection"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/02-chocolate-front.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "ebf0c67c3b30b3cbaf1b279fe919a41f7c481af61b21c5daa3ddcc89a1289be4",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-02-chocolate-front"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/03-pale-blue-front.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "fbd58fd5bb32ae956aa225292571028ffdd69614a67878d9ad114233a31e8be7",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-03-pale-blue-front"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/04-grey-wine-front.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "4edbdc166fa96eae9deabb4a4e6243d3659fae214ce7fc8498fa7f715016cf77",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-04-grey-wine-front"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/06-chocolate-editorial.png": {
+      "kind": "ai_photo",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d9b714ac4664493aeac18a67eb17007461170ae27112e6fbce47982cae93edaf",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-06-chocolate-editorial"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/07-pale-blue-editorial.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "4f7c57584e0dda7c78c5a30f6c3303892e724a6d7c788455c67031524362c9ec",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-07-pale-blue-editorial"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/08-grey-wine-editorial.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "d0aaf79d59c50108cc11501d7a315a0928d68e91a3be55696a8d941ad62aa383",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-08-grey-wine-editorial"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/ariel-white-character-sheet-v2.jpg": {
+      "kind": "ai_photo",
+      "width": 2168,
+      "height": 3422,
+      "sha256": "30fff7f049c8603c350d4cbdb95343d33b61a284f34c6e2d0f9ae6f9ac4d9864",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-ariel-white-character-sheet-v2"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/ariel-chocolate-character-sheet-v2.jpg": {
+      "kind": "ai_photo",
+      "width": 2168,
+      "height": 3422,
+      "sha256": "76de332a4da8305fce9557e3e37350226c618acc2c0ea822722890d284daac77",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-ariel-chocolate-character-sheet-v2"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/ariel-pale-blue-character-sheet-v2.jpg": {
+      "kind": "ai_photo",
+      "width": 2168,
+      "height": 3422,
+      "sha256": "63cf57a69963444327c48d167f7167a7d92c85262ef03621dc03178dd390de83",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-ariel-pale-blue-character-sheet-v2"
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/bianca-bodysuits-v2/ariel-grey-wine-character-sheet-v2.jpg": {
+      "kind": "ai_photo",
+      "width": 2168,
+      "height": 3422,
+      "sha256": "502e2798f3dd60c0eca3cabdbb932bcaf65019dae16f74db19503ff67561becf",
+      "reviewed": true,
+      "source": "Ariel Dubov photographic sources; new wardrobe and poetry-film direction by Chloe Starr.",
+      "method": "New covered AI-assisted wardrobe image. Original camera photographs and geometry remain private.",
+      "treatment": "ariel-ariel-grey-wine-character-sheet-v2"
     }
   }
 }
