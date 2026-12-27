@@ -3,6 +3,7 @@
   "updated": "2026-12-26",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "andrew-chan-has-given-the-dog-a-chair",
     "a-private-era",
     "you-couldve-waited-for-me",
     "astral-body",
@@ -7331,6 +7332,86 @@
       "source": "Portals series illustration · Chloe Starr and Ancient Witch · AI-assisted",
       "reviewed": true,
       "review_date": "2026-12-26"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/steven-wedding-chair.jpg": {
+      "kind": "quoted_source",
+      "width": 1024,
+      "height": 683,
+      "sha256": "2b38fe27c473621db7b2ff46b0ddd85c5cdd48a637e1cd62c590fec4e913bb6c",
+      "reviewed": true,
+      "source": "Andrew Chan photograph from the linked Austin Monthly or DTK Austin source, as credited in the article.",
+      "method": "Credited public-source image discussed in the article.",
+      "treatment": "andrew-steven-wedding-chair"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/chloe-gold-corrected-v2.png": {
+      "kind": "ai_photo",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "4c1ed00c0e24bc85dc802d68b6350d8175b3bce7d53ab0c804a26fbe37d6dafd",
+      "reviewed": true,
+      "source": "Photographic sources: Andrew Chan. New corrected portraits and character views directed and approved by Chloe Starr.",
+      "method": "New AI-assisted reconstruction; camera originals and facial comparisons remain private.",
+      "treatment": "andrew-chloe-gold-corrected-v2"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/chloe-lace-corrected-v2.png": {
+      "kind": "ai_photo",
+      "width": 1121,
+      "height": 1403,
+      "sha256": "4d0000a6a54ca728bbe2db6577f3eae43f8e7f3b2d48ea2dc291bc83332495f1",
+      "reviewed": true,
+      "source": "Photographic sources: Andrew Chan. New corrected portraits and character views directed and approved by Chloe Starr.",
+      "method": "New AI-assisted reconstruction; camera originals and facial comparisons remain private.",
+      "treatment": "andrew-chloe-lace-corrected-v2"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/angelique-paper-doll-pool.jpeg": {
+      "kind": "quoted_source",
+      "width": 627,
+      "height": 407,
+      "sha256": "3b9c571d824d1af99ebc9eaf3a376f999ef98ec6ab473d20e209b21459c25f20",
+      "reviewed": true,
+      "source": "Andrew Chan photograph from the linked Austin Monthly or DTK Austin source, as credited in the article.",
+      "method": "Credited public-source image discussed in the article.",
+      "treatment": "andrew-angelique-paper-doll-pool"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/angelique-paper-doll-stairs.jpg": {
+      "kind": "quoted_source",
+      "width": 350,
+      "height": 454,
+      "sha256": "a67570df13b135a2c263c5dd00a55fe4249d92e221b3bf722bf55a2df230414f",
+      "reviewed": true,
+      "source": "Andrew Chan photograph from the linked Austin Monthly or DTK Austin source, as credited in the article.",
+      "method": "Credited public-source image discussed in the article.",
+      "treatment": "andrew-angelique-paper-doll-stairs"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/ashley-prospect-house-frame.jpg": {
+      "kind": "quoted_source",
+      "width": 2048,
+      "height": 1365,
+      "sha256": "2c838ceaf798d41b4576ca7ffdd12e59b07f036e238d039f3ef0f0d53ee2b91d",
+      "reviewed": true,
+      "source": "Andrew Chan photograph from the linked Austin Monthly or DTK Austin source, as credited in the article.",
+      "method": "Credited public-source image discussed in the article.",
+      "treatment": "andrew-ashley-prospect-house-frame"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-gold-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 4728,
+      "height": 1702,
+      "sha256": "f12b09eece729c9b8ac4c077a2bbb8e432b59404442cc92f1b37098f1ff32876",
+      "reviewed": true,
+      "source": "Photographic sources: Andrew Chan. New corrected portraits and character views directed and approved by Chloe Starr.",
+      "method": "New AI-assisted reconstruction; camera originals and facial comparisons remain private.",
+      "treatment": "andrew-andrew-gold-character-sheet-v1"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-lace-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 4727,
+      "height": 1703,
+      "sha256": "3aa5f2ce066030468b3d154de250f7178a31c49b3ead58b19983b86dda8a28fc",
+      "reviewed": true,
+      "source": "Photographic sources: Andrew Chan. New corrected portraits and character views directed and approved by Chloe Starr.",
+      "method": "New AI-assisted reconstruction; camera originals and facial comparisons remain private.",
+      "treatment": "andrew-andrew-lace-character-sheet-v1"
     }
   }
 }
