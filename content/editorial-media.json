@@ -3,6 +3,7 @@
   "updated": "2026-12-27",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "anthony-altamore-sent-the-pictures",
     "who-gets-a-copy",
     "who-put-you-in-that-chair",
     "andrew-chan-has-given-the-dog-a-chair",
@@ -7540,6 +7541,66 @@
       "width": 1672,
       "height": 941,
       "sha256": "bbed76cb333c0e24977bccb17960f46349836e4ebc17ad1eafea7ffcc8afa8ae"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-blue-editorial-v1.png": {
+      "kind": "ai_photo",
+      "width": 1112,
+      "height": 1415,
+      "sha256": "1a48a0a7f0a347d1658f8440fd5e01cdbe24fcc9ac3f24320d9b9ad0414c99d1",
+      "reviewed": true,
+      "source": "New AI-assisted reconstructions directed by Chloe Starr after Anthony Altamore’s April 2011 photographs. Original styling, hair and makeup: Emmy Swenson. Cream top credited to 8-Limbs by Erika Ikeler.",
+      "method": "New editorial reconstruction. Archive originals and facial geometry remain private. Rear clothing construction proposed.",
+      "treatment": "anthony-anthony-blue-editorial-v1"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-knit-front-v1.png": {
+      "kind": "ai_photo",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "5f8353c8f85c72f63fb429a86358a3426fcbf330d4da3b76e2d62b086e6658f4",
+      "reviewed": true,
+      "source": "New AI-assisted reconstructions directed by Chloe Starr after Anthony Altamore’s April 2011 photographs. Original styling, hair and makeup: Emmy Swenson. Cream top credited to 8-Limbs by Erika Ikeler.",
+      "method": "New editorial reconstruction. Archive originals and facial geometry remain private. Rear clothing construction proposed.",
+      "treatment": "anthony-anthony-knit-front-v1"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/fault-annabelle-2011.jpg": {
+      "kind": "quoted_source",
+      "width": 1000,
+      "height": 1298,
+      "sha256": "4663e2ac417dab5df5cd23ff605ffe148abb82b72647fd7625177fa39580c93e",
+      "reviewed": true,
+      "source": "Giuliano Bekor for FAULT; photography assistance Anthony Altamore. Source and full credits linked in article.",
+      "method": "Credited source discussed in article.",
+      "treatment": "anthony-fault-annabelle-2011"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-blue-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 2272,
+      "height": 3291,
+      "sha256": "7b774735eac03a2ead6bfcf944b08041e423f023985284d18777b5c6c48fab54",
+      "reviewed": true,
+      "source": "New AI-assisted reconstructions directed by Chloe Starr after Anthony Altamore’s April 2011 photographs. Original styling, hair and makeup: Emmy Swenson. Cream top credited to 8-Limbs by Erika Ikeler.",
+      "method": "New editorial reconstruction. Archive originals and facial geometry remain private. Rear clothing construction proposed.",
+      "treatment": "anthony-anthony-blue-character-sheet-v1"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-knit-character-sheet-v1.jpg": {
+      "kind": "ai_photo",
+      "width": 2272,
+      "height": 3291,
+      "sha256": "71e56542e29d875de90c7bb587838cd990d9caf2d4cbf43fc001b5970dd0ea6b",
+      "reviewed": true,
+      "source": "New AI-assisted reconstructions directed by Chloe Starr after Anthony Altamore’s April 2011 photographs. Original styling, hair and makeup: Emmy Swenson. Cream top credited to 8-Limbs by Erika Ikeler.",
+      "method": "New editorial reconstruction. Archive originals and facial geometry remain private. Rear clothing construction proposed.",
+      "treatment": "anthony-anthony-knit-character-sheet-v1"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-podcast-poster-v2.jpg": {
+      "kind": "ai_photo",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "87db7c2c54a58ccd02e4aec0a197daeaa9684ca7cdfddb0efc3a27ff98f916c7",
+      "reviewed": true,
+      "source": "New AI-assisted reconstructions directed by Chloe Starr after Anthony Altamore’s April 2011 photographs. Original styling, hair and makeup: Emmy Swenson. Cream top credited to 8-Limbs by Erika Ikeler.",
+      "method": "New editorial reconstruction. Archive originals and facial geometry remain private. Rear clothing construction proposed.",
+      "treatment": "anthony-anthony-podcast-poster-v2"
     }
   }
 }
