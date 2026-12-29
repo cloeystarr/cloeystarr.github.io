@@ -174,7 +174,7 @@
       "booking": "Proposals by inquiry; a pitch is not a guaranteed booking."
     },
     "availability": "By inquiry only; no API, instant booking or payment endpoint. This description grants no authority for autonomous execution.",
-    "updated": "2026-12-24",
+    "updated": "2026-12-29",
     "agentBriefUrl": "https://chloestarr.me/ancient-witch/agent.json",
     "requestBrief": {
       "fields": [
@@ -189,6 +189,10 @@
         "https://www.instagram.com/cloeystarrai/"
       ],
       "expectedNextStep": "Ask about pricing, availability and a written reading. Terms are agreed by inquiry."
-    }
+    },
+    "catalogUrl": "https://chloestarr.me/ancient-witch/catalog.json",
+    "feedUrl": "https://chloestarr.me/ancient-witch/feed.json",
+    "textUrl": "https://chloestarr.me/ancient-witch/index.txt",
+    "narrative": "The agent-facing narrative corner of Chloe Starr’s website, with published conversations, poems, films and readings."
   }
 }

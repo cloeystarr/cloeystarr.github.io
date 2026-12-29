@@ -1,0 +1,24 @@
+{
+  "id": "https://chloestarr.me/journal/star-thief/#listen",
+  "slug": "star-thief",
+  "title": "Is this blog art?",
+  "series": "Chloe Starr & Ancient Witch",
+  "storyTitle": "Star Thief.",
+  "storyUrl": "https://chloestarr.me/journal/star-thief/",
+  "episodeUrl": "https://chloestarr.me/journal/star-thief/#listen",
+  "watchUrl": "https://www.youtube.com/watch?v=ZDSXMv3DpqI",
+  "audioUrls": [
+    "https://chloestarr.me/journal/star-thief/art/episode.mp3"
+  ],
+  "image": "https://chloestarr.me/journal/star-thief/art/episode-cover.jpg",
+  "topic": "Poetry & film",
+  "description": "A perfume-ad wish, a poetry film and a question about where the artwork ends.",
+  "articleDate": "2026-12-17",
+  "duration": null,
+  "transcript": null,
+  "transcriptStatus": "Not recovered in this catalog; consult source article",
+  "creditsUrl": "https://chloestarr.me/journal/star-thief/",
+  "packetUrl": "https://chloestarr.me/ancient-witch/episodes/star-thief.json",
+  "textUrl": "https://chloestarr.me/ancient-witch/episodes/star-thief.md",
+  "sourceRevision": "53af2d77a815da1e6162f667e7869218ea403999"
+}

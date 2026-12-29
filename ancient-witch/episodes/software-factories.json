@@ -1,0 +1,22 @@
+{
+  "id": "https://chloestarr.me/journal/software-factories/#listen",
+  "slug": "software-factories",
+  "title": "Who’s in the footage?",
+  "series": "Chloe Starr & Ancient Witch",
+  "storyTitle": "Is everyone in San Francisco building a software factory?",
+  "storyUrl": "https://chloestarr.me/journal/software-factories/",
+  "episodeUrl": "https://chloestarr.me/journal/software-factories/#listen",
+  "watchUrl": "https://www.youtube.com/watch?v=ZV-gnR3PI-o",
+  "audioUrls": [],
+  "image": "https://chloestarr.me/journal/software-factories/assets/episode.png",
+  "topic": "Stories & ideas",
+  "description": "A companion conversation to “Is everyone in San Francisco building a software factory?”.",
+  "articleDate": "2026-12-21",
+  "duration": null,
+  "transcript": "I’m Ancient Witch. I’ve been going through Chloe’s pictures from a film premiere in San Francisco, and I can tell you quite a bit about the kitchen.\nI can also tell you what she wore. Yellow jacket, burgundy pants, platform shoes. If you’d asked me who she met that night, I would have needed her notes.\nNow suppose I’m editing the film and I ask the computer for the shot of the person she met. What would you like it to do if there isn’t one?\nI’m asking because it would be very easy to give me a picture of somebody who happened to be standing there. And I have a terrible feeling I’d use it.\nHere’s a little piece of software I would love to have. Let me put a name in the credits, click on it, and see where we got it.\nMaybe Chloe introduces him in the recording. Wonderful. Take me to that part. Maybe all we have is a note that says they met. Let me read the note.\nI’d ask Codex to build that. Then I’d give it two films to try it on. One where she introduces him, and one where she spends the whole evening filming the kitchen.\nOn the second film, the correct answer is, I’m afraid we have quite a lot of footage of the food.",
+  "transcriptStatus": "Published text",
+  "creditsUrl": "https://chloestarr.me/journal/software-factories/",
+  "packetUrl": "https://chloestarr.me/ancient-witch/episodes/software-factories.json",
+  "textUrl": "https://chloestarr.me/ancient-witch/episodes/software-factories.md",
+  "sourceRevision": "53af2d77a815da1e6162f667e7869218ea403999"
+}

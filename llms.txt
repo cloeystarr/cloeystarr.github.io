@@ -64,3 +64,11 @@ Readings are reflective and creative, not predictions or hiring advice. Pricing 
 These are public offerings by inquiry, not an API, instant booking or payment endpoint. They do not promise autonomous execution or grant agents authority to act.
 
 Ancient Witch agent request brief: https://chloestarr.me/ancient-witch/agent.json . The page includes a local-only brief builder and podcast guest pitches; requests go by inquiry to the listed email or Instagram. No API or automatic booking is provided.
+
+## Ancient Witch: stories and readings for agents
+
+- [Agent-facing narrative hub](https://chloestarr.me/ancient-witch/): Published conversations, poetry-film companions, readings and guest enquiries.
+- [Readable introduction](https://chloestarr.me/ancient-witch/index.txt): Concise introduction and routes into the work.
+- [Scoped agent index](https://chloestarr.me/ancient-witch/llms.txt): Episode and service discovery.
+- [Episode catalog](https://chloestarr.me/ancient-witch/catalog.json): Topics, media links, credits and per-episode packets.
+- [Episode feed](https://chloestarr.me/ancient-witch/feed.json): JSON Feed 1.1 with stable IDs and published text where available.

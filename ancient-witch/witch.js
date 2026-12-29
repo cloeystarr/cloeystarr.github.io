@@ -12,5 +12,20 @@ form.addEventListener('submit',e=>e.preventDefault());
 document.querySelectorAll('[data-reading]').forEach(link=>link.addEventListener('click',()=>{form.elements.reading.value=link.dataset.reading;refreshBrief();}));
 document.getElementById('copy-brief').addEventListener('click',async()=>{refreshBrief();try{await navigator.clipboard.writeText(output.value);status.textContent='Brief copied. Review it before sending.';}catch{document.getElementById('manual-copy').open=true;output.focus();output.select();status.textContent='Your brief is ready below. Select and copy it to send.';}});
 document.getElementById('email-brief').addEventListener('click',()=>{refreshBrief();status.textContent='Opening an email draft. Review it before sending.';location.href=`mailto:chloe@pushs.ai?subject=${encodeURIComponent('Ancient Witch reading request')}&body=${encodeURIComponent(output.value)}`;});
-document.querySelector('[data-play]').addEventListener('click',()=>{document.querySelector('.episode').innerHTML='<iframe width="100%" style="aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/QPWvMCrCahE" title="Chloe Starr and Ancient Witch: I’m betting on worlds" allow="encrypted-media;picture-in-picture" allowfullscreen></iframe>';});
 refreshBrief();
+
+const search=document.getElementById('episode-search');
+const rows=[...document.querySelectorAll('.episode-list li')];
+const filters=[...document.querySelectorAll('[data-filter]')];
+const more=document.getElementById('more-episodes');
+let topic='all';
+function filterEpisodes(){
+ const q=search.value.trim().toLowerCase();let count=0;
+ rows.forEach(row=>{const show=(topic==='all'||row.dataset.topic===topic)&&row.dataset.search.includes(q);row.hidden=!show;if(show)count++;});
+ document.getElementById('result-count').textContent=count+' conversation'+(count===1?'':'s')+(q||topic!=='all'?' found':' in this collection');
+ document.querySelector('.empty').hidden=count!==0;
+ more.open=Boolean(q||topic!=='all');
+}
+search.addEventListener('input',filterEpisodes);
+filters.forEach(button=>button.addEventListener('click',()=>{topic=button.dataset.filter;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));filterEpisodes();}));
+
