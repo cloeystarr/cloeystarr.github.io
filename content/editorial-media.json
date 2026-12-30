@@ -8480,6 +8480,28 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/the-dresden-dolls-and-still-being-a-fan/assets/the-dresden-dolls-and-still-being-a-fan-dresden-record.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. West End Girl, 2025. Great American Music Hall, Oct. 7, 2026. From Chloe Starr’s concert account.",
+      "treatment": "the-dresden-dolls-and-still-being-a-fan-dresden-record-evidence-r1",
+      "sha256": "086e719b7c33b30f06ac4a2d0b5e1612a1f3ab42f59770007660ee1061645e17",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Chloe recognized ‘Pussy Palace’ from Lily Allen’s West End Girl when Amanda Palmer sang it at Great American Music Hall on October 7, 2026.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/the-dresden-dolls-and-still-being-a-fan/assets/the-dresden-dolls-and-still-being-a-fan-dresden-sound.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Chloe Starr, October 2026 retrospective. Editing comparison, no measured durations. The email exchange is a recollection.",
+      "treatment": "the-dresden-dolls-and-still-being-a-fan-dresden-sound-evidence-r1",
+      "sha256": "67b127a1614ac9f6461b43489855fe49fd3122c1122c1a84cb9b3d2eb378b1f7",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "A diagram of the first cut with performance and titles, then the added narration about a college email.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }

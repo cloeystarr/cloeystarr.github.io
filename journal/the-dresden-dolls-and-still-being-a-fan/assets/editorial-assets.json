@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/the-dresden-dolls-and-still-being-a-fan/",
+  "title": "The Dresden Dolls and the girl behind the camera",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "the-dresden-dolls-and-still-being-a-fan-dresden-record",
+      "url": "https://chloestarr.me/journal/the-dresden-dolls-and-still-being-a-fan/assets/the-dresden-dolls-and-still-being-a-fan-dresden-record.png",
+      "sha256": "086e719b7c33b30f06ac4a2d0b5e1612a1f3ab42f59770007660ee1061645e17",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Chloe recognized ‘Pussy Palace’ from Lily Allen’s West End Girl when Amanda Palmer sang it at Great American Music Hall on October 7, 2026.",
+      "credit": "Original diagram by Chloe Starr editorial studio. West End Girl, 2025. Great American Music Hall, Oct. 7, 2026. From Chloe Starr’s concert account.",
+      "alt": "Chloe recognized ‘Pussy Palace’ from Lily Allen’s West End Girl when Amanda Palmer sang it at Great American Music Hall on October 7, 2026.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included. Article-context use only; no standalone artist, song or allegations promotion.",
+      "platforms": [
+        "website"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-dresden-dolls-and-still-being-a-fan/"
+    },
+    {
+      "id": "the-dresden-dolls-and-still-being-a-fan-dresden-sound",
+      "url": "https://chloestarr.me/journal/the-dresden-dolls-and-still-being-a-fan/assets/the-dresden-dolls-and-still-being-a-fan-dresden-sound.png",
+      "sha256": "67b127a1614ac9f6461b43489855fe49fd3122c1122c1a84cb9b3d2eb378b1f7",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "A diagram of the first cut with performance and titles, then the added narration about a college email.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Chloe Starr, October 2026 retrospective. Editing comparison, no measured durations. The email exchange is a recollection.",
+      "alt": "A diagram of the first cut with performance and titles, then the added narration about a college email.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included. Article-context use only; no standalone artist, song or allegations promotion.",
+      "platforms": [
+        "website"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-dresden-dolls-and-still-being-a-fan/"
+    }
+  ]
+}
