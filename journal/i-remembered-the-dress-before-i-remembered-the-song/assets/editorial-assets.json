@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
+  "title": "I remembered the dress before I remembered the song",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "dreamers-one-second",
+      "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/dreamers-one-second.png",
+      "sha256": "b9ea1b5f6da0aa08dc4619d6ee429e96e60bd12cd4a5d696e333cc95a151bbb4",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Diagram Chloe Starr editorial studio; original video directed by Adam Hootnick for Resonance Interactive. No footage reproduced.",
+      "alt": "A schematic crowd marks Chloe’s identified appearance around 0:30–0:31 of the Dreamers preview. The dots do not reproduce actual crowd positions or audience size.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
+      "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
+    },
+    {
+      "id": "archive-name-search",
+      "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/archive-name-search.png",
+      "sha256": "1176f87f7f4799dc0df9eeabd01334d43a4c636974423aca614410a7d76e79b7",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Diagram Chloe Starr editorial studio, from the source-linked UNT archive account; no archive scan or film still reproduced.",
+      "alt": "An actual example of a short KXAS log label, Carter Parents, shows why searching for a person’s name may miss a clip. UNT says footage was supplied to What Carter Lost, not that this particular segment made the cut.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
+      "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
+    }
+  ],
+  "source_scope": "Original interview/preview remains publisher-hosted. No media download, new film, music, reference input or likeness. Existing cover concepts/portraits stay only in article discussion; not standalone assets."
+}

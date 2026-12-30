@@ -8220,6 +8220,46 @@
       "width": 1080,
       "height": 1350,
       "reviewed": true
+    },
+    "/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/dreamers-one-second.png": {
+      "kind": "diagram",
+      "source": "Diagram Chloe Starr editorial studio; original video directed by Adam Hootnick for Resonance Interactive. No footage reproduced.",
+      "treatment": "dreamers-one-second-research-r1",
+      "sha256": "b9ea1b5f6da0aa08dc4619d6ee429e96e60bd12cd4a5d696e333cc95a151bbb4",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked schematic; no archival image, cover, video or audio used."
+    },
+    "/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/archive-name-search.png": {
+      "kind": "diagram",
+      "source": "Diagram Chloe Starr editorial studio, from the source-linked UNT archive account; no archive scan or film still reproduced.",
+      "treatment": "archive-name-search-research-r1",
+      "sha256": "1176f87f7f4799dc0df9eeabd01334d43a4c636974423aca614410a7d76e79b7",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked schematic; no archival image, cover, video or audio used."
+    },
+    "/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-listening-cues.png": {
+      "kind": "diagram",
+      "source": "Original listening map by Chloe Starr editorial studio; cues from the existing source reading of The Con Cast’s interview.",
+      "treatment": "jennifer-listening-cues-research-r1",
+      "sha256": "117ae3244975ec50c85d259df2dd44d06849ae036152838d76a09e0b099e4ba9",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked schematic; no archival image, cover, video or audio used."
+    },
+    "/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-two-readers.png": {
+      "kind": "diagram",
+      "source": "Original comparison by Chloe Starr editorial studio. N. and Thax’s individual Goodreads responses are linked in the article; no book artwork reproduced.",
+      "treatment": "jennifer-two-readers-research-r1",
+      "sha256": "19cedc7ac99711820931144751dcf1af81547f039c0880b4beff458fe502e106",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked schematic; no archival image, cover, video or audio used."
     }
   }
 }

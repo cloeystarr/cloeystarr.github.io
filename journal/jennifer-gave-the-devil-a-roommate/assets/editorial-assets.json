@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/",
+  "title": "Jennifer gave the devil a roommate",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "jennifer-listening-cues",
+      "url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-listening-cues.png",
+      "sha256": "117ae3244975ec50c85d259df2dd44d06849ae036152838d76a09e0b099e4ba9",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original listening map by Chloe Starr editorial studio; cues from the existing source reading of The Con Cast’s interview.",
+      "alt": "Two approximate cues in The Con Cast’s Jennifer Rehnay interview: around 0:25 for her introduction and around 3:30 for the first-child comparison. The listening questions are Chloe’s, not verbatim interview questions.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/",
+      "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
+    },
+    {
+      "id": "jennifer-two-readers",
+      "url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-two-readers.png",
+      "sha256": "19cedc7ac99711820931144751dcf1af81547f039c0880b4beff458fe502e106",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original comparison by Chloe Starr editorial studio. N. and Thax’s individual Goodreads responses are linked in the article; no book artwork reproduced.",
+      "alt": "Two individual Goodreads responses to The Last Seraph: N. singled out its conversations and emotional change; Thax liked the writing and character development but had trouble staying interested in a small cast. These are paraphrases, not consensus or Chloe’s full-book review.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/",
+      "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
+    }
+  ],
+  "source_scope": "Original interview/preview remains publisher-hosted. No media download, new film, music, reference input or likeness. Existing cover concepts/portraits stay only in article discussion; not standalone assets."
+}
