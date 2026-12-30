@@ -7,3 +7,12 @@
  .portals .story-card img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center}
  .portals .story-card[data-cover="portrait"] img{aspect-ratio:4/5;object-fit:cover;object-position:var(--cover-position,50% 0%)}
 }
+
+/* Image-led archive cards keep their copy together beside a full graphic. */
+.portals .archive-stories .story-card.editorial-cover>a{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:24px;align-items:center}
+.portals .archive-stories .story-card.editorial-cover>a>img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;margin:0}
+.portals .archive-stories .story-card.editorial-cover .story-card-copy{min-width:0;align-self:center}
+.portals .archive-stories .story-card.editorial-cover .story-card-copy .eyebrow{margin:0 0 .65rem}
+.portals .archive-stories .story-card.editorial-cover .story-card-copy h2{margin:0 0 .5rem}
+.portals .archive-stories .story-card.editorial-cover .story-card-copy>p:last-child{margin:0}
+@media(max-width:760px){.portals .archive-stories .story-card.editorial-cover>a{grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}}
