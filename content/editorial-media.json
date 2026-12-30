@@ -8260,6 +8260,26 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original source-linked schematic; no archival image, cover, video or audio used."
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/pushs-after-the-booth.png": {
+      "kind": "diagram",
+      "source": "Original schematic by Chloe Starr editorial studio. K-SYNC’s dated event offer and Chloe’s proposed follow-up scenario; no customer or scan data used.",
+      "treatment": "pushs-after-the-booth-founding-r2",
+      "sha256": "14d26d2c8e4ee56146b95e223895f0b3d7e4c853872218f33d4612380b74d049",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked schematic of a proposed follow-up. No customer, scan, health, order, price or stock data used."
+    },
+    "/journal/starting-pushs-over-the-holidays/assets/pushs-twelve-for-what.png": {
+      "kind": "diagram",
+      "source": "Original decision map by Chloe Starr editorial studio, from the authorized December 2026 founding brief. Hypothetical example; no order, customer or feature claim.",
+      "treatment": "pushs-twelve-for-what-founding-r2",
+      "sha256": "b4eda4f47c58c547ffa298c6a90d3a67e411369648f339594a17f0a267f78dfc",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked schematic of a proposed follow-up. No customer, scan, health, order, price or stock data used."
     }
   }
 }

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/starting-pushs-over-the-holidays/",
+  "title": "The booth closes at four. What happens on Monday?",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "pushs-after-the-booth",
+      "url": "https://chloestarr.me/journal/starting-pushs-over-the-holidays/assets/pushs-after-the-booth.png",
+      "sha256": "14d26d2c8e4ee56146b95e223895f0b3d7e4c853872218f33d4612380b74d049",
+      "width": 1080,
+      "height": 1350,
+      "angle": "A pop-up follow-up needs context before a quantity becomes an owner decision.",
+      "role": "original-evidence-graphic",
+      "credit": "Original schematic by Chloe Starr editorial studio. K-SYNC’s dated event offer and Chloe’s proposed follow-up scenario; no customer or scan data used.",
+      "alt": "K-SYNC’s December 5, 2026 offer included a sample and a printed routine, with the booth scheduled to close at 4 PM. A Monday request for twelve is Chloe’s hypothetical example, not an actual order.",
+      "rights": "Original explanatory schematic; no video, audio, archival frame, portrait or cover artwork used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/starting-pushs-over-the-holidays/",
+      "release_scope": "Existing77website correction and matching native article. Separate social copy/send unapproved."
+    },
+    {
+      "id": "pushs-twelve-for-what",
+      "url": "https://chloestarr.me/journal/starting-pushs-over-the-holidays/assets/pushs-twelve-for-what.png",
+      "sha256": "b4eda4f47c58c547ffa298c6a90d3a67e411369648f339594a17f0a267f78dfc",
+      "width": 1080,
+      "height": 1350,
+      "angle": "The same twelve units raise different owner questions for gifts or retail.",
+      "role": "original-evidence-graphic",
+      "credit": "Original decision map by Chloe Starr editorial studio, from the authorized December 2026 founding brief. Hypothetical example; no order, customer or feature claim.",
+      "alt": "In Chloe’s hypothetical example, twelve gifts may call for a delivery date, while twelve units for a shop raise wholesale terms and minimum quantities. These remain the owner’s decisions, not demonstrated automated actions.",
+      "rights": "Original explanatory schematic; no video, audio, archival frame, portrait or cover artwork used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/starting-pushs-over-the-holidays/",
+      "release_scope": "Existing77website correction and matching native article. Separate social copy/send unapproved."
+    }
+  ],
+  "interaction": {
+    "path": "/journal/starting-pushs-over-the-holidays/assets/order-example.js",
+    "purpose": "Local proposed-question illustration, gift versus shop. No customer data, network request or actual product operation."
+  }
+}

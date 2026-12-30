@@ -1,0 +1,2 @@
+// Local editorial example only; no account, customer, request, order or telemetry.
+(()=>{const buttons=[...document.querySelectorAll('[data-intent]')],answer=document.querySelector('[data-intent-answer]');const questions={gift:'Could you deliver twelve by the date they need?',shop:'Would you sell wholesale in a quantity that small?'};for(const button of buttons)button.addEventListener('click',()=>{for(const b of buttons)b.setAttribute('aria-pressed',String(b===button));answer.textContent=questions[button.dataset.intent]})})();
