@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/",
+  "title": "We were already planning the next shoot",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "hat",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-hat-editorial-v1.png",
+      "sha256": "8657eb5669c2e5e955520ccae93015ec1c616c2979606e3493d535e0455efbc2",
+      "width": 1122,
+      "height": 1402,
+      "role": "article-and-distribution",
+      "credit": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "alt": "Lace, vest, flared jeans and hat. New study directed by Chloe Starr; source photography Tianna Paniagua.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "leopard",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-leopard-front-v1.png",
+      "sha256": "892d9ce41874ca99e20b536402855a6f986903ccd02764e6d6d5dbc5633719e1",
+      "width": 1024,
+      "height": 1536,
+      "role": "article-and-distribution",
+      "credit": "Tianna Paniagua",
+      "alt": "Leopard shirt and denim. New study directed by Chloe Starr; source photography Tianna Paniagua.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "blue",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-covered-blue-front-v1.png",
+      "sha256": "f66f38330165fe97ebfe70023350f69e0d0fe2d9922130c65d983d33872b8843",
+      "width": 1052,
+      "height": 1495,
+      "role": "article-and-distribution",
+      "credit": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "alt": "Covered pale-blue look. New study directed by Chloe Starr; source photography Tianna Paniagua.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "sheet0",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-blue-character-sheet-v1.jpg",
+      "sha256": "496990ff1f419c558585fc5f0454749be153957698490bc4acd3a4f49e0f8059",
+      "width": 3360,
+      "height": 1680,
+      "role": "article-and-distribution",
+      "credit": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "alt": "Blue. Character studies directed by Chloe Starr; source photography Tianna Paniagua.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "sheet1",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-lace-character-sheet-v1.jpg",
+      "sha256": "925d3582b608255ec5d594f4e92a2f879047a72885a5a2baacfa5851595970a9",
+      "width": 3360,
+      "height": 1680,
+      "role": "article-and-distribution",
+      "credit": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "alt": "Lace. Character studies directed by Chloe Starr; source photography Tianna Paniagua.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "sheet2",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-leopard-character-sheet-v1.jpg",
+      "sha256": "67c338192c055eabf02dfe7345e4681acae7355add4d4905c755684d49112b52",
+      "width": 3360,
+      "height": 1680,
+      "role": "article-and-distribution",
+      "credit": "Tianna Paniagua photographic source; Chloe Starr subject and present-day direction. Exact reviewed new image.",
+      "alt": "Leopard. Character studies directed by Chloe Starr; source photography Tianna Paniagua.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "og",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-og.png",
+      "sha256": "3060b7e1bb4204208c762214a956e31d88e5d4a4f62b82fae138c513ad3e9398",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Tianna Paniagua",
+      "alt": "We were already planning the next shoot",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    }
+  ]
+}

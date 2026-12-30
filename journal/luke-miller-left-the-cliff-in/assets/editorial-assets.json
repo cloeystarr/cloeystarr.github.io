@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/",
+  "title": "Room for a man made of sand",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "chocolate",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/miller-chocolate-editorial-v3.png",
+      "sha256": "8bf14622a091d3aae3b7212ed6e602429eb19b47f287087467c49424a2830ed2",
+      "width": 1024,
+      "height": 1536,
+      "role": "article-and-distribution",
+      "credit": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "alt": "Chocolate covered character study. Chloe Starr’s direction; source photography Luke Miller.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "grey",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/miller-grey-editorial-v3.png",
+      "sha256": "f54a6953421b523beb36f04696ba89b07de81493024ea088a26fbf338afa7ee0",
+      "width": 1536,
+      "height": 1024,
+      "role": "article-and-distribution",
+      "credit": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "alt": "Grey covered character study. Chloe Starr’s direction; source photography Luke Miller.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "blue",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/miller-pale-blue-editorial-v3.png",
+      "sha256": "1f9e1af4a3559863fbea5d57aedf04880740a99afa60b9ac96e6b862febcd764",
+      "width": 1536,
+      "height": 1024,
+      "role": "article-and-distribution",
+      "credit": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "alt": "Pale blue covered character study. Chloe Starr’s direction; source photography Luke Miller.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "sheet0",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/miller-chocolate-character-sheet-v1.jpg",
+      "sha256": "e935c8f39c2d43bfa3ccb64708b7857c53155d113d4bb2c6f1d863e1dafbc8e1",
+      "width": 3400,
+      "height": 1860,
+      "role": "article-and-distribution",
+      "credit": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "alt": "Chocolate. Character studies directed by Chloe Starr; source photography Luke Miller.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "sheet1",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/miller-grey-character-sheet-v1.jpg",
+      "sha256": "41b119eaa679883b589ff3fd4c25c9b6d5cac1f9bc489da506526cc92bb8c5e6",
+      "width": 3400,
+      "height": 1860,
+      "role": "article-and-distribution",
+      "credit": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "alt": "Grey. Character studies directed by Chloe Starr; source photography Luke Miller.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "sheet2",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/miller-pale-blue-character-sheet-v1.jpg",
+      "sha256": "6d94311d86a7e8035f9e7c9cf02f7201e79e300c5b0d7bf07a14b5782249fc0d",
+      "width": 3400,
+      "height": 1860,
+      "role": "article-and-distribution",
+      "credit": "Luke Miller photographic source, BabyCakes Panther Beach 2018; Chloe Starr model and new wardrobe direction.",
+      "alt": "Pale blue. Character studies directed by Chloe Starr; source photography Luke Miller.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "og",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/luke-og.png",
+      "sha256": "2370068e3e74baba4da749a503162e7e1ed6f28db18873e2e71f19baded5c0a4",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Luke Miller",
+      "alt": "Room for a man made of sand",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    }
+  ]
+}

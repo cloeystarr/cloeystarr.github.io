@@ -7671,6 +7671,46 @@
       "source": "Article-specific OG layout using the exact credited article artwork",
       "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
       "treatment": "original-layout-og"
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/luke-og.png": {
+      "kind": "interface",
+      "width": 1200,
+      "height": 630,
+      "sha256": "2370068e3e74baba4da749a503162e7e1ed6f28db18873e2e71f19baded5c0a4",
+      "source": "Luke Miller",
+      "treatment": "luke-revision-og",
+      "reviewed": true,
+      "method": "Exact existing author-accepted character view or original article-specific layout; actual image inspected at native and phone size. No source photograph was used as a new generator input."
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-leopard-front-v1.png": {
+      "kind": "ai_photo",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "892d9ce41874ca99e20b536402855a6f986903ccd02764e6d6d5dbc5633719e1",
+      "source": "Tianna Paniagua",
+      "treatment": "tianna-revision-leopard",
+      "reviewed": true,
+      "method": "Exact existing author-accepted character view or original article-specific layout; actual image inspected at native and phone size. No source photograph was used as a new generator input."
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/tianna-og.png": {
+      "kind": "interface",
+      "width": 1200,
+      "height": 630,
+      "sha256": "3060b7e1bb4204208c762214a956e31d88e5d4a4f62b82fae138c513ad3e9398",
+      "source": "Tianna Paniagua",
+      "treatment": "tianna-revision-og",
+      "reviewed": true,
+      "method": "Exact existing author-accepted character view or original article-specific layout; actual image inspected at native and phone size. No source photograph was used as a new generator input."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-og.png": {
+      "kind": "interface",
+      "width": 1200,
+      "height": 630,
+      "sha256": "b855cf015bfbda565256ba8787ea3245fdebfd8d4173b03589df81438a8ea146",
+      "source": "Morgan Chidsey",
+      "treatment": "morgan-revision-og",
+      "reviewed": true,
+      "method": "Exact existing author-accepted character view or original article-specific layout; actual image inspected at native and phone size. No source photograph was used as a new generator input."
     }
   }
 }

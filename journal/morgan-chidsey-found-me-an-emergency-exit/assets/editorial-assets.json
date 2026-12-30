@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/",
+  "title": "The lovers are the reference",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "sheet0",
+      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-olive-character-sheet-v1.jpg",
+      "sha256": "93a2b0770d03169123ae53f7733332b7fa54f40e949f4ea8cb3a1614c9b3a003",
+      "width": 2400,
+      "height": 3140,
+      "role": "article-and-distribution",
+      "credit": "Chloe Starr character studies based on Morgan Chidsey originals",
+      "alt": "Olive. Character studies directed by Chloe Starr; source photography Morgan Chidsey.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
+    },
+    {
+      "id": "sheet1",
+      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-black-cap-character-sheet-v1.jpg",
+      "sha256": "306f8ca1f3e067b258e978c513e52e2d29bf933b14354436c582124447d4460e",
+      "width": 2400,
+      "height": 3140,
+      "role": "article-and-distribution",
+      "credit": "Chloe Starr character studies based on Morgan Chidsey originals",
+      "alt": "Black cap. Character studies directed by Chloe Starr; source photography Morgan Chidsey.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
+    },
+    {
+      "id": "og",
+      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-og.png",
+      "sha256": "b855cf015bfbda565256ba8787ea3245fdebfd8d4173b03589df81438a8ea146",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Morgan Chidsey",
+      "alt": "The lovers are the reference",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
+    }
+  ]
+}
