@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/a-private-era/",
+  "title": "I don’t want a summary of X",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "workflow",
+      "url": "https://chloestarr.me/journal/a-private-era/assets/workflow.png",
+      "sha256": "993bddcdf9abef2eb2f8c043c76742cf98c306560a659b28321db789cb431008",
+      "width": 1020,
+      "height": 1275,
+      "role": "original-evidence-graphic",
+      "credit": "Original diagram by Chloe Starr editorial studio. Distinguishes Chloe’s assigned job, one verified December28 scheduled post and desired high-signal interruption. No autonomous monitoring or measured studio-time benefit claimed.",
+      "alt": "Chloe’s assigned job: let agents handle feeds while she makes films. One verified step: an approved LinkedIn post sent on a timer December 28. Desired alert: connect a returning reader’s earlier conversation. No measured time saved.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-private-era/"
+    },
+    {
+      "id": "reactions",
+      "url": "https://chloestarr.me/journal/a-private-era/assets/reactions.png",
+      "sha256": "b41b95e922b274a1033542c59f27aab93688457ccd4e2afcc47627bb2da6ca03",
+      "width": 1020,
+      "height": 1275,
+      "role": "original-evidence-graphic",
+      "credit": "Instagram owner analytics through vidIQ, retrievedDecember27,2026: 36shares9likes4saves0comments duringNov3,00:00UTC toDec27,00:00UTC. Counts are actions, not unique people, and not a full CaliforniaDec26 day.",
+      "alt": "Instagram owner analytics:36 shares, 9 likes, 4 saves, 0 comments, November 3 to December 27, 00:00 UTC. Action totals, not unique people or a full California December 26.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-private-era/"
+    },
+    {
+      "id": "return",
+      "url": "https://chloestarr.me/journal/a-private-era/assets/return.png",
+      "sha256": "015d2715f33a83f582cb4a3d6eb4839f8f9156c6f0a02decc03aefdbc07a74e9",
+      "width": 1020,
+      "height": 1275,
+      "role": "original-evidence-graphic",
+      "credit": "Ian Finlay public X exchanges December16and18,2026, paraphrased. Same account asked about a comic video and an old music-video recovery. No tracking beyond those public exchanges.",
+      "alt": "The same public X reader, Ian Finlay, asked about making a comic video December 16 and finding an old music video December 18, 2026. Paraphrased questions.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-private-era/"
+    },
+    {
+      "id": "private-era-og",
+      "url": "https://chloestarr.me/journal/a-private-era/assets/private-era-og.png",
+      "sha256": "3a264724bd64aa2fbd247e16faf4a5e988d6cf6a2e440266ac15443b37d9ebae",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original diagram preview by Chloe Starr editorial studio. Ian Finlay’s December16/18 public X questions paraphrased, one returning reader, two projects.",
+      "alt": "I don’t want a summary of X. One reader,two projects: Ian’s December 16 comic-video and December 18 old-video questions, paraphrased.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-private-era/"
+    }
+  ]
+}
