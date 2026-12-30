@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/",
+  "title": "Leave the edges on",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "plate-edge",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/plate-edge.png",
+      "sha256": "fd81bc67f2d62838f29165ca20aada79628d7f34b3b1151312bf94c8abf50f5a",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original hypothetical framing diagram by Chloe Starr editorial studio. The crop illustrates a visual choice, not the shape, coating or exact boundary of Kyle’s physical plate. Original2016photographs and current reconstructed studies remain distinct.",
+      "alt": "A schematic portrait surrounded by an irregular-looking edge. An inset dashed frame illustrates a hypothetical tighter crop that leaves some of the surrounding marks out. This is not Kyle’s plate or an actual portrait.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/"
+    },
+    {
+      "id": "flash-record",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/flash-record.png",
+      "sha256": "b44ebbd147f89933ec6ec0a82aa262526795fe0b0dc25e78bbbba5d40168c501",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Kyle Quimiro, TeressaS dry-lake portrait caption uploadedMay27,2008, ModelMayhem6911003. Camera/flash/exposure values transcribed; light position is unknown. No reconstruction of his setup.",
+      "alt": "The published caption supplies Canon5D,580EXIIinTTL,f/22,1/100secondandISO100. A dotted arc marks that the source gives no flash position. Illustration, not an observed lighting setup.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/"
+    },
+    {
+      "id": "kyle-process-og",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/kyle-process-og.png",
+      "sha256": "e5c14c5b37c39e9565a71f8a35b6f5db1d716187923a7961e1624b73282cff58",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original source-linked article preview by Chloe Starr editorial studio. Frame diagram only, not a reproduction of a photographic plate.",
+      "alt": "Leave the edges on. Kyle Quimiro’s portrait work, revisited. A solid frame and hypothetical inset crop show the article’s framing question.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/"
+    },
+    {
+      "id": "tintype-front-v4.jpg",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/tintype-front-v4.jpg",
+      "sha256": "2c79910ecbc1e32d9429ab1e1320fd43dc98633999972d71a33e49757f871654",
+      "role": "existing-approved-revision4-study",
+      "angle": "Metallic portrait and surface",
+      "editorial_status": "Existing approved public revision 4, unchanged",
+      "credit": "Source photographic direction: Kyle Quimiro. Present portrait direction: Chloe Starr.",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/",
+      "crop": "Full frame, no facial crop",
+      "platforms": [
+        "website",
+        "existing approved syndication"
+      ],
+      "permission": "No new standalone post, generator input or likeness approval inferred."
+    },
+    {
+      "id": "window-front-v4.jpg",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/window-front-v4.jpg",
+      "sha256": "41c7682d14f744005ef05ff310d1e2f76be092c93a0647025ac31f7881b21a01",
+      "role": "existing-approved-revision4-study",
+      "angle": "Window-light comparison",
+      "editorial_status": "Existing approved public revision 4, unchanged",
+      "credit": "Source photographic direction: Kyle Quimiro. Present portrait direction: Chloe Starr.",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/",
+      "crop": "Full frame, no facial crop",
+      "platforms": [
+        "website",
+        "existing approved syndication"
+      ],
+      "permission": "No new standalone post, generator input or likeness approval inferred."
+    },
+    {
+      "id": "beauty-character-sheet-v4.jpg",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/beauty-character-sheet-v4.jpg",
+      "sha256": "a96cd8db05e2625278ad7884fb961bbe6d5fbcd5b6f5e493134b57343a22037d",
+      "role": "existing-approved-revision4-study",
+      "angle": "Beauty look and angles",
+      "editorial_status": "Existing approved public revision 4, unchanged",
+      "credit": "Source photographic direction: Kyle Quimiro. Present portrait direction: Chloe Starr.",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/",
+      "crop": "Full frame, no facial crop",
+      "platforms": [
+        "website",
+        "existing approved syndication"
+      ],
+      "permission": "No new standalone post, generator input or likeness approval inferred."
+    },
+    {
+      "id": "tintype-character-sheet-v4.jpg",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/tintype-character-sheet-v4.jpg",
+      "sha256": "3e9c620212dcd858da31345f48be0729525227647ca44e697d3dfdb176ed243b",
+      "role": "existing-approved-revision4-study",
+      "angle": "Metallic look and angles",
+      "editorial_status": "Existing approved public revision 4, unchanged",
+      "credit": "Source photographic direction: Kyle Quimiro. Present portrait direction: Chloe Starr.",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/",
+      "crop": "Full frame, no facial crop",
+      "platforms": [
+        "website",
+        "existing approved syndication"
+      ],
+      "permission": "No new standalone post, generator input or likeness approval inferred."
+    },
+    {
+      "id": "window-character-sheet-v4.jpg",
+      "url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/window-character-sheet-v4.jpg",
+      "sha256": "0e077ac3611a0a6e604666d5221445bb57c9a332c4ab59d9c59b2f16a6e112cb",
+      "role": "existing-approved-revision4-study",
+      "angle": "Window look and angles",
+      "editorial_status": "Existing approved public revision 4, unchanged",
+      "credit": "Source photographic direction: Kyle Quimiro. Present portrait direction: Chloe Starr.",
+      "article_url": "https://chloestarr.me/journal/kyle-quimiro-put-a-tintype-in-my-inbox/",
+      "crop": "Full frame, no facial crop",
+      "platforms": [
+        "website",
+        "existing approved syndication"
+      ],
+      "permission": "No new standalone post, generator input or likeness approval inferred."
+    }
+  ]
+}

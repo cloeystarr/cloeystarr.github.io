@@ -8071,6 +8071,36 @@
       "height": 945,
       "reviewed": true,
       "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/plate-edge.png": {
+      "kind": "diagram",
+      "source": "Original hypothetical framing diagram by Chloe Starr editorial studio. The crop illustrates a visual choice, not the shape, coating or exact boundary of Kyle’s physical plate. Original2016photographs and current reconstructed studies remain distinct.",
+      "treatment": "kyle-process-plate-edge-20261230",
+      "sha256": "fd81bc67f2d62838f29165ca20aada79628d7f34b3b1151312bf94c8abf50f5a",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory vector graphic. No new portrait, generation, reference-input or likeness approval."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/flash-record.png": {
+      "kind": "diagram",
+      "source": "Kyle Quimiro, TeressaS dry-lake portrait caption uploadedMay27,2008, ModelMayhem6911003. Camera/flash/exposure values transcribed; light position is unknown. No reconstruction of his setup.",
+      "treatment": "kyle-process-flash-record-20261230",
+      "sha256": "b44ebbd147f89933ec6ec0a82aa262526795fe0b0dc25e78bbbba5d40168c501",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory vector graphic. No new portrait, generation, reference-input or likeness approval."
+    },
+    "/journal/kyle-quimiro-put-a-tintype-in-my-inbox/assets/kyle-process-og.png": {
+      "kind": "interface",
+      "source": "Original source-linked article preview by Chloe Starr editorial studio. Frame diagram only, not a reproduction of a photographic plate.",
+      "treatment": "kyle-process-kyle-process-og-20261230",
+      "sha256": "e5c14c5b37c39e9565a71f8a35b6f5db1d716187923a7961e1624b73282cff58",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original explanatory vector graphic. No new portrait, generation, reference-input or likeness approval."
     }
   }
 }
