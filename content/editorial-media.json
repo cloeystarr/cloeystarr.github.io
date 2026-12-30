@@ -8280,6 +8280,46 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original source-linked schematic of a proposed follow-up. No customer, scan, health, order, price or stock data used."
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/mark-mentor-and-subject.png": {
+      "kind": "diagram",
+      "source": "Original relationship map by Chloe Starr editorial studio, from Sandstorm’s biography and The Tonearm’s portrait credit.",
+      "treatment": "mark-mentor-and-subject-mentor-and-process-r1",
+      "sha256": "737cfd461cbc1a2429a9bf2e0fca657c8c5c292b3c7e76db39d2d7bc4674bd29",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/mark-sandstorm-before-the-music-starts/assets/mark-what-to-keep.png": {
+      "kind": "diagram",
+      "source": "Original comparison by Chloe Starr editorial studio. Robert Margouleff’s published account meets Chloe’s documented portrait request; no record audio or photograph is reproduced.",
+      "treatment": "mark-what-to-keep-mentor-and-process-r1",
+      "sha256": "2e8757aabdcf1a6fe1fdc54a7e55c887aaf1138a15f5be77bbc934aec5e5e380",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/monika-makes-room-for-the-noise/assets/monika-two-encounters.png": {
+      "kind": "diagram",
+      "source": "Original process map by Chloe Starr editorial studio, after Monika Benkovic’s September 2024 interview in Visual Art Journal.",
+      "treatment": "monika-two-encounters-mentor-and-process-r1",
+      "sha256": "73e816558aa12af4e6c3e2d131a2af101b5ea0a054653d644126bfbd11cad84c",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/monika-makes-room-for-the-noise/assets/monika-choose-or-shuffle.png": {
+      "kind": "diagram",
+      "source": "Original count diagram by Chloe Starr editorial studio, after Monika Benkovic’s Punk Rock Yoga project description.",
+      "treatment": "monika-choose-or-shuffle-mentor-and-process-r1",
+      "sha256": "cc535fd8030e3772d1ea0f8fae05361b0996c93d85572ae080e82bc5af54c1e7",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }

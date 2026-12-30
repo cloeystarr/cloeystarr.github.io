@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/",
+  "title": "Why Monika Benkovic waits to finish the roll",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "monika-two-encounters",
+      "url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/assets/monika-two-encounters.png",
+      "sha256": "73e816558aa12af4e6c3e2d131a2af101b5ea0a054653d644126bfbd11cad84c",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Monika Benkovic describes experiencing a photographed encounter a second time on seeing the developed film. The interval is not measured; the diagram paraphrases her process, not a prescribed photographic sequence.",
+      "credit": "Original process map by Chloe Starr editorial studio, after Monika Benkovic’s September 2024 interview in Visual Art Journal.",
+      "alt": "Monika Benkovic describes experiencing a photographed encounter a second time on seeing the developed film. The interval is not measured; the diagram paraphrases her process, not a prescribed photographic sequence.",
+      "rights": "Original explanatory schematic; no video, audio, archival frame, portrait or cover artwork used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/",
+      "release_scope": "Existing77website correction and matching native article only; separate social send unapproved."
+    },
+    {
+      "id": "monika-choose-or-shuffle",
+      "url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/assets/monika-choose-or-shuffle.png",
+      "sha256": "cc535fd8030e3772d1ea0f8fae05361b0996c93d85572ae080e82bc5af54c1e7",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Monika Benkovic’s Punk Rock Yoga project describes forty postures and four breathing practices. Users can choose or shuffle and practice with punk or silence. The marks count practices, not exercise instructions or a prescribed sequence.",
+      "credit": "Original count diagram by Chloe Starr editorial studio, after Monika Benkovic’s Punk Rock Yoga project description.",
+      "alt": "Monika Benkovic’s Punk Rock Yoga project describes forty postures and four breathing practices. Users can choose or shuffle and practice with punk or silence. The marks count practices, not exercise instructions or a prescribed sequence.",
+      "rights": "Original explanatory schematic; no video, audio, archival frame, portrait or cover artwork used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/",
+      "release_scope": "Existing77website correction and matching native article only; separate social send unapproved."
+    }
+  ],
+  "source_scope": "Existing credited photographs and accepted studies remain in article discussion only. No new portrait/reference approval, standalone source-photograph reuse, music, film, medical outcome or booking claim."
+}

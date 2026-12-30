@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/",
+  "title": "Who took the producer’s picture?",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "mark-mentor-and-subject",
+      "url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/assets/mark-mentor-and-subject.png",
+      "sha256": "737cfd461cbc1a2429a9bf2e0fca657c8c5c292b3c7e76db39d2d7bc4674bd29",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Mark Sandstorm dates his music production mentorship with Robert Margouleff to 2001. The Tonearm’s June 30, 2026 interview credits a portrait of Margouleff to Sandstorm; the photograph’s capture date is unverified.",
+      "credit": "Original relationship map by Chloe Starr editorial studio, from Sandstorm’s biography and The Tonearm’s portrait credit.",
+      "alt": "Mark Sandstorm dates his music production mentorship with Robert Margouleff to 2001. The Tonearm’s June 30, 2026 interview credits a portrait of Margouleff to Sandstorm; the photograph’s capture date is unverified.",
+      "rights": "Original explanatory schematic; no video, audio, archival frame, portrait or cover artwork used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/",
+      "release_scope": "Existing77website correction and matching native article only; separate social send unapproved."
+    },
+    {
+      "id": "mark-what-to-keep",
+      "url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/assets/mark-what-to-keep.png",
+      "sha256": "2e8757aabdcf1a6fe1fdc54a7e55c887aaf1138a15f5be77bbc934aec5e5e380",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Chloe’s comparison places Margouleff’s account of emphasizing DEVO’s rhythm and blues while keeping the band’s identity beside her own portrait-restyling request. This is an editorial comparison, not a shared method or claimed influence on Mark.",
+      "credit": "Original comparison by Chloe Starr editorial studio. Robert Margouleff’s published account meets Chloe’s documented portrait request; no record audio or photograph is reproduced.",
+      "alt": "Chloe’s comparison places Margouleff’s account of emphasizing DEVO’s rhythm and blues while keeping the band’s identity beside her own portrait-restyling request. This is an editorial comparison, not a shared method or claimed influence on Mark.",
+      "rights": "Original explanatory schematic; no video, audio, archival frame, portrait or cover artwork used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/",
+      "release_scope": "Existing77website correction and matching native article only; separate social send unapproved."
+    }
+  ],
+  "source_scope": "Existing credited photographs and accepted studies remain in article discussion only. No new portrait/reference approval, standalone source-photograph reuse, music, film, medical outcome or booking claim."
+}
