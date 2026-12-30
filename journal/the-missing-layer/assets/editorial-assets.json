@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/the-missing-layer/",
+  "title": "My poem is finished. Who needs to know?",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "keep-the-break",
+      "url": "https://chloestarr.me/journal/the-missing-layer/assets/keep-the-break.png",
+      "sha256": "bc114ba05ab3f78a262f4ce984ee45a200abc1ae3a816305ccc519e5249b32f5",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original diagram by Chloe Starr editorial studio. Poem and hypothetical handoff by Chloe Starr; conceptual comparison with Auerbach and Serajuddin, December 23, 2026. No actual access-control implementation or timing measurement depicted.",
+      "alt": "A poem excerpt crosses the original break after me into and you. The words and break stay fixed while the picture hold can be shorter or longer. Schematic, not measured shot lengths.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-missing-layer/"
+    },
+    {
+      "id": "same-poem-different-jobs",
+      "url": "https://chloestarr.me/journal/the-missing-layer/assets/same-poem-different-jobs.png",
+      "sha256": "e39d77afbfc3299476f32b3b6c51e20f70e76db7921425dd3b2a638dae10f477",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original diagram by Chloe Starr editorial studio. Poem and hypothetical handoff by Chloe Starr; conceptual comparison with Auerbach and Serajuddin, December 23, 2026. No actual access-control implementation or timing measurement depicted.",
+      "alt": "Illustrative permissions: the film editor may change shot duration, the subtitle editor prepares captions with the words and breaks intact, and publication needs a separate release decision. Other poems stay private.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-missing-layer/"
+    },
+    {
+      "id": "permissions-og",
+      "url": "https://chloestarr.me/journal/the-missing-layer/assets/permissions-og.png",
+      "sha256": "a87a4a3cb62e0752cf8173f62356eca8c79a4ff78ab707aa1a2422a46765c2ae",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original diagram by Chloe Starr editorial studio. Poem and hypothetical handoff by Chloe Starr; conceptual comparison with Auerbach and Serajuddin, December 23, 2026. No actual access-control implementation or timing measurement depicted.",
+      "alt": "My poem is finished. Who needs to know? Keep the words. Change the shot. Send this poem and leave the notebook. An illustrative studio handoff.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-missing-layer/"
+    }
+  ]
+}

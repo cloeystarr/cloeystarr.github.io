@@ -7851,6 +7851,36 @@
       "height": 630,
       "reviewed": true,
       "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
+    },
+    "/journal/the-missing-layer/assets/keep-the-break.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Poem and hypothetical handoff by Chloe Starr; conceptual comparison with Auerbach and Serajuddin, December 23, 2026. No actual access-control implementation or timing measurement depicted.",
+      "treatment": "keep-the-break-20261230",
+      "sha256": "bc114ba05ab3f78a262f4ce984ee45a200abc1ae3a816305ccc519e5249b32f5",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
+    },
+    "/journal/the-missing-layer/assets/same-poem-different-jobs.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Poem and hypothetical handoff by Chloe Starr; conceptual comparison with Auerbach and Serajuddin, December 23, 2026. No actual access-control implementation or timing measurement depicted.",
+      "treatment": "same-poem-different-jobs-20261230",
+      "sha256": "e39d77afbfc3299476f32b3b6c51e20f70e76db7921425dd3b2a638dae10f477",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
+    },
+    "/journal/the-missing-layer/assets/permissions-og.png": {
+      "kind": "interface",
+      "source": "Original diagram by Chloe Starr editorial studio. Poem and hypothetical handoff by Chloe Starr; conceptual comparison with Auerbach and Serajuddin, December 23, 2026. No actual access-control implementation or timing measurement depicted.",
+      "treatment": "permissions-og-20261230",
+      "sha256": "a87a4a3cb62e0752cf8173f62356eca8c79a4ff78ab707aa1a2422a46765c2ae",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
     }
   }
 }
