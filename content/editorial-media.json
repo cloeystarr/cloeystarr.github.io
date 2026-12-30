@@ -8596,6 +8596,36 @@
       "reviewed": true,
       "alt": "Waypoint Homes and Salesforce in 2009 precede a 2014 reshoot proposal and 2016 portfolio publication. Photography correspondence and technical studies both appear in 2020; an Autodesk role starts in 2021. Discrete dated records do not show continuous employment.",
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/who-put-you-in-that-chair/assets/manga-page-01.jpg": {
+      "kind": "ai_art",
+      "source": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
+      "width": 1200,
+      "height": 2000,
+      "sha256": "2c41fc18f6bb49bb416d4f7fc7cc8179865bad899c8c635a7e3dcdf833237ab6",
+      "reviewed": true,
+      "alt": "Color manga page one: airborne boots, a glance, the opening lamp, a crouch and a leap establish response to a cue.",
+      "method": "Existing color preproduction manga, exact page author-approved with this essay revision; distinct from later four-page film-frame adaptation."
+    },
+    "/journal/who-put-you-in-that-chair/assets/manga-page-02.jpg": {
+      "kind": "ai_art",
+      "source": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
+      "width": 1200,
+      "height": 2000,
+      "sha256": "6731f6f3849b7ef28108ec746fa55e56e24e5fe628b170233d893d84b1fc4ae2",
+      "reviewed": true,
+      "alt": "Color manga page two: an empty chair, then the view from inside it, followed by the performer crouching under the lamp’s gaze.",
+      "method": "Existing color preproduction manga, exact page author-approved with this essay revision; distinct from later four-page film-frame adaptation."
+    },
+    "/journal/who-put-you-in-that-chair/assets/manga-page-03.jpg": {
+      "kind": "ai_art",
+      "source": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
+      "width": 1200,
+      "height": 2000,
+      "sha256": "70fb745ef4f1f47e9a74f2098f67f3748b4421f8f7807181383b1ec53d4040bb",
+      "reviewed": true,
+      "alt": "Color manga page three: the performer remains standing as light passes over her head; a clap is followed by the closing lamp and a direct look.",
+      "method": "Existing color preproduction manga, exact page author-approved with this essay revision; distinct from later four-page film-frame adaptation."
     }
   }
 }

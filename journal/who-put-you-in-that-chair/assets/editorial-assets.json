@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+  "title": "You can fix my spelling and still misread me",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "grammar-manga-1",
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/manga-page-01.jpg",
+      "sha256": "2c41fc18f6bb49bb416d4f7fc7cc8179865bad899c8c635a7e3dcdf833237ab6",
+      "width": 1200,
+      "height": 2000,
+      "role": "production-manga",
+      "angle": "Color manga page one: airborne boots, a glance, the opening lamp, a crouch and a leap establish response to a cue.",
+      "credit": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
+      "alt": "Color manga page one: airborne boots, a glance, the opening lamp, a crouch and a leap establish response to a cue.",
+      "rights": "Chloe Starr, OMPOM; exact author-approved article and same-article syndication. Separate promotion and downstream provider uses require their own clearance.",
+      "editorial_status": "author-approved for this article",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "platforms": [
+        "website",
+        "Medium same article",
+        "Substack web-only same article"
+      ],
+      "formats": [
+        {
+          "width": 1200,
+          "height": 2000,
+          "crop": "Full page; no panel or text cropping."
+        }
+      ]
+    },
+    {
+      "id": "grammar-manga-2",
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/manga-page-02.jpg",
+      "sha256": "6731f6f3849b7ef28108ec746fa55e56e24e5fe628b170233d893d84b1fc4ae2",
+      "width": 1200,
+      "height": 2000,
+      "role": "production-manga",
+      "angle": "Color manga page two: an empty chair, then the view from inside it, followed by the performer crouching under the lamp’s gaze.",
+      "credit": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
+      "alt": "Color manga page two: an empty chair, then the view from inside it, followed by the performer crouching under the lamp’s gaze.",
+      "rights": "Chloe Starr, OMPOM; exact author-approved article and same-article syndication. Separate promotion and downstream provider uses require their own clearance.",
+      "editorial_status": "author-approved for this article",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "platforms": [
+        "website",
+        "Medium same article",
+        "Substack web-only same article"
+      ],
+      "formats": [
+        {
+          "width": 1200,
+          "height": 2000,
+          "crop": "Full page; no panel or text cropping."
+        }
+      ]
+    },
+    {
+      "id": "grammar-manga-3",
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/manga-page-03.jpg",
+      "sha256": "70fb745ef4f1f47e9a74f2098f67f3748b4421f8f7807181383b1ec53d4040bb",
+      "width": 1200,
+      "height": 2000,
+      "role": "production-manga",
+      "angle": "Color manga page three: the performer remains standing as light passes over her head; a clap is followed by the closing lamp and a direct look.",
+      "credit": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
+      "alt": "Color manga page three: the performer remains standing as light passes over her head; a clap is followed by the closing lamp and a direct look.",
+      "rights": "Chloe Starr, OMPOM; exact author-approved article and same-article syndication. Separate promotion and downstream provider uses require their own clearance.",
+      "editorial_status": "author-approved for this article",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "platforms": [
+        "website",
+        "Medium same article",
+        "Substack web-only same article"
+      ],
+      "formats": [
+        {
+          "width": 1200,
+          "height": 2000,
+          "crop": "Full page; no panel or text cropping."
+        }
+      ]
+    }
+  ]
+}
