@@ -8192,6 +8192,16 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original source-linked diagram; exact native private archive restore inspected. No new portrait, production reference or film performance."
+    },
+    "/journal/eric-morales-kept-the-weeds-in-the-picture/assets/chloe-recorded-and-inferred.png": {
+      "kind": "diagram",
+      "source": "Existing Chloe Starr upper-body study, based on photography by Eric Morales. The front is a photograph; profiles and rear are interpreted. Source-role diagram by Chloe Starr editorial studio.",
+      "treatment": "chloe-recorded-and-inferred-eric-bound-r1",
+      "sha256": "7ef420ca8f7ff0dbe8e181aee9257c8eb9cf77463b11f2c590a19a8b8340633f",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-role diagram, native private archive restore inspected. No new portrait or production reference. Existing article contexts only."
     }
   }
 }
