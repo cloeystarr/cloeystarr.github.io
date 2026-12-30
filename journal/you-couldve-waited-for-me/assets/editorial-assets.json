@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+  "title": "You could’ve waited for me",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "ghost-owning-owing",
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/ghost-owning-owing.png",
+      "sha256": "6eef92b9d9fdd4c6434063ed0d1036e6efd979d06f6769caeca7109eb3ce3d23",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Two readings of i miss you ghost. Poem and film by Chloe Starr / OMPOM. Original diagram by Chloe Starr editorial studio. The written poem is unchanged.",
+      "source_url": "https://chloestarr.me/poetry/poem-15/",
+      "alt": "The first film reading, owning nothing, is compared with owing nothing, the manuscript wording and second reading. The letter n is highlighted. Both readings belong to the film; the written poem remains unchanged.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "release_scope": "Existing77repair website and identical native editions. No new separate social post approved."
+    },
+    {
+      "id": "ghost-independent-steps",
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/ghost-independent-steps.png",
+      "sha256": "e08dffc191433697d0edcb9509a7aa459628d7360a91f0a008748f0530a6e52d",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Chloe Starr / OMPOM production timing notes: heel pause at 5.625 seconds; barefoot trail at 6.375 and 7.125 seconds. These intervals are 0.75 seconds, or 18 frames at 24 fps. Diagram by Chloe Starr editorial studio.",
+      "source_url": "https://chloestarr.me/poetry/poem-15/",
+      "alt": "Her heels pause at 5.625 seconds; the barefoot trail continues at 6.375 and 7.125 seconds. Each of these two intervals is 0.75 seconds, or 18 frames at 24 frames per second. This is a pause; heels resume later in the film.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "release_scope": "Existing77repair website and identical native editions. No new separate social post approved."
+    },
+    {
+      "id": "existing-cover",
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/cover.jpg",
+      "sha256": "a62b8d3631a1b37ed7154b615f7d7f1822c4502ed74e9ea61c9e6fc1aaabd9ea",
+      "width": 1440,
+      "height": 720,
+      "role": "existing-approved-article-cover",
+      "credit": "i miss you ghost, film by Chloe Starr / OMPOM. Original reference photography Amy V. Cooper; original hair and makeup Maggie Bosworth.",
+      "alt": "Chloe walks toward a bright doorway in i miss you ghost.",
+      "platforms": [
+        "website",
+        "link-preview"
+      ],
+      "editorial_status": "existing-published",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "release_scope": "Reused in existing article context. No new portrait, photographic edit or separate social release."
+    }
+  ]
+}

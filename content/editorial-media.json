@@ -8170,6 +8170,28 @@
       "width": 720,
       "height": 1280,
       "method": "Existing public released-film thumbnail, full frame and original visible title retained. Film by Chloe Starr with Chris Starr. No new still extraction, production reference, identity approval or film work."
+    },
+    "/journal/you-couldve-waited-for-me/assets/ghost-owning-owing.png": {
+      "kind": "diagram",
+      "source": "Two readings of i miss you ghost. Poem and film by Chloe Starr / OMPOM. Original diagram by Chloe Starr editorial studio. The written poem is unchanged.",
+      "source_url": "https://chloestarr.me/poetry/poem-15/",
+      "treatment": "ghost-owning-owing-20261230-r1",
+      "sha256": "6eef92b9d9fdd4c6434063ed0d1036e6efd979d06f6769caeca7109eb3ce3d23",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked diagram; exact native private archive restore inspected. No new portrait, production reference or film performance."
+    },
+    "/journal/you-couldve-waited-for-me/assets/ghost-independent-steps.png": {
+      "kind": "diagram",
+      "source": "Chloe Starr / OMPOM production timing notes: heel pause at 5.625 seconds; barefoot trail at 6.375 and 7.125 seconds. These intervals are 0.75 seconds, or 18 frames at 24 fps. Diagram by Chloe Starr editorial studio.",
+      "source_url": "https://chloestarr.me/poetry/poem-15/",
+      "treatment": "ghost-independent-steps-20261230-r2",
+      "sha256": "e08dffc191433697d0edcb9509a7aa459628d7360a91f0a008748f0530a6e52d",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-linked diagram; exact native private archive restore inspected. No new portrait, production reference or film performance."
     }
   }
 }
