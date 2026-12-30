@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/",
+  "title": "Junna Liao wanted a table by the ocean",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "junna-table-by-the-ocean",
+      "url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/assets/junna-table-by-the-ocean.png",
+      "sha256": "67872fa008058e0f36e18e6a85211e667e1deeaf8a8edef198fc03680650295a",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original explanatory diagram by Chloe Starr editorial studio. Junna Liao, Inside the Promotion Room with Courtney O’Connell, November 4, 2026; opening transcript read December 21. Imagined placement of the recalled room.",
+      "alt": "A schematic of the life Junna Liao recalled picturing as a child: a table with flowers, a window facing the ocean, a dog and a cat. Furniture and pet positions are imagined. Source: opening of her November 4, 2026 career-podcast conversation.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/",
+      "release_scope": "Existing77repair website and identical native editions; separate social copy remains unapproved."
+    },
+    {
+      "id": "junna-question-underneath",
+      "url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/assets/junna-question-underneath.png",
+      "sha256": "4ec9f54a72134c46cdf689cd62332ea8643b500bd14bd5a6d6463261e3ebda6e",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original explanatory diagram by Chloe Starr editorial studio. Junna Liao Q&A with Rachel Higgins, iPEC, August 25, 2026, updated November 13. Paraphrased questions; not financial advice.",
+      "alt": "Junna Liao’s account of an investment question branches into security, family expectations and the life a client wants. These are paraphrased possibilities from her 2026 interview, not a diagnosis or financial recommendation.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/",
+      "release_scope": "Existing77repair website and identical native editions; separate social copy remains unapproved."
+    },
+    {
+      "id": "existing-junna-portrait",
+      "url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/assets/junna-current-portrait.webp",
+      "sha256": "fd9240db4be2b3d375abed722e2a4b63575e1361d59788d06300497bd0eefc93",
+      "width": 1024,
+      "height": 1536,
+      "role": "existing-published-portrait",
+      "credit": "Junna Liao. Portrait from the MMDC Alchemy About page, accessed December 21, 2026. Photographer unlisted.",
+      "alt": "Junna Liao seated at a café table.",
+      "platforms": [
+        "website",
+        "link-preview"
+      ],
+      "editorial_status": "existing-published",
+      "article_url": "https://chloestarr.me/journal/junna-liao-has-another-picture-in-mind/",
+      "release_scope": "Reused in existing article context; no new photography or generation-input clearance."
+    }
+  ]
+}

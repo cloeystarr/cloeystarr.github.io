@@ -8202,6 +8202,24 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original source-role diagram, native private archive restore inspected. No new portrait or production reference. Existing article contexts only."
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/junna-table-by-the-ocean.png": {
+      "kind": "diagram",
+      "source": "Original explanatory diagram by Chloe Starr editorial studio. Junna Liao, Inside the Promotion Room with Courtney O’Connell, November 4, 2026; opening transcript read December 21. Imagined placement of the recalled room.",
+      "treatment": "junna-table-by-the-ocean-junna-r1",
+      "sha256": "67872fa008058e0f36e18e6a85211e667e1deeaf8a8edef198fc03680650295a",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true
+    },
+    "/journal/junna-liao-has-another-picture-in-mind/assets/junna-question-underneath.png": {
+      "kind": "diagram",
+      "source": "Original explanatory diagram by Chloe Starr editorial studio. Junna Liao Q&A with Rachel Higgins, iPEC, August 25, 2026, updated November 13. Paraphrased questions; not financial advice.",
+      "treatment": "junna-question-underneath-junna-r1",
+      "sha256": "4ec9f54a72134c46cdf689cd62332ea8643b500bd14bd5a6d6463261e3ebda6e",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true
     }
   }
 }
