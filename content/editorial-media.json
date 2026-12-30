@@ -8320,6 +8320,46 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/builder-odyssey-world-worth-entering/assets/builder-odyssey-world-worth-entering-cut.png": {
+      "kind": "diagram",
+      "source": "Original edit map by Chloe Starr editorial studio, from the October 2026 source-selection timeline. No film or audio reproduced.",
+      "treatment": "builder-odyssey-world-worth-entering-cut-choices-r2",
+      "sha256": "af8287ca2954c394c55635b3fa05b45a14eddbd4b8d9f0c324ecd4d11fd18c10",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/builder-odyssey-world-worth-entering/assets/builder-odyssey-world-worth-entering-overlap.png": {
+      "kind": "diagram",
+      "source": "Original source-interval comparison by Chloe Starr editorial studio. Orange marks the two-second intersection in the protected edit timeline; no film or audio reproduced.",
+      "treatment": "builder-odyssey-world-worth-entering-overlap-choices-r1",
+      "sha256": "2e667130bdbc9c694570c82c8b52244c99dab25668bffc713fcc82cd1012543f",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/my-stylist-is-a-file/assets/my-stylist-is-a-file-keep.png": {
+      "kind": "diagram",
+      "source": "Original correction map by Chloe Starr editorial studio, from her December 2026 wardrobe account. No private inventory or measurement data used.",
+      "treatment": "my-stylist-is-a-file-keep-choices-r1",
+      "sha256": "0f8017ac65b72e1edba563b650d3cbafeba444a5533c3744819cac931ec8d69b",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/my-stylist-is-a-file/assets/my-stylist-is-a-file-listing.png": {
+      "kind": "diagram",
+      "source": "Original listing-evidence diagram by Chloe Starr editorial studio, based on her public self-styling brief. The listing is an example, not an actual product or transaction.",
+      "treatment": "my-stylist-is-a-file-listing-choices-r2",
+      "sha256": "61319f40f1f09a9d7720ce4d37cf064f9fbcb2e5e11e04b0bd590797d4c05ea7",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }

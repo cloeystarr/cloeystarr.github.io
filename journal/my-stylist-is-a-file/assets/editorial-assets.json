@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/my-stylist-is-a-file/",
+  "title": "Why were my shoes marked for sale?",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "my-stylist-is-a-file-keep",
+      "url": "https://chloestarr.me/journal/my-stylist-is-a-file/assets/my-stylist-is-a-file-keep.png",
+      "sha256": "0f8017ac65b72e1edba563b650d3cbafeba444a5533c3744819cac931ec8d69b",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Chloe’s December 2026 account describes an invented discomfort note and a for-sale flag on Melissa x Y/Project mules she likes and wears in summer. Her correction is keep the shoes and leave fit notes blank, not replace uncomfortable with comfortable. A flag is not an external sale.",
+      "credit": "Original correction map by Chloe Starr editorial studio, from her December 2026 wardrobe account. No private inventory or measurement data used.",
+      "alt": "Chloe’s December 2026 account describes an invented discomfort note and a for-sale flag on Melissa x Y/Project mules she likes and wears in summer. Her correction is keep the shoes and leave fit notes blank, not replace uncomfortable with comfortable. A flag is not an external sale.",
+      "rights": "Original explanatory diagram. No film, audio, source frame, garment photograph, private inventory or body measurements used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/my-stylist-is-a-file/"
+    },
+    {
+      "id": "my-stylist-is-a-file-listing",
+      "url": "https://chloestarr.me/journal/my-stylist-is-a-file/assets/my-stylist-is-a-file-listing.png",
+      "sha256": "61319f40f1f09a9d7720ce4d37cf064f9fbcb2e5e11e04b0bd590797d4c05ea7",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "An explicitly hypothetical wrap-top listing makes its front visible but leaves fabric composition unstated. The styling brief asks an agent to identify missing information rather than guess. This is separate from Chloe’s Rag and Bone top at the awards.",
+      "credit": "Original listing-evidence diagram by Chloe Starr editorial studio, based on her public self-styling brief. The listing is an example, not an actual product or transaction.",
+      "alt": "An explicitly hypothetical wrap-top listing makes its front visible but leaves fabric composition unstated. The styling brief asks an agent to identify missing information rather than guess. This is separate from Chloe’s Rag and Bone top at the awards.",
+      "rights": "Original explanatory diagram. No film, audio, source frame, garment photograph, private inventory or body measurements used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/my-stylist-is-a-file/"
+    }
+  ]
+}

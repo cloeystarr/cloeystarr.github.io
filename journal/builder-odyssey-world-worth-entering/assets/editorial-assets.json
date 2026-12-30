@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/builder-odyssey-world-worth-entering/",
+  "title": "Two seconds of my film turn up twice",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "builder-odyssey-world-worth-entering-cut",
+      "url": "https://chloestarr.me/journal/builder-odyssey-world-worth-entering/assets/builder-odyssey-world-worth-entering-cut.png",
+      "sha256": "af8287ca2954c394c55635b3fa05b45a14eddbd4b8d9f0c324ecd4d11fd18c10",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Chloe’s October 2026 edit timeline selects source seconds 0–3 and 32–37 at field time 60.15, then 35–42.25 and 42.25–47 at 186.45. Bar lengths use the same duration scale. These are picture source selections, not verified repeated finished frames or audio.",
+      "credit": "Original edit map by Chloe Starr editorial studio, from the October 2026 source-selection timeline. No film or audio reproduced.",
+      "alt": "Chloe’s October 2026 edit timeline selects source seconds 0–3 and 32–37 at field time 60.15, then 35–42.25 and 42.25–47 at 186.45. Bar lengths use the same duration scale. These are picture source selections, not verified repeated finished frames or audio.",
+      "rights": "Original explanatory diagram. No film, audio, source frame, garment photograph, private inventory or body measurements used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/builder-odyssey-world-worth-entering/"
+    },
+    {
+      "id": "builder-odyssey-world-worth-entering-overlap",
+      "url": "https://chloestarr.me/journal/builder-odyssey-world-worth-entering/assets/builder-odyssey-world-worth-entering-overlap.png",
+      "sha256": "2e667130bdbc9c694570c82c8b52244c99dab25668bffc713fcc82cd1012543f",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "The first source passage includes seconds 32–37. The later passage starts at 35 and continues through 47. Their common picture-source interval is 35–37, shown in orange. This does not establish matching finished frames or repeated audio.",
+      "credit": "Original source-interval comparison by Chloe Starr editorial studio. Orange marks the two-second intersection in the protected edit timeline; no film or audio reproduced.",
+      "alt": "The first source passage includes seconds 32–37. The later passage starts at 35 and continues through 47. Their common picture-source interval is 35–37, shown in orange. This does not establish matching finished frames or repeated audio.",
+      "rights": "Original explanatory diagram. No film, audio, source frame, garment photograph, private inventory or body measurements used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/builder-odyssey-world-worth-entering/"
+    }
+  ]
+}
