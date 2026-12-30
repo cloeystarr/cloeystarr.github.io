@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/",
+  "title": "Taschka Turnquist’s other credit",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "taschka-had-already-booked-the-models-taschka-credits",
+      "url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/assets/taschka-had-already-booked-the-models-taschka-credits.png",
+      "sha256": "1e10d60474b180867314ef016236e277338b57361796104d520abf2a2316a11c",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Marla Verdugo is credited for makeup on the Jordan Monaghan portraits and on You Forgot to Look with Lisa Yakovina.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Taschka Turnquist blog, Dec. 16, 2013. Contributor, You Forgot to Look, undated. Credit comparison by Chloe Starr.",
+      "alt": "Marla Verdugo is credited for makeup on the Jordan Monaghan portraits and on You Forgot to Look with Lisa Yakovina.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/"
+    },
+    {
+      "id": "taschka-had-already-booked-the-models-taschka-cross",
+      "url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/assets/taschka-had-already-booked-the-models-taschka-cross.png",
+      "sha256": "8ec531e570de8a5d909699ef5b6deab49ffa183a378e147d579195095649961d",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Two schematic line drawings mark the crossing of the lower legs in Lisa Yakovina’s standing and seated poses.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Aleks & Taschka, You Forgot to Look. Fashion by Taschka Turnquist, Contributor. Chloe Starr, diagram only. No scale.",
+      "alt": "Two schematic line drawings mark the crossing of the lower legs in Lisa Yakovina’s standing and seated poses.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/lets-run-it-back-sanjaya-das/",
+  "title": "Sanjaya, can we keep the blue on the sari?",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "lets-run-it-back-sanjaya-das-sanjaya-record",
+      "url": "https://chloestarr.me/journal/lets-run-it-back-sanjaya-das/assets/lets-run-it-back-sanjaya-das-sanjaya-record.png",
+      "sha256": "694cabee21b912edb54fbeb2eef184bd2900c94ca553f10248c262866b57102d",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Sanjaya’s wedding policy keeps actual people, weather and coverage. Chloe’s character studies preserve her face, actual look and original credit, and identify a new imagined scene as new work.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Austin Photoblog, wedding-photo policy, Nov. 2026. Chloe Starr’s December 2026 portrait studies. Editorial comparison; no artist endorsement inferred.",
+      "alt": "Sanjaya’s wedding policy keeps actual people, weather and coverage. Chloe’s character studies preserve her face, actual look and original credit, and identify a new imagined scene as new work.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/lets-run-it-back-sanjaya-das/"
+    },
+    {
+      "id": "lets-run-it-back-sanjaya-das-sanjaya-edge",
+      "url": "https://chloestarr.me/journal/lets-run-it-back-sanjaya-das/assets/lets-run-it-back-sanjaya-das-sanjaya-edge.png",
+      "sha256": "1a6fedf7c4067a14dd43c7481976032e2d423b8788161375d10afbd8b1597b94",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Line study in monochrome of the cobalt border. The edge rises under one hand, hangs slack and folds over near the other.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Chloe Starr, December 2026 portrait study. Source photography by Sanjaya Das. Styling and direction by Joycy Joseph.",
+      "alt": "Line study in monochrome of the cobalt border. The edge rises under one hand, hangs slack and folds over near the other.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/lets-run-it-back-sanjaya-das/"
+    }
+  ]
+}

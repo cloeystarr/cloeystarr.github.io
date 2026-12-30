@@ -8440,6 +8440,46 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/lets-run-it-back-sanjaya-das-sanjaya-record.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Austin Photoblog, wedding-photo policy, Nov. 2026. Chloe Starr’s December 2026 portrait studies. Editorial comparison; no artist endorsement inferred.",
+      "treatment": "lets-run-it-back-sanjaya-das-sanjaya-record-evidence-r1",
+      "sha256": "694cabee21b912edb54fbeb2eef184bd2900c94ca553f10248c262866b57102d",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/lets-run-it-back-sanjaya-das/assets/lets-run-it-back-sanjaya-das-sanjaya-edge.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Chloe Starr, December 2026 portrait study. Source photography by Sanjaya Das. Styling and direction by Joycy Joseph.",
+      "treatment": "lets-run-it-back-sanjaya-das-sanjaya-edge-evidence-r1",
+      "sha256": "1a6fedf7c4067a14dd43c7481976032e2d423b8788161375d10afbd8b1597b94",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/taschka-had-already-booked-the-models-taschka-credits.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Taschka Turnquist blog, Dec. 16, 2013. Contributor, You Forgot to Look, undated. Credit comparison by Chloe Starr.",
+      "treatment": "taschka-had-already-booked-the-models-taschka-credits-evidence-r1",
+      "sha256": "1e10d60474b180867314ef016236e277338b57361796104d520abf2a2316a11c",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/taschka-had-already-booked-the-models/assets/taschka-had-already-booked-the-models-taschka-cross.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Aleks & Taschka, You Forgot to Look. Fashion by Taschka Turnquist, Contributor. Chloe Starr, diagram only. No scale.",
+      "treatment": "taschka-had-already-booked-the-models-taschka-cross-evidence-r1",
+      "sha256": "8ec531e570de8a5d909699ef5b6deab49ffa183a378e147d579195095649961d",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }
