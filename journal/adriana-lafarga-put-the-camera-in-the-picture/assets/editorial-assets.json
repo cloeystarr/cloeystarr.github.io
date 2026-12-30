@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/",
+  "title": "The photographer who drew a Holga",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "holga-flash-key",
+      "url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/holga-flash-key.png",
+      "sha256": "92065e998b4896a35748134dc2ddd251c01245be1fa0b38c9c1a8fc88e3880d8",
+      "width": 1020,
+      "height": 1275,
+      "role": "original-evidence-graphic",
+      "credit": "Holga120series operation manual, section12.2. W removes the color filter; R/B/Y selectred/blue/yellow on the120CFN flash dial. Not a simulation or claim about Chloe’s camera.",
+      "alt": "Four Holga120CFN flash positions: W white without color filter, R red, B blue, Y yellow. The projected flash color is distinct from the color of the camera body.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/"
+    },
+    {
+      "id": "holga-two-bs",
+      "url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/holga-two-bs.png",
+      "sha256": "07f854b36af88ccb269cdc24aa6c94bac0246f1b07c2926132bea0247680acff",
+      "width": 1020,
+      "height": 1275,
+      "role": "original-evidence-graphic",
+      "credit": "Holga120series operation manual sections9and12.2. Separate bulb-exposure switch and colored-flash dial. No assertion that either was used for Chloe’s portraits.",
+      "alt": "B on the flash dial selects blue. B on the separate exposure switch means bulb: the shutter stays open while the release is held. Two controls, not one setting.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/"
+    },
+    {
+      "id": "adriana-practice-og",
+      "url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/adriana-practice-og.png",
+      "sha256": "fc7796699ccca2551c5979ea5a871652cb6fcf3631520bd30020a77dbb180d79",
+      "width": 1800,
+      "height": 945,
+      "role": "share-preview",
+      "credit": "Original article-specific editorial preview by Chloe Starr editorial studio.",
+      "alt": "The photographer / who drew a Holga / A colored camera. A colored flash. / They don’t do the same thing.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/adriana-lafarga-put-the-camera-in-the-picture/"
+    }
+  ]
+}

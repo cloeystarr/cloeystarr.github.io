@@ -8011,6 +8011,66 @@
       "height": 630,
       "reviewed": true,
       "method": "Original source-linked graphic, exact private archive restore and actual native/phone visual review. No new photo, likeness or film work."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/holga-flash-key.png": {
+      "kind": "diagram",
+      "source": "Holga120series operation manual, section12.2. W removes the color filter; R/B/Y selectred/blue/yellow on the120CFN flash dial. Not a simulation or claim about Chloe’s camera.",
+      "treatment": "holga-flash-key-20261230",
+      "sha256": "92065e998b4896a35748134dc2ddd251c01245be1fa0b38c9c1a8fc88e3880d8",
+      "width": 1020,
+      "height": 1275,
+      "reviewed": true,
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/holga-two-bs.png": {
+      "kind": "diagram",
+      "source": "Holga120series operation manual sections9and12.2. Separate bulb-exposure switch and colored-flash dial. No assertion that either was used for Chloe’s portraits.",
+      "treatment": "holga-two-bs-20261230",
+      "sha256": "07f854b36af88ccb269cdc24aa6c94bac0246f1b07c2926132bea0247680acff",
+      "width": 1020,
+      "height": 1275,
+      "reviewed": true,
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+    },
+    "/journal/adriana-lafarga-put-the-camera-in-the-picture/assets/adriana-practice-og.png": {
+      "kind": "interface",
+      "source": "Original article-specific editorial preview by Chloe Starr editorial studio.",
+      "treatment": "adriana-practice-og-20261230",
+      "sha256": "fc7796699ccca2551c5979ea5a871652cb6fcf3631520bd30020a77dbb180d79",
+      "width": 1800,
+      "height": 945,
+      "reviewed": true,
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/ariel-practice-dates.png": {
+      "kind": "diagram",
+      "source": "California Apparel NewsNov9,2018; IMBŌDHI Cobalt press releaseSept2022; TrilogySanctuaryOct19,2025 program; RunwayTeamMarch2026 pitch case study. Pitch target not funds raised; event listing not proof of attendance.",
+      "treatment": "ariel-practice-dates-20261230",
+      "sha256": "e9bf55c96c920156b9c32016dbffce14587cac9d8cd320743b43049af55ed189",
+      "width": 1020,
+      "height": 1275,
+      "reviewed": true,
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/ariel-seeing-moving.png": {
+      "kind": "diagram",
+      "source": "Editorial comparison by Chloe Starr editorial studio: OliviaHeusser portrait credited toArielDubov; Trilogy’s2025class listing;2018trade feature on dancer-founders andfit. Interpretation, not an artist quotation or measured benefit.",
+      "treatment": "ariel-seeing-moving-20261230",
+      "sha256": "51a9de8772479aa8b9bb154bd6f26e28da2a4048911029cc86e3987c6d1b4321",
+      "width": 1020,
+      "height": 1275,
+      "reviewed": true,
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+    },
+    "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/ariel-practice-og.png": {
+      "kind": "interface",
+      "source": "Original article-specific editorial preview by Chloe Starr editorial studio.",
+      "treatment": "ariel-practice-og-20261230",
+      "sha256": "d82a8c55634d194dbd84d89cffd7aff2726b61dec67b93a8e0d6b3d548885ebc",
+      "width": 1800,
+      "height": 945,
+      "reviewed": true,
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
     }
   }
 }
