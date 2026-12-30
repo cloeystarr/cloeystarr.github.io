@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/the-next-version-is-hungry/",
+  "title": "It’s technically still here.",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "the-next-version-is-hungry-edge",
+      "url": "https://chloestarr.me/journal/the-next-version-is-hungry/assets/the-next-version-is-hungry-edge.png",
+      "sha256": "e40f45e59b3e7b96169be41e1af7a24c2a54a3cbc3288f71664800879d4c5eee",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "A single branch crosses a border. In the second diagram the branch tip moves away on a strip. Schematic only.",
+      "credit": "Original diagram by Chloe Starr editorial studio. First, a Selfie  /  December 4, 2026 Diagram of the idea, not a panel tracing.",
+      "alt": "A single branch crosses a border. In the second diagram the branch tip moves away on a strip. Schematic only.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-next-version-is-hungry/"
+    },
+    {
+      "id": "the-next-version-is-hungry-reuse",
+      "url": "https://chloestarr.me/journal/the-next-version-is-hungry/assets/the-next-version-is-hungry-reuse.png",
+      "sha256": "7829460635be1132eefa7434440459b2fcf06ee762d7515163e2521e42caae49",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "A loop returns a keyboard feature to the tool that helped build it. An arrow takes a film image into a different work as a prop.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Anthropic, How Anthropic teams use Claude Code, p. 5. Portals, Dec. 4, 2026.",
+      "alt": "A loop returns a keyboard feature to the tool that helped build it. An arrow takes a film image into a different work as a prop.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-next-version-is-hungry/"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/i-asked-ai-to-finish-my-film/",
+  "title": "I keep having to audition for the part of myself",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "i-asked-ai-to-finish-my-film-workers",
+      "url": "https://chloestarr.me/journal/i-asked-ai-to-finish-my-film/assets/i-asked-ai-to-finish-my-film-workers.png",
+      "sha256": "b59c25b956793aa5f7783221ac111d8a487ac5922d278f08bf4ab946666269bb",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Of a ten dollar cap, two Vast rentals cost 13 cents and $5.71. No complete recut was delivered.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Where Do Memories Live?  /  Oct. 21, 2026 One Wan attempt on Vast.ai. No full-film or lifetime production cost is known.",
+      "alt": "Of a ten dollar cap, two Vast rentals cost 13 cents and $5.71. No complete recut was delivered.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/i-asked-ai-to-finish-my-film/"
+    },
+    {
+      "id": "i-asked-ai-to-finish-my-film-layers",
+      "url": "https://chloestarr.me/journal/i-asked-ai-to-finish-my-film/assets/i-asked-ai-to-finish-my-film-layers.png",
+      "sha256": "45d3dffa8609a01bcc323ebb871da8ca1f58132fcc6d3f19c021344bfa9d594f",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Two identical angled lines stand in for an arm in front of a word. Its position stays fixed while the word moves down.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Every Scenario  /  Sara Nemati Frame breakdown at 1:05. Diagram by Chloe Starr’s studio, December 2026.",
+      "alt": "Two identical angled lines stand in for an arm in front of a word. Its position stays fixed while the word moves down.",
+      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/i-asked-ai-to-finish-my-film/"
+    }
+  ]
+}

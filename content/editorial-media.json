@@ -8360,6 +8360,46 @@
       "height": 1350,
       "reviewed": true,
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/the-next-version-is-hungry/assets/the-next-version-is-hungry-edge.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. First, a Selfie  /  December 4, 2026 Diagram of the idea, not a panel tracing.",
+      "treatment": "the-next-version-is-hungry-edge-evidence-r1",
+      "sha256": "e40f45e59b3e7b96169be41e1af7a24c2a54a3cbc3288f71664800879d4c5eee",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/the-next-version-is-hungry/assets/the-next-version-is-hungry-reuse.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Anthropic, How Anthropic teams use Claude Code, p. 5. Portals, Dec. 4, 2026.",
+      "treatment": "the-next-version-is-hungry-reuse-evidence-r1",
+      "sha256": "7829460635be1132eefa7434440459b2fcf06ee762d7515163e2521e42caae49",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/i-asked-ai-to-finish-my-film/assets/i-asked-ai-to-finish-my-film-workers.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Where Do Memories Live?  /  Oct. 21, 2026 One Wan attempt on Vast.ai. No full-film or lifetime production cost is known.",
+      "treatment": "i-asked-ai-to-finish-my-film-workers-evidence-r1",
+      "sha256": "b59c25b956793aa5f7783221ac111d8a487ac5922d278f08bf4ab946666269bb",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/i-asked-ai-to-finish-my-film/assets/i-asked-ai-to-finish-my-film-layers.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Every Scenario  /  Sara Nemati Frame breakdown at 1:05. Diagram by Chloe Starr’s studio, December 2026.",
+      "treatment": "i-asked-ai-to-finish-my-film-layers-evidence-r1",
+      "sha256": "45d3dffa8609a01bcc323ebb871da8ca1f58132fcc6d3f19c021344bfa9d594f",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }
