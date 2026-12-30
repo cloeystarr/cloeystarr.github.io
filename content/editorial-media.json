@@ -8530,6 +8530,28 @@
       "reviewed": true,
       "alt": "A flat white sheet becomes a ridge with one face toward the window and one turned away. Repeated ridges produce alternating light and shadow. This paper exercise illustrates contrast, not the construction of the McLaren wing.",
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-depth.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Larry Castillo · Saniyya Dunning, Austin. Published June 1, 2026. Perspective study, no measured distances.",
+      "treatment": "hollywood-was-the-plan-larry-castillo-larry-depth-evidence-r1",
+      "sha256": "963ba4a2b5d143e9ef9a88fdf4f4ce5a96b84255d5e41d38fa4563124a43d267",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "A plain wall meets the floor. Beside it, ceiling beams appear closer together in the distance. Light enters from the right. The second space gives the walk depth.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-lace.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Larry Castillo · San Marcos series, 2012. Louis Vuitton · Spring 2012, look 33. 2026 restyling study, schematic shapes.",
+      "treatment": "hollywood-was-the-plan-larry-castillo-larry-lace-evidence-r1",
+      "sha256": "1bda80b3ec63059ab20ecb4ff6c48be627ac9766d27958853fd5b8109da37609",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Repeating gaps in wire tighten and close. Below, open loops in the collar bring back the spaces between threads. An analogy from the restyled portrait.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }

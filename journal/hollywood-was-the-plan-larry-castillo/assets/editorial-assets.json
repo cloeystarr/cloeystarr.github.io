@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/",
+  "title": "Larry Castillo had a camera he wanted to get wet",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "hollywood-was-the-plan-larry-castillo-larry-depth",
+      "url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/assets/larry-depth.png",
+      "sha256": "963ba4a2b5d143e9ef9a88fdf4f4ce5a96b84255d5e41d38fa4563124a43d267",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "A plain wall meets the floor. Beside it, ceiling beams appear closer together in the distance. Light enters from the right. The second space gives the walk depth.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Larry Castillo · Saniyya Dunning, Austin. Published June 1, 2026. Perspective study, no measured distances.",
+      "alt": "A plain wall meets the floor. Beside it, ceiling beams appear closer together in the distance. Light enters from the right. The second space gives the walk depth.",
+      "rights": "Original perspective/openwork schematic based on credited artworks. No photography copied or traced, no third-party likeness or private comparison inputs. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/"
+    },
+    {
+      "id": "hollywood-was-the-plan-larry-castillo-larry-lace",
+      "url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/assets/larry-lace.png",
+      "sha256": "1bda80b3ec63059ab20ecb4ff6c48be627ac9766d27958853fd5b8109da37609",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Repeating gaps in wire tighten and close. Below, open loops in the collar bring back the spaces between threads. An analogy from the restyled portrait.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Larry Castillo · San Marcos series, 2012. Louis Vuitton · Spring 2012, look 33. 2026 restyling study, schematic shapes.",
+      "alt": "Repeating gaps in wire tighten and close. Below, open loops in the collar bring back the spaces between threads. An analogy from the restyled portrait.",
+      "rights": "Original perspective/openwork schematic based on credited artworks. No photography copied or traced, no third-party likeness or private comparison inputs. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/"
+    }
+  ]
+}
