@@ -49,6 +49,22 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
+    },
+    {
+      "id": "reader-card",
+      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/reader-story-card.png",
+      "sha256": "bccd8292576a0423e87feb119969806756d76651b199368db1ed0f79cc892e95",
+      "width": 1080,
+      "height": 1920,
+      "role": "article-reader-share-card",
+      "credit": "Paper-doll art directed by Chloe Starr. Source photography Andrew Chan.",
+      "alt": "The paper-doll version of me. Paper-doll art directed by Chloe Starr. Source photography Andrew Chan.",
+      "platforms": [
+        "Instagram Story"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/",
+      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
   ]
 }

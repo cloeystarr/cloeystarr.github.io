@@ -52,6 +52,22 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
+    },
+    {
+      "id": "reader-card",
+      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/reader-story-card.png",
+      "sha256": "7dda39ed95183b8d9c61663c21b5ea693a18b2bbb46708bc7a14661259e0600d",
+      "width": 1080,
+      "height": 1920,
+      "role": "article-reader-share-card",
+      "credit": "Photography A Sea of Love. Current Little Paintings portfolio; project date and models unlisted.",
+      "alt": "The lovers are the reference. Photography A Sea of Love. Current Little Paintings portfolio; project date and models unlisted.",
+      "platforms": [
+        "Instagram Story"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/",
+      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
   ]
 }

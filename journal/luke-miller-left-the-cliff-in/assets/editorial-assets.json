@@ -120,6 +120,22 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/"
+    },
+    {
+      "id": "reader-card",
+      "url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/assets/reader-story-card.png",
+      "sha256": "53b5329cbb5edc8fc8a7e8c2f129ec01ab8175601ef3b6fb7cdc2f01c46af9df",
+      "width": 1080,
+      "height": 1920,
+      "role": "article-reader-share-card",
+      "credit": "Character study directed by Chloe Starr. Source photography Luke Miller.",
+      "alt": "Room for a man made of sand. Character study directed by Chloe Starr. Source photography Luke Miller.",
+      "platforms": [
+        "Instagram Story"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/luke-miller-left-the-cliff-in/",
+      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
   ]
 }

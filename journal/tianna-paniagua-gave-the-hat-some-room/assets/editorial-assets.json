@@ -120,6 +120,22 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/"
+    },
+    {
+      "id": "reader-card",
+      "url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/assets/reader-story-card.png",
+      "sha256": "2d06519159ac4be9ff95a3c2f7316d88ef49421b9bb5ec9b109b1fd8b2f97467",
+      "width": 1080,
+      "height": 1920,
+      "role": "article-reader-share-card",
+      "credit": "Character study directed by Chloe Starr. Source photography Tianna Paniagua.",
+      "alt": "We were already planning the next shoot. Character study directed by Chloe Starr. Source photography Tianna Paniagua.",
+      "platforms": [
+        "Instagram Story"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tianna-paniagua-gave-the-hat-some-room/",
+      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
   ]
 }

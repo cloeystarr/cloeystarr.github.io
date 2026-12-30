@@ -7711,6 +7711,56 @@
       "treatment": "morgan-revision-og",
       "reviewed": true,
       "method": "Exact existing author-accepted character view or original article-specific layout; actual image inspected at native and phone size. No source photograph was used as a new generator input."
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/reader-story-card.png": {
+      "kind": "interface",
+      "source": "Emily Swenson preparing Sierra Ferrell at Red Rocks. Photography Glenn Ross, published by Sage Studio.",
+      "treatment": "curated-reader-card-20261230",
+      "sha256": "7fffa06923c594371c9d50a8a0ae878a95972023d331c60d7d2967fd7588c70e",
+      "width": 1080,
+      "height": 1920,
+      "reviewed": true,
+      "method": "Actual1080x1920 native card inspected, privately archived/restored; complete approved article image and credited story angle; editable layout recipe retained. No new likeness generated."
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/reader-story-card.png": {
+      "kind": "interface",
+      "source": "Paper-doll art directed by Chloe Starr. Source photography Andrew Chan.",
+      "treatment": "curated-reader-card-20261230",
+      "sha256": "bccd8292576a0423e87feb119969806756d76651b199368db1ed0f79cc892e95",
+      "width": 1080,
+      "height": 1920,
+      "reviewed": true,
+      "method": "Actual1080x1920 native card inspected, privately archived/restored; complete approved article image and credited story angle; editable layout recipe retained. No new likeness generated."
+    },
+    "/journal/luke-miller-left-the-cliff-in/assets/reader-story-card.png": {
+      "kind": "interface",
+      "source": "Character study directed by Chloe Starr. Source photography Luke Miller.",
+      "treatment": "curated-reader-card-20261230",
+      "sha256": "53b5329cbb5edc8fc8a7e8c2f129ec01ab8175601ef3b6fb7cdc2f01c46af9df",
+      "width": 1080,
+      "height": 1920,
+      "reviewed": true,
+      "method": "Actual1080x1920 native card inspected, privately archived/restored; complete approved article image and credited story angle; editable layout recipe retained. No new likeness generated."
+    },
+    "/journal/tianna-paniagua-gave-the-hat-some-room/assets/reader-story-card.png": {
+      "kind": "interface",
+      "source": "Character study directed by Chloe Starr. Source photography Tianna Paniagua.",
+      "treatment": "curated-reader-card-20261230",
+      "sha256": "2d06519159ac4be9ff95a3c2f7316d88ef49421b9bb5ec9b109b1fd8b2f97467",
+      "width": 1080,
+      "height": 1920,
+      "reviewed": true,
+      "method": "Actual1080x1920 native card inspected, privately archived/restored; complete approved article image and credited story angle; editable layout recipe retained. No new likeness generated."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/reader-story-card.png": {
+      "kind": "interface",
+      "source": "Photography A Sea of Love. Current Little Paintings portfolio; project date and models unlisted.",
+      "treatment": "curated-reader-card-20261230",
+      "sha256": "7dda39ed95183b8d9c61663c21b5ea693a18b2bbb46708bc7a14661259e0600d",
+      "width": 1080,
+      "height": 1920,
+      "reviewed": true,
+      "method": "Actual1080x1920 native card inspected, privately archived/restored; complete approved article image and credited story angle; editable layout recipe retained. No new likeness generated."
     }
   }
 }

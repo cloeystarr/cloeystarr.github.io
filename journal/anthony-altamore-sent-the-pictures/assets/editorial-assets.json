@@ -65,6 +65,22 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
+    },
+    {
+      "id": "reader-card",
+      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/reader-story-card.png",
+      "sha256": "7fffa06923c594371c9d50a8a0ae878a95972023d331c60d7d2967fd7588c70e",
+      "width": 1080,
+      "height": 1920,
+      "role": "article-reader-share-card",
+      "credit": "Emily Swenson preparing Sierra Ferrell at Red Rocks. Photography Glenn Ross, published by Sage Studio.",
+      "alt": "Our LA stylist, backstage at Red Rocks. Emily Swenson preparing Sierra Ferrell at Red Rocks. Photography Glenn Ross, published by Sage Studio.",
+      "platforms": [
+        "Instagram Story"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/",
+      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
   ]
 }
