@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/",
+  "title": "Make a horror scene from Tara Swan’s portraits",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "tara-discovery",
+      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-discovery.png",
+      "sha256": "bc7fc285322c61176e9425d26c1915d13374f6d75eb89e97fa53c75091ebc378",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "New sequence study by Chloe Starr; finished published photographs by Tara Swan, model Chloe Starr. Posting February13,2019; capture date and exposure order unverified. Story is a new imagined edit, not an event documented in the photographs.",
+      "alt": "An imagined scene using two unchanged Tara Swan portraits of Chloe Starr: head lowered, then eyes raised. First she hears something. Where is it? New sequence by Chloe, not the original exposure order.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
+    },
+    {
+      "id": "tara-reaction",
+      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-reaction.png",
+      "sha256": "47df7c2eff1044e7cc6389614f6fa2ef8fc5f5ab41f3f78527e75102806ef74e",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "New sequence study by Chloe Starr; finished published photographs by Tara Swan, model Chloe Starr. Posting February13,2019; capture date and exposure order unverified. Story is a new imagined edit, not an event documented in the photographs.",
+      "alt": "The same two unchanged portraits in reverse: eyes raised, then head lowered. She has seen it. Now she cannot look. An imagined reaction, not a record of an incident.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
+    },
+    {
+      "id": "tara-sequence-og",
+      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-sequence-og.png",
+      "sha256": "dd6e6ad55d2afd3584737bc5f46e53740f44d2fe45d357e84aec31edb2554e1f",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Editorial cover by Chloe Starr studio using a complete previously published portrait by Tara Swan; model Chloe Starr. Image is displayed as artist work, not used as a generation or identity reference.",
+      "alt": "Make a horror scene from Tara Swan’s portraits. A fully framed woodland portrait of Chloe Starr beside an invitation to try both shot orders.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
+    }
+  ]
+}

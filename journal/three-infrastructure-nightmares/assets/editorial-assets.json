@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/three-infrastructure-nightmares/",
+  "title": "You rolled back. Why is it still down?",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "retry-loop",
+      "url": "https://chloestarr.me/journal/three-infrastructure-nightmares/assets/retry-loop.png",
+      "sha256": "9abf812abb49f4d0adf80a16c3b91529b11061d4fed540724df119bdeda7d89c",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original explanatory diagram by Chloe Starr editorial studio. Concept from Mike Ulrich, Google SRE chapter22, missed RPC deadlines/retries. Illustrative timing, not a diagnosis of the crowdsourced incident.",
+      "alt": "An illustrative first request continues past a deadline, while a retry begins and competes for capacity. One possible feedback loop from the Google SRE book; no incident timing or diagnosed cause.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/three-infrastructure-nightmares/"
+    },
+    {
+      "id": "editorial-dependency",
+      "url": "https://chloestarr.me/journal/three-infrastructure-nightmares/assets/editorial-dependency.png",
+      "sha256": "c73d52b9fb3f7180d0d29346c898f77e640e881ac7f662ff020eef77ade45853",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original explanatory diagram by Chloe Starr editorial studio. Publishing analogy to undeclared consumers in Sculley et al.,2015,section2. Actual October7 speaker-credit correction inspired the questions; no claim of three publishing errors.",
+      "alt": "An illustrative speaker-name record branches to a film credit, caption and saved description. A publishing checklist inspired by Sculley and colleagues’ undeclared consumers, not three reported errors.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/three-infrastructure-nightmares/"
+    },
+    {
+      "id": "infrastructure-og",
+      "url": "https://chloestarr.me/journal/three-infrastructure-nightmares/assets/infrastructure-og.png",
+      "sha256": "3d429f6d36103c4231b686fb274e1279bd0204a7a86902cf212f6d8f5bc820fa",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original article preview by Chloe Starr editorial studio, illustrative retry intervals. No measurement or diagnosis of the speaker’s incident.",
+      "alt": "You rolled back. Why is it still down? Two orange intervals overlap after a deadline. An illustrative retry loop, with no measured incident data.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/three-infrastructure-nightmares/"
+    }
+  ]
+}

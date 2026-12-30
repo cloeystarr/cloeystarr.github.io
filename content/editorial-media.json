@@ -7881,6 +7881,66 @@
       "height": 630,
       "reviewed": true,
       "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-discovery.png": {
+      "kind": "diagram",
+      "source": "New sequence study by Chloe Starr; finished published photographs by Tara Swan, model Chloe Starr. Posting February13,2019; capture date and exposure order unverified. Story is a new imagined edit, not an event documented in the photographs.",
+      "treatment": "tara-discovery-20261230",
+      "sha256": "bc7fc285322c61176e9425d26c1915d13374f6d75eb89e97fa53c75091ebc378",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-reaction.png": {
+      "kind": "diagram",
+      "source": "New sequence study by Chloe Starr; finished published photographs by Tara Swan, model Chloe Starr. Posting February13,2019; capture date and exposure order unverified. Story is a new imagined edit, not an event documented in the photographs.",
+      "treatment": "tara-reaction-20261230",
+      "sha256": "47df7c2eff1044e7cc6389614f6fa2ef8fc5f5ab41f3f78527e75102806ef74e",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-sequence-og.png": {
+      "kind": "interface",
+      "source": "Editorial cover by Chloe Starr studio using a complete previously published portrait by Tara Swan; model Chloe Starr. Image is displayed as artist work, not used as a generation or identity reference.",
+      "treatment": "tara-sequence-og-20261230",
+      "sha256": "dd6e6ad55d2afd3584737bc5f46e53740f44d2fe45d357e84aec31edb2554e1f",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
+    },
+    "/journal/three-infrastructure-nightmares/assets/retry-loop.png": {
+      "kind": "diagram",
+      "source": "Original explanatory diagram by Chloe Starr editorial studio. Concept from Mike Ulrich, Google SRE chapter22, missed RPC deadlines/retries. Illustrative timing, not a diagnosis of the crowdsourced incident.",
+      "treatment": "retry-loop-20261230",
+      "sha256": "9abf812abb49f4d0adf80a16c3b91529b11061d4fed540724df119bdeda7d89c",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
+    },
+    "/journal/three-infrastructure-nightmares/assets/editorial-dependency.png": {
+      "kind": "diagram",
+      "source": "Original explanatory diagram by Chloe Starr editorial studio. Publishing analogy to undeclared consumers in Sculley et al.,2015,section2. Actual October7 speaker-credit correction inspired the questions; no claim of three publishing errors.",
+      "treatment": "editorial-dependency-20261230",
+      "sha256": "c73d52b9fb3f7180d0d29346c898f77e640e881ac7f662ff020eef77ade45853",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
+    },
+    "/journal/three-infrastructure-nightmares/assets/infrastructure-og.png": {
+      "kind": "interface",
+      "source": "Original article preview by Chloe Starr editorial studio, illustrative retry intervals. No measurement or diagnosis of the speaker’s incident.",
+      "treatment": "infrastructure-og-20261230",
+      "sha256": "3d429f6d36103c4231b686fb274e1279bd0204a7a86902cf212f6d8f5bc820fa",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
     }
   }
 }
