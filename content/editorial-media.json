@@ -7941,6 +7941,36 @@
       "height": 630,
       "reviewed": true,
       "method": "Exact private archive restore inspected at native size; original contextual evidence graphic, no new likeness or film."
+    },
+    "/journal/a-business-card-in-a-manicure/assets/nfc.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Apple CoreNFC background-tag-reading documentation checked December29,2026: notification then user tap on supported iPhone, no automatic browsing or AI.",
+      "treatment": "nfc-20261230-r3",
+      "sha256": "fc82186e1cfe7778b61959c989f55c50f6fd3a764b0f890f54fcfcf281559790",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked graphic, exact private archive restore and native visual review. No new photo, film or source conditioning."
+    },
+    "/journal/a-business-card-in-a-manicure/assets/two-objects.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Chloe’s October5 Cyberglam manicure and November14 DD workshop, documented in the published Two hearts,to go film companion. No matching URL for both keychains assumed; exact Cyberglam venue omitted pending source reconciliation.",
+      "treatment": "two-objects-20261230-r3",
+      "sha256": "afce6e14c0fc1ba3d91cd69f29f9fd2e07c8a7097f55a63fd349b965bc9e8a26",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked graphic, exact private archive restore and native visual review. No new photo, film or source conditioning."
+    },
+    "/journal/a-business-card-in-a-manicure/assets/nfc-og.png": {
+      "kind": "interface",
+      "source": "Chloe Starr editorial studio using the unchanged complete published Cyberglam coil illustration, context/layout only. Original event photographer/nail artist unconfirmed.",
+      "treatment": "nfc-og-20261230-r3",
+      "sha256": "38a65f2fa4af884a8ef44f7801f4d702bbbd8b3a5e1c7ca7d9006d2d5c354ce9",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original source-checked graphic, exact private archive restore and native visual review. No new photo, film or source conditioning."
     }
   }
 }

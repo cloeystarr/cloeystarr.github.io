@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/",
+  "title": "Tap the one with the coil",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "nfc",
+      "url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/assets/nfc.png",
+      "sha256": "fc82186e1cfe7778b61959c989f55c50f6fd3a764b0f890f54fcfcf281559790",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original diagram by Chloe Starr editorial studio. Apple CoreNFC background-tag-reading documentation checked December29,2026: notification then user tap on supported iPhone, no automatic browsing or AI.",
+      "alt": "Illustrative NFC tag offers a website link to a compatible iPhone. The reader chooses whether to tap the notification. The address stays fixed while the website can change.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/"
+    },
+    {
+      "id": "two-objects",
+      "url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/assets/two-objects.png",
+      "sha256": "afce6e14c0fc1ba3d91cd69f29f9fd2e07c8a7097f55a63fd349b965bc9e8a26",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original diagram by Chloe Starr editorial studio. Chloe’s October5 Cyberglam manicure and November14 DD workshop, documented in the published Two hearts,to go film companion. No matching URL for both keychains assumed; exact Cyberglam venue omitted pending source reconciliation.",
+      "alt": "October5: a website link on Chloe’s nail. November14: matching NFC keychains made with Chris at DD’s workshop. Two occasions; the diagram does not assume both keychains share a URL.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/"
+    },
+    {
+      "id": "nfc-og",
+      "url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/assets/nfc-og.png",
+      "sha256": "38a65f2fa4af884a8ef44f7801f4d702bbbd8b3a5e1c7ca7d9006d2d5c354ce9",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Chloe Starr editorial studio using the unchanged complete published Cyberglam coil illustration, context/layout only. Original event photographer/nail artist unconfirmed.",
+      "alt": "Tap the one with the coil. Whole published illustration of Chloe’s hand with the visible orange NFC antenna, beside the article title.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-business-card-in-a-manicure/"
+    }
+  ]
+}
