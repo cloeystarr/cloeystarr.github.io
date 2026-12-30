@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/",
+  "title": "Where did the fire go?",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "missing-transfer",
+      "url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/assets/missing-transfer.png",
+      "sha256": "8fa5921b1b937578a118df53c9e951e1bf1a2ef81e60eea8a1335bea7cbb98f8",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Chloe Starr editorial studio; Part II, The Fire, rough v3, October 13, 2026 review. The lower path is the action requested in the notes; it is not a recovered shot or completed correction.",
+      "alt": "Part II, rough version 3, cuts from a flame to the recipient’s house. The requested action, passing fire to a recognizable recipient, is missing. The lower path is a request, not a recovered shot.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/"
+    },
+    {
+      "id": "one-voice",
+      "url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/assets/one-voice.png",
+      "sha256": "b70f429e0aabee58523634f3629e38bce143bf6a07624e538a4c1ca82aef1cc0",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Chloe Starr editorial studio; The Author, Part I, October 13, 2026 review. Illustrative picture divisions show separate versus continuous dialogue processing; shot lengths and sound levels are not measured here.",
+      "alt": "Schematic, with illustrative picture divisions. Early dialogue was processed in separate pieces at the picture cuts. The approved mix carries one voice through the cuts and lets the music return slowly.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/"
+    },
+    {
+      "id": "og",
+      "url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/assets/pipeline-og-20261230.png",
+      "sha256": "fd2ef662fb096439fb36d0d383715b02d692c26bb30fb8f2edf0495b8710dc2f",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original diagrams and editorial layout by Chloe Starr editorial studio.",
+      "alt": "Where did the fire go?",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-pipeline-is-not-a-folder/"
+    }
+  ]
+}
