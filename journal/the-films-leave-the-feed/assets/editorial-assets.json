@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/the-films-leave-the-feed/",
+  "title": "Type “waffles.” Get the film.",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "three-doors",
+      "url": "https://chloestarr.me/journal/the-films-leave-the-feed/assets/three-doors.png",
+      "sha256": "f86976f7d636c178a64fccc497b39b26543770e64a55895e00a083d7a5bef9de",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original explanatory diagram and layout by Chloe Starr editorial studio; October 17, 2026 publication reconciliation and existing public waffle-film routes. No platform screenshot or third-party artwork copied.",
+      "alt": "Waffles, Chris or October 3 lead to one film record and three routes: the story, original post and YouTube Short.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-films-leave-the-feed/"
+    },
+    {
+      "id": "two-checks",
+      "url": "https://chloestarr.me/journal/the-films-leave-the-feed/assets/two-checks.png",
+      "sha256": "c2a0dbb8ceab0cb640eefadd44a8f23732c89679c7e4a20d9ff72ecbb41f72d9",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Original explanatory diagram and layout by Chloe Starr editorial studio; October 17, 2026 publication reconciliation and existing public waffle-film routes. No platform screenshot or third-party artwork copied.",
+      "alt": "Two separate checks: matching bytes identify a file; a destination record establishes publication. All 16 entries in the October 17, 2026 reconciliation were marked public on YouTube. This is a dated snapshot.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-films-leave-the-feed/"
+    },
+    {
+      "id": "distribution-og",
+      "url": "https://chloestarr.me/journal/the-films-leave-the-feed/assets/distribution-og.png",
+      "sha256": "764dabf2077d4ffbfd0df25b58280eb683c2de04df38a27b0df68ec33db277e8",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original explanatory diagram and layout by Chloe Starr editorial studio; October 17, 2026 publication reconciliation and existing public waffle-film routes. No platform screenshot or third-party artwork copied.",
+      "alt": "Type waffles. Get the film. One working film lookup links the story, original post and Short.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-films-leave-the-feed/"
+    }
+  ]
+}

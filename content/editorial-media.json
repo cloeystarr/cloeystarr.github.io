@@ -7821,6 +7821,36 @@
       "height": 630,
       "reviewed": true,
       "method": "Source-checked original diagram or matching link layout. Native exact private archive restore visually inspected. No new film/likeness render."
+    },
+    "/journal/the-films-leave-the-feed/assets/three-doors.png": {
+      "kind": "diagram",
+      "source": "Original explanatory diagram and layout by Chloe Starr editorial studio; October 17, 2026 publication reconciliation and existing public waffle-film routes. No platform screenshot or third-party artwork copied.",
+      "treatment": "three-doors-20261230",
+      "sha256": "f86976f7d636c178a64fccc497b39b26543770e64a55895e00a083d7a5bef9de",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
+    },
+    "/journal/the-films-leave-the-feed/assets/two-checks.png": {
+      "kind": "diagram",
+      "source": "Original explanatory diagram and layout by Chloe Starr editorial studio; October 17, 2026 publication reconciliation and existing public waffle-film routes. No platform screenshot or third-party artwork copied.",
+      "treatment": "two-checks-20261230",
+      "sha256": "c2a0dbb8ceab0cb640eefadd44a8f23732c89679c7e4a20d9ff72ecbb41f72d9",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
+    },
+    "/journal/the-films-leave-the-feed/assets/distribution-og.png": {
+      "kind": "interface",
+      "source": "Original explanatory diagram and layout by Chloe Starr editorial studio; October 17, 2026 publication reconciliation and existing public waffle-film routes. No platform screenshot or third-party artwork copied.",
+      "treatment": "distribution-og-20261230",
+      "sha256": "764dabf2077d4ffbfd0df25b58280eb683c2de04df38a27b0df68ec33db277e8",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original source-checked explanatory artwork. Exact private archive restore inspected natively. No new film or likeness image."
     }
   }
 }

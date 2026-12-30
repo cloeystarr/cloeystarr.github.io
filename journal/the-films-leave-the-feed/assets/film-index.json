@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "scope": "One public film only; no full archive, private timeline or analytics.",
+  "works": [
+    {
+      "id": "waffle-brunch-2026-10-03",
+      "title": "SF Hospitality Week",
+      "event_date": "2026-10-03",
+      "publication_status_snapshot": "2026-10-17",
+      "cues": [
+        "waffles",
+        "breakfast",
+        "brunch",
+        "Chris",
+        "October 3",
+        "hot day",
+        "San Francisco"
+      ],
+      "routes": {
+        "article": "https://chloestarr.me/journal/waffles-before-the-week/",
+        "original_post": "https://x.com/cloeystarr/status/2106536085820244082",
+        "youtube": "https://www.youtube.com/shorts/JEQWzenjQro"
+      },
+      "credit": "Film by Chloe Starr, with Chris Starr."
+    }
+  ]
+}
