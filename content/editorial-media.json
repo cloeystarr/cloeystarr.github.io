@@ -7761,6 +7761,36 @@
       "height": 1920,
       "reviewed": true,
       "method": "Actual1080x1920 native card inspected, privately archived/restored; complete approved article image and credited story angle; editable layout recipe retained. No new likeness generated."
+    },
+    "/journal/astral-body/assets/two-witnesses.png": {
+      "kind": "diagram",
+      "source": "Chloe Starr editorial studio; Two works by Chloe Starr: the fictional Breath of Fire, within her Prometheus Rising paper, and Poem 35. The diagram compares their different uses of an encounter.",
+      "treatment": "evidence-two-witnesses-20261230",
+      "sha256": "2381f823e7a42f7b7cc8e78719a7f1c6ab2ee745f1d5fe827fb783f647fd51bb",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked diagram or article-specific layout, rendered natively and exact private archive restore visually inspected. No new likeness or film rendering."
+    },
+    "/journal/astral-body/assets/touch.png": {
+      "kind": "diagram",
+      "source": "Chloe Starr editorial studio; Astral Body sound design, from the released production notes and companion transcript. Cue order only: the opening heel strike is slowed to quarter speed, then heard more softly on the other side. No measured interval is implied.",
+      "treatment": "evidence-touch-20261230",
+      "sha256": "cdb85ed7a9bcaf87c55ade089274f0a632b031bab4bdf9f20792097e7ed1e4a4",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original source-checked diagram or article-specific layout, rendered natively and exact private archive restore visually inspected. No new likeness or film rendering."
+    },
+    "/journal/astral-body/assets/astral-og-20261230.png": {
+      "kind": "interface",
+      "source": "Original diagram and editorial layout by Chloe Starr editorial studio.",
+      "treatment": "astral-evidence-og-20261230",
+      "sha256": "4b7571b81b899805abe569bdbaf9643c686bdded92a4b894d1b47b0115d9af28",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original source-checked diagram or article-specific layout, rendered natively and exact private archive restore visually inspected. No new likeness or film rendering."
     }
   }
 }
