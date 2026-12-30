@@ -8101,6 +8101,75 @@
       "height": 630,
       "reviewed": true,
       "method": "Original explanatory vector graphic. No new portrait, generation, reference-input or likeness approval."
+    },
+    "/journal/a-site-from-an-archive/assets/foxglove-greetings.png": {
+      "kind": "diagram",
+      "source": "Two separated openings from Chloe Starr’s xXFoxgloveXx, a Portrait. https://chloestarr.me/enough/foxglove-portrait/. Fictional narration, not private correspondence.",
+      "treatment": "foxglove-greetings-20261230",
+      "sha256": "5ad3212422d9821798df76f36eb6350c456c8a511f4efd67ac621c7349c43038",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original typographic/data graphic from actual published fiction or edit records; native private archive restore inspected. Not a new performance or film frame."
+    },
+    "/journal/a-site-from-an-archive/assets/foxglove-comma.png": {
+      "kind": "diagram",
+      "source": "Chloe Starr, xXFoxgloveXx, a Portrait. A punctuation exercise: the second reading omits the printed comma. Original story unchanged. https://chloestarr.me/enough/foxglove-portrait/.",
+      "treatment": "foxglove-comma-20261230",
+      "sha256": "ff0784304ecf9c70583fbf45b23afccff1ba6a2380b49c2905410ec94486faf8",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original typographic/data graphic from actual published fiction or edit records; native private archive restore inspected. Not a new performance or film frame."
+    },
+    "/journal/a-site-from-an-archive/assets/foxglove-og.png": {
+      "kind": "interface",
+      "source": "Original preview for Hey friendgirl, an essay about Chloe Starr’s fiction and website.",
+      "treatment": "foxglove-og-20261230",
+      "sha256": "9c8c5d4c2999a37185a820154754cccec30db75f99985b9472db74548138b1e6",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original typographic/data graphic from actual published fiction or edit records; native private archive restore inspected. Not a new performance or film frame."
+    },
+    "/journal/out-to-play/assets/out-to-play-title-times.png": {
+      "kind": "diagram",
+      "source": "Out to Play, by Chloe Starr with Chris Starr, October 20, 2026. Published cut’s source manifest and builder: title shots53/70/55frames at24fps, rounded start/end seconds. Source records distinguish title cards from spoken onset.",
+      "treatment": "out-to-play-title-times-20261230",
+      "sha256": "850baf7026eb4c355771866870dc41413f267b311165b5bf5af8bf24fb5dd2c2",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original typographic/data graphic from actual published fiction or edit records; native private archive restore inspected. Not a new performance or film frame."
+    },
+    "/journal/out-to-play/assets/out-to-play-order.png": {
+      "kind": "diagram",
+      "source": "Out to Play, Chloe Starr with Chris Starr, October20,2026. Three consecutive shots compared with a hypothetical reordered text exercise; no recut. Joey Mucha’s championship years confirmed by his own biography.",
+      "treatment": "out-to-play-order-20261230",
+      "sha256": "3923fe73218079a108cc1eb1385de7353a9c25545e41d4392c0b8953c968f77c",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "method": "Original typographic/data graphic from actual published fiction or edit records; native private archive restore inspected. Not a new performance or film frame."
+    },
+    "/journal/out-to-play/assets/out-to-play-og.png": {
+      "kind": "interface",
+      "source": "Original preview of the source-based title timing exercise for Out to Play. No new film or footage.",
+      "treatment": "out-to-play-og-20261230",
+      "sha256": "f5574557629a03012dbd6bc84dd530392196b49f826efebcfb8e8d47f6b20ecd",
+      "width": 1200,
+      "height": 630,
+      "reviewed": true,
+      "method": "Original typographic/data graphic from actual published fiction or edit records; native private archive restore inspected. Not a new performance or film frame."
+    },
+    "/assets/event-stills/5LZ_Z-ANciE.jpg": {
+      "kind": "quoted_source",
+      "sha256": "9b0cef2bf09d71beb91a499cf3ea41cb0b59cb14cdc5f3f645d05ec5414cf78e",
+      "source": "https://www.youtube.com/watch?v=5LZ_Z-ANciE",
+      "reviewed": true,
+      "width": 720,
+      "height": 1280,
+      "method": "Existing public released-film thumbnail, full frame and original visible title retained. Film by Chloe Starr with Chris Starr. No new still extraction, production reference, identity approval or film work."
     }
   }
 }

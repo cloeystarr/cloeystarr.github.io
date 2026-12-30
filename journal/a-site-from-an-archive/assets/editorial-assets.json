@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/a-site-from-an-archive/",
+  "title": "Hey friendgirl.",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "foxglove-greetings",
+      "url": "https://chloestarr.me/journal/a-site-from-an-archive/assets/foxglove-greetings.png",
+      "sha256": "5ad3212422d9821798df76f36eb6350c456c8a511f4efd67ac621c7349c43038",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Two separated openings from Chloe Starr’s xXFoxgloveXx, a Portrait. https://chloestarr.me/enough/foxglove-portrait/. Fictional narration, not private correspondence.",
+      "alt": "Two greetings in Chloe Starr’s fiction. “Hey friendgirl.” The reply begins “Hey! I've been thinking about you a lot, girl.”",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-site-from-an-archive/",
+      "release_scope": "Website and matching editions under existing77repair authority. No separate social post approved."
+    },
+    {
+      "id": "foxglove-comma",
+      "url": "https://chloestarr.me/journal/a-site-from-an-archive/assets/foxglove-comma.png",
+      "sha256": "ff0784304ecf9c70583fbf45b23afccff1ba6a2380b49c2905410ec94486faf8",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Chloe Starr, xXFoxgloveXx, a Portrait. A punctuation exercise: the second reading omits the printed comma. Original story unchanged. https://chloestarr.me/enough/foxglove-portrait/.",
+      "alt": "The words book people, together are compared with a proposed reading without the comma. The graphic distinguishes the original punctuation from the alternate exercise.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-site-from-an-archive/",
+      "release_scope": "Website and matching editions under existing77repair authority. No separate social post approved."
+    },
+    {
+      "id": "foxglove-og",
+      "url": "https://chloestarr.me/journal/a-site-from-an-archive/assets/foxglove-og.png",
+      "sha256": "9c8c5d4c2999a37185a820154754cccec30db75f99985b9472db74548138b1e6",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original preview for Hey friendgirl, an essay about Chloe Starr’s fiction and website.",
+      "alt": "Hey friendgirl. An article about fictional friendship, pseudonyms and a punctuation experiment.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/a-site-from-an-archive/",
+      "release_scope": "Website and matching editions under existing77repair authority. No separate social post approved."
+    }
+  ]
+}

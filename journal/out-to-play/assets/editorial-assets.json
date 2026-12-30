@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/out-to-play/",
+  "title": "Three seconds of ordinary Skee-Ball",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "out-to-play-title-times",
+      "url": "https://chloestarr.me/journal/out-to-play/assets/out-to-play-title-times.png",
+      "sha256": "850baf7026eb4c355771866870dc41413f267b311165b5bf5af8bf24fb5dd2c2",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Out to Play, by Chloe Starr with Chris Starr, October 20, 2026. Published cut’s source manifest and builder: title shots53/70/55frames at24fps, rounded start/end seconds. Source records distinguish title cards from spoken onset.",
+      "alt": "Three title shots in Out to Play last 53, 70 and 55 frames at 24 frames per second. Chris receives just under three seconds before Joey is introduced. Bars share the same scale; intervening footage is omitted.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/out-to-play/",
+      "release_scope": "Website and matching editions under existing77repair authority. No separate social post approved."
+    },
+    {
+      "id": "out-to-play-order",
+      "url": "https://chloestarr.me/journal/out-to-play/assets/out-to-play-order.png",
+      "sha256": "3923fe73218079a108cc1eb1385de7353a9c25545e41d4392c0b8953c968f77c",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "credit": "Out to Play, Chloe Starr with Chris Starr, October20,2026. Three consecutive shots compared with a hypothetical reordered text exercise; no recut. Joey Mucha’s championship years confirmed by his own biography.",
+      "alt": "The existing edit introduces Chris, then Joey as champion, then his winning years. A hypothetical alternate introduces the champion and winning years first. The released film is unchanged.",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/out-to-play/",
+      "release_scope": "Website and matching editions under existing77repair authority. No separate social post approved."
+    },
+    {
+      "id": "out-to-play-og",
+      "url": "https://chloestarr.me/journal/out-to-play/assets/out-to-play-og.png",
+      "sha256": "f5574557629a03012dbd6bc84dd530392196b49f826efebcfb8e8d47f6b20ecd",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Original preview of the source-based title timing exercise for Out to Play. No new film or footage.",
+      "alt": "Three seconds of ordinary Skee-Ball. Chris to Joey: a source-based editing exercise, with the existing film unchanged.",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/out-to-play/",
+      "release_scope": "Website and matching editions under existing77repair authority. No separate social post approved."
+    }
+  ]
+}
