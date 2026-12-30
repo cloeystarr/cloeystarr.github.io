@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
     "anthony-altamore-sent-the-pictures",
@@ -7601,6 +7601,76 @@
       "source": "New AI-assisted reconstructions directed by Chloe Starr after Anthony Altamore’s April 2011 photographs. Original styling, hair and makeup: Emmy Swenson. Cream top credited to 8-Limbs by Erika Ikeler.",
       "method": "New editorial reconstruction. Archive originals and facial geometry remain private. Rear clothing construction proposed.",
       "treatment": "anthony-anthony-podcast-poster-v2"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/emmy-stage-glenn-ross.jpg": {
+      "kind": "quoted_source",
+      "width": 1200,
+      "height": 802,
+      "sha256": "683e91153b020f54b3d19d943ae2190a2bdb4f1f7b1749bc789517344cc32af5",
+      "reviewed": true,
+      "source": "Glenn Ross / Sage Studio",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "anthony-revision-emmy-stage-glenn-ross"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/emmy-inspo-long.png": {
+      "kind": "quoted_source",
+      "width": 413,
+      "height": 734,
+      "sha256": "c00ce33b95fd596a07c41cdd4f6880325a7aa79d9ebd5067ac4aff988288f134",
+      "reviewed": true,
+      "source": "Sage Studio published inspiration selection",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "anthony-revision-emmy-inspo-long"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/emmy-resale-flow.png": {
+      "kind": "diagram",
+      "width": 1200,
+      "height": 1500,
+      "sha256": "29509090a03709845ea673741a0c6adcb208cc8524f4a8e53dd1f1860825c4bc",
+      "reviewed": true,
+      "source": "Original qualitative diagram from Emmy Swenson’s2024interview; source linked",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "anthony-revision-resale-flow"
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-og.png": {
+      "kind": "interface",
+      "width": 1200,
+      "height": 630,
+      "sha256": "a60bc6407c10f8da83e94ff678bfe2c778c74a1833fa1072e62e356bf89969e3",
+      "reviewed": true,
+      "source": "Article-specific OG layout using the exact credited article artwork",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "original-layout-og"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-gold-paper-doll.png": {
+      "kind": "ai_art",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "6f4bf9c3a150fa4d28ddf3f6b6c4674f6ea40399399d71232dbb534513498be2",
+      "reviewed": true,
+      "source": "Andrew Chan",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "andrew-revision-gold-paper-doll"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-lace-paper-doll.png": {
+      "kind": "ai_art",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "6c2dc30620ad1393365bdafeb0c9c22e74d27dd827d111c5e9f2678d7d1b33bb",
+      "reviewed": true,
+      "source": "Andrew Chan",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "andrew-revision-lace-paper-doll"
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-og.png": {
+      "kind": "interface",
+      "width": 1200,
+      "height": 630,
+      "sha256": "92593f3c3b44fc313b153a8158c91649d0edc607f04bfe15142dbf76165c24aa",
+      "reviewed": true,
+      "source": "Article-specific OG layout using the exact credited article artwork",
+      "method": "Exact native editorial artwork or credited published work, reviewed at native and phone sizes in the current author-directed revision. Public source quotations retain their pixels and creators; they are not likeness or generation references.",
+      "treatment": "original-layout-og"
     }
   }
 }

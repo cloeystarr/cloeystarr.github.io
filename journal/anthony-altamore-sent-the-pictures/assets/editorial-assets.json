@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/",
+  "title": "Our LA stylist, backstage at Red Rocks",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "resale-flow",
+      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/emmy-resale-flow.png",
+      "sha256": "29509090a03709845ea673741a0c6adcb208cc8524f4a8e53dd1f1860825c4bc",
+      "width": 1200,
+      "height": 1500,
+      "role": "article-and-distribution",
+      "credit": "Diagram: Chloe Starr’s editorial studio; source: Emmy Swenson’s 2024 interview",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
+    },
+    {
+      "id": "blue",
+      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/anthony-blue-editorial-v1.png",
+      "sha256": "1a48a0a7f0a347d1658f8440fd5e01cdbe24fcc9ac3f24320d9b9ad0414c99d1",
+      "width": 1112,
+      "height": 1415,
+      "role": "article-and-distribution",
+      "credit": "Source photography Anthony Altamore; styling, hair and makeup Emmy Swenson; portraits directed by Chloe Starr",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
+    },
+    {
+      "id": "knit",
+      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/anthony-knit-front-v1.png",
+      "sha256": "5f8353c8f85c72f63fb429a86358a3426fcbf330d4da3b76e2d62b086e6658f4",
+      "width": 1086,
+      "height": 1448,
+      "role": "article-and-distribution",
+      "credit": "Source photography Anthony Altamore; styling, hair and makeup Emmy Swenson; portraits directed by Chloe Starr",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
+    },
+    {
+      "id": "og",
+      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/anthony-og.png",
+      "sha256": "a60bc6407c10f8da83e94ff678bfe2c778c74a1833fa1072e62e356bf89969e3",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "Article-specific OG layout using the exact credited article artwork",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
+    }
+  ]
+}

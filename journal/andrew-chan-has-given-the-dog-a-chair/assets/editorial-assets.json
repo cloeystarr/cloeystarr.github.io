@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/",
+  "title": "The paper-doll version of me",
+  "updated": "2026-12-29",
+  "assets": [
+    {
+      "id": "gold-paper-doll",
+      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-gold-paper-doll.png",
+      "sha256": "6f4bf9c3a150fa4d28ddf3f6b6c4674f6ea40399399d71232dbb534513498be2",
+      "width": 1122,
+      "height": 1402,
+      "role": "article-and-distribution",
+      "credit": "New art directed by Chloe Starr; source photography Andrew Chan",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
+    },
+    {
+      "id": "lace-paper-doll",
+      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-lace-paper-doll.png",
+      "sha256": "6c2dc30620ad1393365bdafeb0c9c22e74d27dd827d111c5e9f2678d7d1b33bb",
+      "width": 1122,
+      "height": 1402,
+      "role": "article-and-distribution",
+      "credit": "New art directed by Chloe Starr; source photography Andrew Chan",
+      "platforms": [
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
+    },
+    {
+      "id": "og",
+      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-og.png",
+      "sha256": "92593f3c3b44fc313b153a8158c91649d0edc607f04bfe15142dbf76165c24aa",
+      "width": 1200,
+      "height": 630,
+      "role": "share-preview",
+      "credit": "New art directed by Chloe Starr; source photography Andrew Chan",
+      "platforms": [
+        "link-preview"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
+    }
+  ]
+}
