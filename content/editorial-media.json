@@ -3688,8 +3688,10 @@
       "width": 3861,
       "height": 2574,
       "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
-      "author_release_approval": "2026-12-17",
-      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+      "method": "Retired from this article and unavailable for reuse under the current image selection.",
+      "release_eligibility": "excluded",
+      "reviewed": false,
+      "reuse_allowed": false
     },
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cardigan-original-2.jpg": {
       "kind": "quoted_source",
@@ -3697,8 +3699,10 @@
       "width": 3682,
       "height": 2455,
       "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
-      "author_release_approval": "2026-12-17",
-      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+      "method": "Retired from this article and unavailable for reuse under the current image selection.",
+      "release_eligibility": "excluded",
+      "reviewed": false,
+      "reuse_allowed": false
     },
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-cardigan-sheet-v1.png": {
       "kind": "ai_photo",
@@ -3727,8 +3731,10 @@
       "width": 2574,
       "height": 3861,
       "source": "Cathy Sunu / Chloe Starr original archive photographs, or Cathy Sunu’s official portfolio and biography: https://www.cathysunu.com/",
-      "author_release_approval": "2026-12-17",
-      "method": "Exact source photograph retained as explicitly selected original evidence beside reconstructed references in the approved article; official artist works retain source integrity. Episode poster is a source-image graphic composition."
+      "method": "Retired from this article and unavailable for reuse under the current image selection.",
+      "release_eligibility": "excluded",
+      "reviewed": false,
+      "reuse_allowed": false
     },
     "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-colorblock-sheet-v2.png": {
       "kind": "ai_photo",
@@ -8501,6 +8507,28 @@
       "height": 1350,
       "reviewed": true,
       "alt": "A diagram of the first cut with performance and titles, then the added narration about a college email.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-flowers.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Cathy Sunu, Austin, November 8, 2012. Her New Tribe, Cathy Sunu, undated. Chloe Starr · Diagram, no scale.",
+      "treatment": "cathy-sunu-and-the-300-pound-fashion-shoot-cathy-flowers-evidence-r1",
+      "sha256": "d2ee9c5d2dc207c90ba45b8897b94598223c862e0e7768842fb5e6848a99e7c7",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "In Chloe’s profile the roses stop above the eye. In the Her New Tribe picture a cluster of blossoms crosses the eye while the earring stays clear. A dotted path shows how moving the flowers could hide the jewelry.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-fold.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Cathy Sunu · McLaren, undated. Paper exercise by Chloe Starr. Illustrative light, no measured setup.",
+      "treatment": "cathy-sunu-and-the-300-pound-fashion-shoot-cathy-fold-evidence-r1",
+      "sha256": "4a4ca193589e1b0c31f1bb29452abed0a019bbc6ab3c02000cc4b6b28684b77c",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "A flat white sheet becomes a ridge with one face toward the window and one turned away. Repeated ridges produce alternating light and shadow. This paper exercise illustrates contrast, not the construction of the McLaren wing.",
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }

@@ -32,6 +32,7 @@ def check(url,where,tag=None):
  if not asset:errors.append(f'{where}: unclassified image {src}');return
  path=ROOT/src.lstrip('/')
  if not path.is_file():errors.append(f'{where}: missing {src}');return
+ if asset.get('release_eligibility')=='excluded' or asset.get('reuse_allowed') is False:errors.append(f'{where}: retired asset is unavailable for reuse: {src}');return
  if hashlib.sha256(path.read_bytes()).hexdigest()!=asset['sha256']:errors.append(f'{where}: reviewed asset changed: {src}')
  in_finder = where in ('software-factories','software-factories source') and tag is not None and tag.get('data-search-result')=='event'
  if asset['kind']=='approved_search_still':
