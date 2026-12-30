@@ -8552,6 +8552,28 @@
       "reviewed": true,
       "alt": "Repeating gaps in wire tighten and close. Below, open loops in the collar bring back the spaces between threads. An analogy from the restyled portrait.",
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-pile.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Amy V. Cooper · 2009 portrait. Chloe Starr · 2026 poetry film. Interpretive diagram, no timing scale.",
+      "treatment": "amy-v-cooper-keeps-changing-the-picture-amy-pile-evidence-r1",
+      "sha256": "850abef651c16308d3c0c06e7117954910550ac177aa2c63539b58ef673adfbb",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "A dress edge fades into a vertical dark plane. Beside it, two schematic impressions mark a horizontal plane. The same material can conceal an edge or register a presence.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-ask.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Amy V. Cooper · July 5, 2023. Attract Clients Fearlessly. Adapted example, no shoot scheduled.",
+      "treatment": "amy-v-cooper-keeps-changing-the-picture-amy-ask-evidence-r2",
+      "sha256": "cd9049da65ce0428e4333ed999b6c87ffd57d97bd561785c6813522e34c4d5cf",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "An open invitation leaves the task, date, location and visual direction unknown. A workable brief identifies each. These are prompts for a proposed collaboration, not a scheduled shoot.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }
