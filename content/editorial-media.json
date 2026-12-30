@@ -8574,6 +8574,28 @@
       "reviewed": true,
       "alt": "An open invitation leaves the task, date, location and visual direction unknown. A workable brief identifies each. These are prompts for a proposed collaboration, not a scheduled shoot.",
       "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-key.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Maserati Style · Chic Metropolitan. Photography Brandon Caffey, Mike Anderson. Portfolio posted July 2016 · schematic.",
+      "treatment": "my-christmas-list-inside-brandon-caffeys-photographs-brandon-key-evidence-r1",
+      "sha256": "05249be7d29d9671dcfefbc5279eca2bb8436fae23959a83f6db0e34baa24c96",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "The opening diagram puts a clear key before indistinct people. After a page turn, two figures and the car become clear. A schematic of the magazine’s change in focus, not a reproduction of its pages.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+    },
+    "/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-years.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Collaboration records · portfolio dates. Berkeley Extension · June 30, 2025. Start, proposal and publication differ.",
+      "treatment": "my-christmas-list-inside-brandon-caffeys-photographs-brandon-years-evidence-r2",
+      "sha256": "f29fcaf3c1d5b1165ba5eb3fe5da2b3043d05ee529f282689e16472f486ba0b3",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Waypoint Homes and Salesforce in 2009 precede a 2014 reshoot proposal and 2016 portfolio publication. Photography correspondence and technical studies both appear in 2020; an Autodesk role starts in 2021. Discrete dated records do not show continuous employment.",
+      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
     }
   }
 }

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/",
+  "title": "The other half of Brandon Caffey’s portfolio",
+  "updated": "2026-12-30",
+  "assets": [
+    {
+      "id": "my-christmas-list-inside-brandon-caffeys-photographs-brandon-key",
+      "url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-key.png",
+      "sha256": "05249be7d29d9671dcfefbc5279eca2bb8436fae23959a83f6db0e34baa24c96",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "The opening diagram puts a clear key before indistinct people. After a page turn, two figures and the car become clear. A schematic of the magazine’s change in focus, not a reproduction of its pages.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Maserati Style · Chic Metropolitan. Photography Brandon Caffey, Mike Anderson. Portfolio posted July 2016 · schematic.",
+      "alt": "The opening diagram puts a clear key before indistinct people. After a page turn, two figures and the car become clear. A schematic of the magazine’s change in focus, not a reproduction of its pages.",
+      "rights": "Original illustrative geometry and adapted editorial example; no photographs, film frames, faces, anatomy, private correspondence or copied website screen. DM Sans SIL OFL included. Existing film remains a publisher link; no new film or music use.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/"
+    },
+    {
+      "id": "my-christmas-list-inside-brandon-caffeys-photographs-brandon-years",
+      "url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-years.png",
+      "sha256": "f29fcaf3c1d5b1165ba5eb3fe5da2b3043d05ee529f282689e16472f486ba0b3",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Waypoint Homes and Salesforce in 2009 precede a 2014 reshoot proposal and 2016 portfolio publication. Photography correspondence and technical studies both appear in 2020; an Autodesk role starts in 2021. Discrete dated records do not show continuous employment.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Collaboration records · portfolio dates. Berkeley Extension · June 30, 2025. Start, proposal and publication differ.",
+      "alt": "Waypoint Homes and Salesforce in 2009 precede a 2014 reshoot proposal and 2016 portfolio publication. Photography correspondence and technical studies both appear in 2020; an Autodesk role starts in 2021. Discrete dated records do not show continuous employment.",
+      "rights": "Original illustrative geometry and adapted editorial example; no photographs, film frames, faces, anatomy, private correspondence or copied website screen. DM Sans SIL OFL included. Existing film remains a publisher link; no new film or music use.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; no type cropping."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/"
+    }
+  ]
+}
