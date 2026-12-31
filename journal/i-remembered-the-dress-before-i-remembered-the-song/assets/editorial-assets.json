@@ -1,47 +1,102 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
-  "title": "I remembered the dress before I remembered the song",
-  "updated": "2026-12-30",
+  "title": "Adam Hootnick, the ESPN filmmaker behind four homes in Omaha",
+  "updated": "2026-12-31",
+  "cover": {
+    "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/adam-hootnick-official-portrait.jpg",
+    "sha256": "93ebcd8b28276aacd4680b78fc67fba77cc833fb18898b247ac1edba838e11ff",
+    "width": 491,
+    "height": 422,
+    "alt": "Adam Hootnick in the unchanged portrait from his official director biography.",
+    "credit": "Adam Hootnick. Portrait from his official biography; photographer and capture date uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Unchanged real source portrait identified by the director’s own biography, capped at native 491px. Replaces AI-assisted artist portrait and Chloe-first cover.",
+    "rights": "Contextual artist identification from his own director biography within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/adam-hootnick-official-portrait.jpg",
+    "sha256": "93ebcd8b28276aacd4680b78fc67fba77cc833fb18898b247ac1edba838e11ff",
+    "width": 491,
+    "height": 422,
+    "alt": "Adam Hootnick in the unchanged portrait from his official director biography.",
+    "credit": "Adam Hootnick. Portrait from his official biography; photographer and capture date uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Unchanged real source portrait identified by the director’s own biography, capped at native 491px. Replaces AI-assisted artist portrait and Chloe-first cover.",
+    "rights": "Contextual artist identification from his own director biography within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
   "assets": [
     {
-      "id": "dreamers-one-second",
-      "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/dreamers-one-second.png",
-      "sha256": "b9ea1b5f6da0aa08dc4619d6ee429e96e60bd12cd4a5d696e333cc95a151bbb4",
+      "id": "watson-place-construction-route",
+      "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/watson-place-construction-route.png",
+      "sha256": "f21d161316be58f80c73c555a0b95d641a3aba3029e49da2b73597bd761dac3e",
       "width": 1080,
       "height": 1350,
+      "alt": "Four Watson Place homes: York-built sections travelled by truck and crane to foundations. Thirty planned homes were not thirty confirmed completions.",
       "role": "original-evidence-graphic",
-      "credit": "Diagram Chloe Starr editorial studio; original video directed by Adam Hootnick for Resonance Interactive. No footage reproduced.",
-      "alt": "A schematic crowd marks Chloe’s identified appearance around 0:30–0:31 of the Dreamers preview. The dots do not reproduce actual crowd positions or audience size.",
+      "credit": "Diagram: Chloe Starr editorial studio. Sources: Nebraska Public Media, August 20, 2025, and HGP’s project page.",
+      "source_urls": [
+        "https://nebraskapublicmedia.org/en/news/news-articles/new-townhomes-rise-in-north-omaha-with-more-to-come/",
+        "https://hgp.build/projects/townhomes-at-watson-place/"
+      ],
+      "rights": "Original text-only process summary of attributed reporting and company project roles. No source photograph or held image used, no architectural-design claim, no investment or completion guarantee. Existing profile repair only, no separate social send.",
       "platforms": [
         "website",
         "LinkedIn",
         "X",
         "Instagram"
       ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
-      "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
+      "release_scope": "Existing article repair only; no separate social send approved."
     },
     {
       "id": "archive-name-search",
       "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/archive-name-search.png",
       "sha256": "1176f87f7f4799dc0df9eeabd01334d43a4c636974423aca614410a7d76e79b7",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "credit": "Diagram Chloe Starr editorial studio, from the source-linked UNT archive account; no archive scan or film still reproduced.",
+      "role": "existing-evidence-diagram",
       "alt": "An actual example of a short KXAS log label, Carter Parents, shows why searching for a person’s name may miss a clip. UNT says footage was supplied to What Carter Lost, not that this particular segment made the cut.",
+      "credit": "Diagram: Chloe Starr editorial studio. Source: UNT Special Collections, September 22, 2017.",
+      "source_urls": [
+        "https://blogs.library.unt.edu/yesterdays-news/2017/09/22/footage-from-kxas-archive-used-in-espn-documentary-what-carter-lost/"
+      ],
       "platforms": [
         "website",
-        "LinkedIn",
-        "X",
-        "Instagram"
+        "Medium",
+        "Substack"
       ],
-      "editorial_status": "final",
+      "editorial_status": "existing-published-selection-retained",
       "article_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
-      "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
+      "reuse_scope": "Matching article context only.",
+      "rights": "Original source-linked illustration of the KXAS log label; not a scan or evidence that this exact segment appeared in the documentary."
+    },
+    {
+      "id": "dreamers-crown-reconstruction",
+      "url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/assets/dreamers-crown-reconstruction.jpg",
+      "sha256": "4eb8f01d04e473108055b133021908f7858fb42168e78eade8a3b913b6999465",
+      "role": "existing-approved-crown-interpretation",
+      "alt": "A blonde woman in a gold tiara and white bow looks up toward the stage, gripping a studded strap over a teal satin dress.",
+      "credit": "AI reconstruction based on the Dreamers preview and period portraits by JonyRose. Model: Chloe Starr.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-E2iUkmWT_o&t=30s"
+      ],
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "editorial_status": "existing-published-selection-retained",
+      "article_url": "https://chloestarr.me/journal/i-remembered-the-dress-before-i-remembered-the-song/",
+      "reuse_scope": "Matching article context only.",
+      "rights": "Existing AI reconstruction based on the Dreamers preview and period photographs by JonyRose; an interpretation rather than recovered film footage."
     }
   ],
-  "source_scope": "Original interview/preview remains publisher-hosted. No media download, new film, music, reference input or likeness. Existing cover concepts/portraits stay only in article discussion; not standalone assets."
+  "source_scope": "Original construction summary and archive-label illustration with named sources; unchanged director biography portrait for contextual identification; existing covered crown reconstruction credited separately from the Dreamers preview. No source photograph of Watson Place reproduced."
 }
