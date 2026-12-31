@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/tiffany-stewart-underground-runway/",
+  "title": "Tiffany Stewart’s runway was also a classroom",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/assets/editorial/artist-revisions-20261217/tiffany-stewart-source.jpg",
+    "sha256": "76cf883503981c665bb2bea7d97e6701dfe26d1775e5aed644a94cd11539d4f0",
+    "credit": "Tiffany Stewart. From her linked professional profile; separate photographer unlisted.",
+    "alt": "Tiffany Stewart",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
+  "assets": [
+    {
+      "id": "tiffany-stewart-underground-runway-tiffany-space",
+      "url": "https://chloestarr.me/journal/tiffany-stewart-underground-runway/assets/tiffany-space.png",
+      "sha256": "fce8389ef902a476d7fa39bec0c09cd7c000baa018e8931f02c264fdd25e5e83",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Underground Runway’s undated editorial guidelines request six photographs, at least three looks, contributor portfolio links and individual garment credits. The diagram is a reading of the historical guidelines, not a current submission invitation.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Underground Runway · editorial submissions. Undated historical guidelines. Not an open call or the 2018 destination.",
+      "alt": "Underground Runway’s undated editorial guidelines request six photographs, at least three looks, contributor portfolio links and individual garment credits. The diagram is a reading of the historical guidelines, not a current submission invitation.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tiffany-stewart-underground-runway/"
+    },
+    {
+      "id": "tiffany-stewart-underground-runway-tiffany-bills",
+      "url": "https://chloestarr.me/journal/tiffany-stewart-underground-runway/assets/tiffany-bills.png",
+      "sha256": "4876f9f40f2ab8c56ad7799af7fd9860f839caa0cda9ec2c414344853d1b59e5",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Civilized took place at Vessel Gallery on November 21, 2013 at 7 pm. A November 25 news post credits Tiffany Stewart with styling For Here or To Go. A December 2 post describes a Mills MBA marketing collaboration. Post dates do not establish shoot or class dates.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Vessel Gallery · Past Exhibits 2013. Underground Runway · news archive 2013. One performance date; two publication dates.",
+      "alt": "Civilized took place at Vessel Gallery on November 21, 2013 at 7 pm. A November 25 news post credits Tiffany Stewart with styling For Here or To Go. A December 2 post describes a Mills MBA marketing collaboration. Post dates do not establish shoot or class dates.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tiffany-stewart-underground-runway/"
+    }
+  ]
+}

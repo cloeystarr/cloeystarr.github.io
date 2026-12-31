@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/ali-sohrab-gives-the-portrait-a-cover-story/",
+  "title": "Who picks the pictures for Ali Sohrab’s magazine?",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/assets/editorial/artist-revisions-20261217/ali-sohrab-source.jpg",
+    "sha256": "cd7a16a5e91e6ea548805ec1ac78844c79f5bb0ea44321b8df53ce27322b6440",
+    "credit": "Ali Sohrab. From his official biography; separate photographer unlisted.",
+    "alt": "Ali Sohrab",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
+  "assets": [
+    {
+      "id": "ali-sohrab-gives-the-portrait-a-cover-story-ali-credits",
+      "url": "https://chloestarr.me/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/ali-credits.png",
+      "sha256": "425fccc8e3fbb5f68ee4005f97ffc9c775ad4959c1d23f2f493a99f176885f37",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Both listed Ali Sohrab packages include the originals. The Gold portfolio client selects eight photos for retouching. The I AM ALFA team selects up to seven for a cover feature.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Ali Sohrab Photography · pricing page. Offers observed December 30, 2026. Same listed price; no payment inferred.",
+      "alt": "Both listed Ali Sohrab packages include the originals. The Gold portfolio client selects eight photos for retouching. The I AM ALFA team selects up to seven for a cover feature.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/ali-sohrab-gives-the-portrait-a-cover-story/"
+    },
+    {
+      "id": "ali-sohrab-gives-the-portrait-a-cover-story-ali-edit",
+      "url": "https://chloestarr.me/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/ali-edit.png",
+      "sha256": "5fb0c094fed8296e0569554cd6e05aeb1bb109a0eec8470926212228e08c7061",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Chloe selected Ali’s proofs in August 2015. The 2026 character studies retain the photographed curls and silver eye makeup while reimagining the wardrobe. The studies are new interpretations, not previously unseen proofs.",
+      "credit": "Original diagram by Chloe Starr editorial studio. BAM Studio proof delivery · August 2015. Chloe Starr · 2026 character studies. Diagram of decisions, no proof reproduced.",
+      "alt": "Chloe selected Ali’s proofs in August 2015. The 2026 character studies retain the photographed curls and silver eye makeup while reimagining the wardrobe. The studies are new interpretations, not previously unseen proofs.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/ali-sohrab-gives-the-portrait-a-cover-story/"
+    }
+  ]
+}

@@ -1,8 +1,16 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/amy-v-cooper-keeps-changing-the-picture/",
-  "title": "Amy V. Cooper’s velvet is on the floor",
+  "title": "Amy V. Cooper, from MTV portraits to an all-women agency",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-cooper-source-portrait.jpg",
+    "sha256": "36cc42d63f13607de2fde100429cfc423d2977f0fbafbb2ba8046f020420dbdf",
+    "credit": "Amy V. Cooper. Photography Amanda Hoffman, via CanvasRebel, September 2022.",
+    "alt": "Amy V. Cooper, in the portrait accompanying her 2022 CanvasRebel interview.",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
   "assets": [
     {
       "id": "amy-v-cooper-keeps-changing-the-picture-amy-pile",
@@ -17,42 +25,40 @@
       "rights": "Original illustrative geometry and adapted editorial example; no photographs, film frames, faces, anatomy, private correspondence or copied website screen. DM Sans SIL OFL included. Existing film remains a publisher link; no new film or music use.",
       "platforms": [
         "website",
-        "LinkedIn",
-        "X",
-        "Instagram"
+        "Medium",
+        "Substack"
       ],
       "formats": [
         {
           "width": 1080,
           "height": 1350,
-          "crop": "Full frame; no type cropping."
+          "crop": "Full frame"
         }
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/amy-v-cooper-keeps-changing-the-picture/"
     },
     {
-      "id": "amy-v-cooper-keeps-changing-the-picture-amy-ask",
-      "url": "https://chloestarr.me/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-ask.png",
-      "sha256": "cd9049da65ce0428e4333ed999b6c87ffd57d97bd561785c6813522e34c4d5cf",
+      "id": "amy-v-cooper-keeps-changing-the-picture-amy-career",
+      "url": "https://chloestarr.me/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-career.png",
+      "sha256": "e8c76a7c2ad8a68f05e660ecd8f5b0b14f1964ce29b5b2bf4a1890e4c67c8b37",
       "width": 1080,
       "height": 1350,
       "role": "original-evidence-graphic",
-      "angle": "An open invitation leaves the task, date, location and visual direction unknown. A workable brief identifies each. These are prompts for a proposed collaboration, not a scheduled shoot.",
-      "credit": "Original diagram by Chloe Starr editorial studio. Amy V. Cooper · July 5, 2023. Attract Clients Fearlessly. Adapted example, no shoot scheduled.",
-      "alt": "An open invitation leaves the task, date, location and visual direction unknown. A workable brief identifies each. These are prompts for a proposed collaboration, not a scheduled shoot.",
-      "rights": "Original illustrative geometry and adapted editorial example; no photographs, film frames, faces, anatomy, private correspondence or copied website screen. DM Sans SIL OFL included. Existing film remains a publisher link; no new film or music use.",
+      "angle": "Amy V. Cooper made MTV portraits, commissioned photography as an art buyer, represented makers at Trove, then advised creative professionals. Dated examples overlap and do not mark job start or end dates.",
+      "credit": "Original diagram by Chloe Starr editorial studio. MTV / Getty 2006 · Jejune interview 2018. APA March 2021 · Amy Cooper workshop 2024. Examples of roles; not job start/end dates.",
+      "alt": "Amy V. Cooper made MTV portraits, commissioned photography as an art buyer, represented makers at Trove, then advised creative professionals. Dated examples overlap and do not mark job start or end dates.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
       "platforms": [
         "website",
-        "LinkedIn",
-        "X",
-        "Instagram"
+        "Medium",
+        "Substack"
       ],
       "formats": [
         {
           "width": 1080,
           "height": 1350,
-          "crop": "Full frame; no type cropping."
+          "crop": "Full frame"
         }
       ],
       "editorial_status": "final",

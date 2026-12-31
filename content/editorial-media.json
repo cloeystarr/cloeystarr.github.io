@@ -8558,13 +8558,13 @@
     "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-pile.png": {
       "kind": "diagram",
       "source": "Original diagram by Chloe Starr editorial studio. Amy V. Cooper · 2009 portrait. Chloe Starr · 2026 poetry film. Interpretive diagram, no timing scale.",
-      "treatment": "amy-v-cooper-keeps-changing-the-picture-amy-pile-evidence-r1",
+      "treatment": "amy-v-cooper-keeps-changing-the-picture-amy-pile-artist-first",
       "sha256": "850abef651c16308d3c0c06e7117954910550ac177aa2c63539b58ef673adfbb",
       "width": 1080,
       "height": 1350,
       "reviewed": true,
       "alt": "A dress edge fades into a vertical dark plane. Beside it, two schematic impressions mark a horizontal plane. The same material can conceal an edge or register a presence.",
-      "method": "Original explanatory diagram, dated cited sources and explicit author interpretation; no photography, music, archive frame or private data used."
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
     },
     "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-ask.png": {
       "kind": "diagram",
@@ -9352,6 +9352,61 @@
       "reviewed": true,
       "alt": "A floating rose hat and a pair of teacups.",
       "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/amy-v-cooper-keeps-changing-the-picture/assets/amy-career.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. MTV / Getty 2006 · Jejune interview 2018. APA March 2021 · Amy Cooper workshop 2024. Examples of roles; not job start/end dates.",
+      "treatment": "amy-v-cooper-keeps-changing-the-picture-amy-career-artist-first",
+      "sha256": "e8c76a7c2ad8a68f05e660ecd8f5b0b14f1964ce29b5b2bf4a1890e4c67c8b37",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Amy V. Cooper made MTV portraits, commissioned photography as an art buyer, represented makers at Trove, then advised creative professionals. Dated examples overlap and do not mark job start or end dates.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/ali-credits.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Ali Sohrab Photography · pricing page. Offers observed December 30, 2026. Same listed price; no payment inferred.",
+      "treatment": "ali-sohrab-gives-the-portrait-a-cover-story-ali-credits-artist-first",
+      "sha256": "425fccc8e3fbb5f68ee4005f97ffc9c775ad4959c1d23f2f493a99f176885f37",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Both listed Ali Sohrab packages include the originals. The Gold portfolio client selects eight photos for retouching. The I AM ALFA team selects up to seven for a cover feature.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/ali-sohrab-gives-the-portrait-a-cover-story/assets/ali-edit.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. BAM Studio proof delivery · August 2015. Chloe Starr · 2026 character studies. Diagram of decisions, no proof reproduced.",
+      "treatment": "ali-sohrab-gives-the-portrait-a-cover-story-ali-edit-artist-first",
+      "sha256": "5fb0c094fed8296e0569554cd6e05aeb1bb109a0eec8470926212228e08c7061",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Chloe selected Ali’s proofs in August 2015. The 2026 character studies retain the photographed curls and silver eye makeup while reimagining the wardrobe. The studies are new interpretations, not previously unseen proofs.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-space.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Underground Runway · editorial submissions. Undated historical guidelines. Not an open call or the 2018 destination.",
+      "treatment": "tiffany-stewart-underground-runway-tiffany-space-artist-first",
+      "sha256": "fce8389ef902a476d7fa39bec0c09cd7c000baa018e8931f02c264fdd25e5e83",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Underground Runway’s undated editorial guidelines request six photographs, at least three looks, contributor portfolio links and individual garment credits. The diagram is a reading of the historical guidelines, not a current submission invitation.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/tiffany-stewart-underground-runway/assets/tiffany-bills.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Vessel Gallery · Past Exhibits 2013. Underground Runway · news archive 2013. One performance date; two publication dates.",
+      "treatment": "tiffany-stewart-underground-runway-tiffany-bills-artist-first",
+      "sha256": "4876f9f40f2ab8c56ad7799af7fd9860f839caa0cda9ec2c414344853d1b59e5",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Civilized took place at Vessel Gallery on November 21, 2013 at 7 pm. A November 25 news post credits Tiffany Stewart with styling For Here or To Go. A December 2 post describes a Mills MBA marketing collaboration. Post dates do not establish shoot or class dates.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
     }
   }
 }
