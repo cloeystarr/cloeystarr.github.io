@@ -1,8 +1,24 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/",
-  "title": "Larry Castillo had a camera he wanted to get wet",
+  "title": "Why does Larry Castillo’s mermaid need an inner tube?",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/assets/larry-mermaid-source.jpg",
+    "sha256": "bcd8d1d4273e8967f7fa92addc0d596043310bf501936a5b8fc5620402cae3da",
+    "credit": "Angela Zumwalt. Photograph: Larry Castillo, published in Austin Monthly, June 2021.",
+    "alt": "Angela Zumwalt in a silicone mermaid tail, reclining on a yellow Lions Club tube with one hand in the water. Photograph by Larry Castillo.",
+    "crop": "Full frame, original proportions",
+    "reason": "The exact photograph criticized by the headline and opening; bounded same-article linked website preview, no standalone campaign.",
+    "rights": "Existing approved studio art or bounded credited same-article linked website preview only. No standalone third-party promotion or license expansion."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/hollywood-was-the-plan-larry-castillo/assets/larry-official-about.jpg",
+    "sha256": "12389e348ec393ee59c62e557bbdbc8b2fc89ed47e9010774f8c094392594c8d",
+    "credit": "Larry Castillo. Montage from his official About page. Individual photographers and dates are unlisted.",
+    "alt": "Five portraits of Larry Castillo, including views of him holding a camera.",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
   "assets": [
     {
       "id": "hollywood-was-the-plan-larry-castillo-larry-depth",

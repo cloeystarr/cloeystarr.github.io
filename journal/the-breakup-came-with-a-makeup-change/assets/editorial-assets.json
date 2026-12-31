@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/the-breakup-came-with-a-makeup-change/",
+  "title": "The part of Snowbird Coffee that wouldn’t fit in a bottle",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/the-breakup-came-with-a-makeup-change/assets/snowbird-interior.jpg",
+    "sha256": "cb39fd4c598a09eeaafaaaef319994060f96a82cdc08621126882568557bded9",
+    "credit": "Snowbird Coffee in 2014. Photograph: Molly DeCoudreaux for Sprudge.",
+    "alt": "Quoted source photograph of Snowbird's wooden tables, blue wall, film posters and people with laptops.",
+    "crop": "Full frame, original proportions",
+    "reason": "The room and its occupants are the subject of the opening and the bottle-to-café story; full frame, credited same-article context.",
+    "rights": "Existing approved studio art or bounded credited same-article linked website preview only. No standalone third-party promotion or license expansion."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/the-breakup-came-with-a-makeup-change/assets/eugene-portrait-treatment.jpg",
+    "sha256": "adb12e6ecae6bebe837db5095e6dacef222b3fb62781c487dba5c8309296e90c",
+    "credit": "Eugene Kim at Snowbird in 2014. Photograph: Molly DeCoudreaux for Sprudge.",
+    "alt": "Eugene Kim smiling in an apron at Snowbird, with a landscape painting on the blue wall behind him.",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
+  "assets": [
+    {
+      "id": "the-breakup-came-with-a-makeup-change-eugene-endings",
+      "url": "https://chloestarr.me/journal/the-breakup-came-with-a-makeup-change/assets/eugene-endings.png",
+      "sha256": "dc547bcc7aafe2bbb42d40c642a6c8aff19509a5e4034c5cb734a18ddd153954",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "A comparison of two fictional stories. In 2014, a character learns of a betrayal and two women leave together. In Gotta Eat (2026), ICE agents threaten a restaurant owner and neighbors step in.",
+      "credit": "Original diagram by Chloe Starr editorial studio. EugeneSB · delivered film, 2014. Beatrock Music · February 6, 2026 synopsis. Fiction, not Chloe’s personal breakup history.",
+      "alt": "A comparison of two fictional stories. In 2014, a character learns of a betrayal and two women leave together. In Gotta Eat (2026), ICE agents threaten a restaurant owner and neighbors step in.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/the-breakup-came-with-a-makeup-change/"
+    }
+  ]
+}

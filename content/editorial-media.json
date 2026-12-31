@@ -9474,6 +9474,61 @@
       "reviewed": true,
       "alt": "In the French Press photograph, coffee beans spell the name of a brewing method. In April 2026, Pipp prototypes demonstrated a way to brew coffee repeatedly. The comparison is editorial, not Cody’s stated theory of his career.",
       "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Andrew Chan’s own developer portfolio; photographer uncredited.",
+      "sha256": "5de1187993d1b3ef5008d942bcb58bb933b1c556997d81d65bbc1bb58c8679be",
+      "width": 800,
+      "height": 800,
+      "reviewed": true,
+      "rights": "Bounded in-article identification and criticism, not owner license. No standalone promotion, external cover or generator input.",
+      "method": "Exact published pixels, contextual use assessment in private source. No retouch or new likeness.",
+      "alt": "Andrew Chan in a checked shirt, eyes squeezed shut and ice cream across his face."
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-image-work.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Austin Monthly · Andrew’s own portfolio. Scott Streit’s team credit · YETI customizer. No sole-author or individual-role claim.",
+      "treatment": "andrew-chan-has-given-the-dog-a-chair-andrew-image-work-artist-first",
+      "sha256": "1e3433093c9141c7c4e4851cbd4abebf0a62fb1cd92c744a1e313d054c7a1ef1",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Andrew Chan photographed a paper-doll spread in 2012. In 2017 his first website featured his photography. YETI’s AI Photo Conversion team credit names him alongside five colleagues.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/the-breakup-came-with-a-makeup-change/assets/eugene-endings.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. EugeneSB · delivered film, 2014. Beatrock Music · February 6, 2026 synopsis. Fiction, not Chloe’s personal breakup history.",
+      "treatment": "the-breakup-came-with-a-makeup-change-eugene-endings-artist-first",
+      "sha256": "dc547bcc7aafe2bbb42d40c642a6c8aff19509a5e4034c5cb734a18ddd153954",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "A comparison of two fictional stories. In 2014, a character learns of a betrayal and two women leave together. In Gotta Eat (2026), ICE agents threaten a restaurant owner and neighbors step in.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-official-about.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.larrycastillophotography.com/about",
+      "sha256": "12389e348ec393ee59c62e557bbdbc8b2fc89ed47e9010774f8c094392594c8d",
+      "width": 1186,
+      "height": 865,
+      "reviewed": true,
+      "rights": "Bounded in-article identification and criticism, not owner license. No standalone promotion, external cover or generator input.",
+      "method": "Exact published pixels, contextual use assessment in private source. No retouch or new likeness.",
+      "alt": "Five portraits of Larry Castillo, including views of him holding a camera."
+    },
+    "/journal/hollywood-was-the-plan-larry-castillo/assets/larry-mermaid-source.jpg": {
+      "kind": "quoted_source",
+      "source": "https://www.austinmonthly.com/the-famous-mermaids-of-san-marcos/",
+      "sha256": "bcd8d1d4273e8967f7fa92addc0d596043310bf501936a5b8fc5620402cae3da",
+      "width": 1600,
+      "height": 2000,
+      "reviewed": true,
+      "rights": "Bounded in-article identification and criticism, not owner license. No standalone promotion, external cover or generator input.",
+      "method": "Exact published pixels, contextual use assessment in private source. No retouch or new likeness.",
+      "alt": "Angela Zumwalt in a silicone mermaid tail, reclining on a yellow Lions Club tube with one hand in the water. Photograph by Larry Castillo."
     }
   }
 }

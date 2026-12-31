@@ -1,9 +1,51 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/",
-  "title": "The paper-doll version of me",
-  "updated": "2026-12-29",
+  "title": "Andrew Chan, from paper dolls to YETI’s photo customizer",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-gold-paper-doll.png",
+    "sha256": "6f4bf9c3a150fa4d28ddf3f6b6c4674f6ea40399399d71232dbb534513498be2",
+    "credit": "The gold paper doll. New art directed by Chloe Starr; source photography Andrew Chan.",
+    "alt": "The gold paper doll. New art directed by Chloe Starr; source photography Andrew Chan.",
+    "crop": "Full frame, original proportions",
+    "reason": "Approved paper-doll artwork makes the historical format in the headline immediately visible.",
+    "rights": "Existing approved studio art or bounded credited same-article linked website preview only. No standalone third-party promotion or license expansion."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-portrait.jpg",
+    "sha256": "5de1187993d1b3ef5008d942bcb58bb933b1c556997d81d65bbc1bb58c8679be",
+    "credit": "Andrew Chan. Portrait from his own developer portfolio. Photographer and date unlisted.",
+    "alt": "Andrew Chan in a checked shirt, eyes squeezed shut and ice cream across his face.",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
   "assets": [
+    {
+      "id": "andrew-chan-has-given-the-dog-a-chair-andrew-image-work",
+      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-image-work.png",
+      "sha256": "1e3433093c9141c7c4e4851cbd4abebf0a62fb1cd92c744a1e313d054c7a1ef1",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Andrew Chan photographed a paper-doll spread in 2012. In 2017 his first website featured his photography. YETI’s AI Photo Conversion team credit names him alongside five colleagues.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Austin Monthly · Andrew’s own portfolio. Scott Streit’s team credit · YETI customizer. No sole-author or individual-role claim.",
+      "alt": "Andrew Chan photographed a paper-doll spread in 2012. In 2017 his first website featured his photography. YETI’s AI Photo Conversion team credit names him alongside five colleagues.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
+    },
     {
       "id": "gold-paper-doll",
       "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-gold-paper-doll.png",
@@ -35,36 +77,7 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
-    },
-    {
-      "id": "og",
-      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-og.png",
-      "sha256": "92593f3c3b44fc313b153a8158c91649d0edc607f04bfe15142dbf76165c24aa",
-      "width": 1200,
-      "height": 630,
-      "role": "share-preview",
-      "credit": "New art directed by Chloe Starr; source photography Andrew Chan",
-      "platforms": [
-        "link-preview"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
-    },
-    {
-      "id": "reader-card",
-      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/reader-story-card.png",
-      "sha256": "bccd8292576a0423e87feb119969806756d76651b199368db1ed0f79cc892e95",
-      "width": 1080,
-      "height": 1920,
-      "role": "article-reader-share-card",
-      "credit": "Paper-doll art directed by Chloe Starr. Source photography Andrew Chan.",
-      "alt": "The paper-doll version of me. Paper-doll art directed by Chloe Starr. Source photography Andrew Chan.",
-      "platforms": [
-        "Instagram Story"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/",
-      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
-  ]
+  ],
+  "historical_variants": "Earlier title-bearing previews remain in the prior publication record; they are not current distribution exports."
 }
