@@ -9430,6 +9430,28 @@
       "reviewed": true,
       "alt": "A schematic wide frame contains tall vertical tree trunks and a low hammock. An orange rectangle marks a hypothetical closer view. That crop would emphasize the dress while losing most of the tall trees. This is an editorial interpretation of A Sea of Love’s photograph, not an alternative photograph made by the studio.",
       "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-visitor.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. The Venusian · Oliver Caspersen · 2017. Approximate cues; paraphrased dialogue. Diagram, no film images or sound.",
+      "treatment": "oliver-caspersen-has-another-part-for-me-oliver-visitor-artist-first",
+      "sha256": "8e95d18c715fed5880d86c9e7b14b7a8a4c54e0b9d47c2a83534eb85a605c25b",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Approximate scene cues from The Venusian. Around 8:59 the farmer asks to go with the visitor. Around 10:31 he invites the visitor to stay. Around 11:24 he accuses the visitor of lying. The invitation changes as the farmer’s relationship to his reader changes.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-roles.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Michael Zaiko Hall · official film portfolio. Fear Blood and Gold · published film credits. Selected roles; complete credits in sources.",
+      "treatment": "oliver-caspersen-has-another-part-for-me-oliver-roles-artist-first",
+      "sha256": "f396369663f2a97dd8f81501d17851079a2c182295d084a2106b3aef522b7de8",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Michael Zaiko Hall directed Carrion, which Oliver Caspersen produced and acted in as Jonathan. Oliver wrote, directed, produced and played Oscar Malle in Fear Blood and Gold; Michael is credited with cinematography. Selected roles, not a complete crew list.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
     }
   }
 }

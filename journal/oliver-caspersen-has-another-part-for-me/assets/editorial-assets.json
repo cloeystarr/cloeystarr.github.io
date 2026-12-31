@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/oliver-caspersen-has-another-part-for-me/",
+  "title": "Oliver Caspersen found a reader from Venus",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-caspersen.jpg",
+    "sha256": "4ff5943690d81e35f4479dbd0a041a48fb90af5cd3ee75b172bb8887a821f5be",
+    "credit": "Oliver Caspersen. Portrait image supplied with his July 8, 2024 interview; image credit: morphiakun ltd. Source.",
+    "alt": "Oliver Caspersen. Portrait image supplied with his July 8, 2024 interview; image credit: morphiakun ltd.",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
+  "assets": [
+    {
+      "id": "oliver-caspersen-has-another-part-for-me-oliver-visitor",
+      "url": "https://chloestarr.me/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-visitor.png",
+      "sha256": "8e95d18c715fed5880d86c9e7b14b7a8a4c54e0b9d47c2a83534eb85a605c25b",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Approximate scene cues from The Venusian. Around 8:59 the farmer asks to go with the visitor. Around 10:31 he invites the visitor to stay. Around 11:24 he accuses the visitor of lying. The invitation changes as the farmer’s relationship to his reader changes.",
+      "credit": "Original diagram by Chloe Starr editorial studio. The Venusian · Oliver Caspersen · 2017. Approximate cues; paraphrased dialogue. Diagram, no film images or sound.",
+      "alt": "Approximate scene cues from The Venusian. Around 8:59 the farmer asks to go with the visitor. Around 10:31 he invites the visitor to stay. Around 11:24 he accuses the visitor of lying. The invitation changes as the farmer’s relationship to his reader changes.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/oliver-caspersen-has-another-part-for-me/"
+    },
+    {
+      "id": "oliver-caspersen-has-another-part-for-me-oliver-roles",
+      "url": "https://chloestarr.me/journal/oliver-caspersen-has-another-part-for-me/assets/oliver-roles.png",
+      "sha256": "f396369663f2a97dd8f81501d17851079a2c182295d084a2106b3aef522b7de8",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Michael Zaiko Hall directed Carrion, which Oliver Caspersen produced and acted in as Jonathan. Oliver wrote, directed, produced and played Oscar Malle in Fear Blood and Gold; Michael is credited with cinematography. Selected roles, not a complete crew list.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Michael Zaiko Hall · official film portfolio. Fear Blood and Gold · published film credits. Selected roles; complete credits in sources.",
+      "alt": "Michael Zaiko Hall directed Carrion, which Oliver Caspersen produced and acted in as Jonathan. Oliver wrote, directed, produced and played Oscar Malle in Fear Blood and Gold; Michael is credited with cinematography. Selected roles, not a complete crew list.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/oliver-caspersen-has-another-part-for-me/"
+    }
+  ]
+}

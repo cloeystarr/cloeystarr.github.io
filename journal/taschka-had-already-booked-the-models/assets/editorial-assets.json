@@ -1,8 +1,16 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/",
-  "title": "Taschka Turnquist’s other credit",
+  "title": "Taschka Turnquist’s fashion pictures are character design",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/taschka-had-already-booked-the-models/assets/artist-portrait.jpg",
+    "sha256": "61e3569dd4569caa0ba63b3e572b94c0e1a406b0fe78ecab15b95b5c7dba5d76",
+    "credit": "Taschka Turnquist. Portrait on Taschka’s official biography; separate photographer uncredited.",
+    "alt": "Taschka Turnquist, from her official biography",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
   "assets": [
     {
       "id": "taschka-had-already-booked-the-models-taschka-credits",

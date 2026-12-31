@@ -1,8 +1,16 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/",
-  "title": "Who took the producer’s picture?",
+  "title": "Mark Sandstorm photographed the man who taught him to make records",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/assets/mark-portrait.jpg",
+    "sha256": "388a8dd9967efb909f7b9328c1e19416b421bdcdbd09142d1ca27ea8ef1db5ad",
+    "credit": "Mark Sandstorm. Portrait from his verified profile; photographer uncredited.",
+    "alt": "Mark Sandstorm, from his verified Instagram profile",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
   "assets": [
     {
       "id": "mark-mentor-and-subject",
@@ -60,6 +68,5 @@
       "article_url": "https://chloestarr.me/journal/mark-sandstorm-before-the-music-starts/",
       "release_scope": "Existing77website correction and matching native article only; separate social send unapproved."
     }
-  ],
-  "source_scope": "Existing credited photographs and accepted studies remain in article discussion only. No new portrait/reference approval, standalone source-photograph reuse, music, film, medical outcome or booking claim."
+  ]
 }
