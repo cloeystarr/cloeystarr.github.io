@@ -7,7 +7,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from collections import defaultdict, Counter
-import hashlib,json,re,subprocess,sys
+import datetime,hashlib,json,re,subprocess,sys
 
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=json.loads((ROOT/'content/editorial-media.json').read_text())
@@ -25,6 +25,27 @@ def normal(url):
  if p.netloc and p.netloc!='chloestarr.me':return None
  return '/'+unquote(p.path).lstrip('/')
 errors=[];counts=Counter();use=defaultdict(set)
+def public_approval_errors(value, path='$'):
+ if isinstance(value, dict):
+  for key, item in value.items():
+   child = path + '/' + str(key)
+   if key == 'author_release_approval':
+    valid_date = False
+    if isinstance(item, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}(?:T[0-9:.+Z-]+)?', item):
+     try:
+      datetime.datetime.fromisoformat(item.replace('Z', '+00:00'))
+      valid_date = True
+     except ValueError:
+      pass
+    if not valid_date:
+     yield child + ': conversational approval evidence belongs in the private record'
+   else:
+    yield from public_approval_errors(item, child)
+ elif isinstance(value, list):
+  for index, item in enumerate(value):
+   yield from public_approval_errors(item, path + '/' + str(index))
+for metadata_name in ['content/editorial-additions.json', 'content/editorial-media.json']:
+ errors.extend(metadata_name + ':' + issue for issue in public_approval_errors(json.loads((ROOT/metadata_name).read_text())))
 def check(url,where,tag=None):
  src=normal(url)
  if src is None:errors.append(f'{where}: remote inline image needs a local reviewed record: {url}');return

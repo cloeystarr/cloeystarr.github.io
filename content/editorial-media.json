@@ -5163,56 +5163,49 @@
       "source": "Exact frame from approved Time to Pretend master a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6. New AI-assisted performance. Original photographic references JonyRose.",
       "sha256": "05a2aaa43b9460aba9cd201ada2841cac87999ee3d8d6096b6e0e16815110331",
       "width": 1080,
-      "height": 1350,
-      "author_release_approval": "Approved revision 2 in current conversation"
+      "height": 1350
     },
     "/journal/i-gave-myself-the-window/assets/jonyrose-silver-original.jpg": {
       "kind": "quoted_source",
       "source": "JonyRose historical silver-dress photograph. Wardrobe Pink B Couture. Exact original, no edit.",
       "sha256": "bb2cea261ae5b7c3ba358fe9ef90efcc83226cd9913c5eb0ec26c05bdb49c597",
       "width": 360,
-      "height": 558,
-      "author_release_approval": "Approved revision 2 in current conversation"
+      "height": 558
     },
     "/journal/i-gave-myself-the-window/assets/release.jpg": {
       "kind": "ai_art",
       "source": "Exact frame from approved Time to Pretend master a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6. New AI-assisted performance. Original photographic references JonyRose.",
       "sha256": "fb731b1d5a30438aa039115e07ec35598070c905da7047a33388e1b0845fba39",
       "width": 1080,
-      "height": 1350,
-      "author_release_approval": "Approved revision 2 in current conversation"
+      "height": 1350
     },
     "/journal/i-gave-myself-the-window/assets/curls.jpg": {
       "kind": "ai_art",
       "source": "Exact frame from approved Time to Pretend master a8f155676ae8f3369d04e29c0f21f2244e2b1de0583b4813f2ab2fd0572b86b6. New AI-assisted performance. Original photographic references JonyRose.",
       "sha256": "9f1b21c4731278989e0bd8b87abb678a1616b130f8671f36901c66de90fb4ae7",
       "width": 1080,
-      "height": 1350,
-      "author_release_approval": "Approved revision 2 in current conversation"
+      "height": 1350
     },
     "/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-portrait.jpg": {
       "kind": "quoted_source",
       "source": "Jennifer Rehnay author portrait from correspondence archive",
       "sha256": "8c8e46d2879637c53c461d86224be3e8f1126f2e56c6ae017d1032969461f919",
       "width": 667,
-      "height": 1000,
-      "author_release_approval": "Chloe approved full private illustrated article: kk publish"
+      "height": 1000
     },
     "/journal/jennifer-gave-the-devil-a-roommate/assets/last-seraph-hands-concept.jpg": {
       "kind": "quoted_source",
       "source": "Jennifer Rehnay 2013 early book-cover mock-up, reproduced for discussion",
       "sha256": "06731e5508a28ba11197e79a6826f9c4c34de7a4280962fc4b32f173b3d4bdb9",
       "width": 612,
-      "height": 792,
-      "author_release_approval": "Chloe approved full private illustrated article: kk publish"
+      "height": 792
     },
     "/journal/jennifer-gave-the-devil-a-roommate/assets/last-seraph-figure-concept.jpg": {
       "kind": "quoted_source",
       "source": "Jennifer Rehnay 2013 early book-cover mock-up, reproduced for discussion",
       "sha256": "b129bd48075489df096914f2290b34964135d5bba42dec8385bb0b2ed50e9e9d",
       "width": 612,
-      "height": 792,
-      "author_release_approval": "Chloe approved full private illustrated article: kk publish"
+      "height": 792
     },
     "/journal/monika-makes-room-for-the-noise/assets/monika-portrait.webp": {
       "kind": "quoted_source",
@@ -5220,7 +5213,6 @@
       "sha256": "f221e53be30bece23c9fb4ddb697bed5161fd8f563bcc28423dae1b2c19c0f53",
       "width": 1200,
       "height": 1800,
-      "author_release_approval": "Chloe December19 delegation of editorial decisions and publication",
       "reviewed": "2026-12-19",
       "method": "Credited source photographs selected for discussion; no generated likeness"
     },
@@ -5230,7 +5222,6 @@
       "sha256": "312dc7bd4be7ddada0538a0218dd265ab34bf703d020f29f62358c27a065fd51",
       "width": 1200,
       "height": 1800,
-      "author_release_approval": "Chloe December19 delegation of editorial decisions and publication",
       "reviewed": "2026-12-19",
       "method": "Credited source photographs selected for discussion; no generated likeness"
     },
@@ -5277,192 +5268,168 @@
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "bb10dd42920a457ce8a4595950a76044fc740fcb3a616d1dbf443c7dcb92f9c9",
       "width": 3600,
-      "height": 1490,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1490
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/selkie-right.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "4804c9dd55b75fea8726a85d9ec095306508828f09853a23de1e9661c6423cc8",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/deep-pedi.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "e05b353fdc5a015dbebc0705004419fc5dceecc217322cf735e965062ccc46f2",
       "width": 1440,
-      "height": 1440,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1440
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-close-wildrose-v3.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "2f6862fa8c4be48f9f2339123a5ca81c6e7e4bd67e68d5b2ed3abfc74b3bf367",
       "width": 1122,
-      "height": 1402,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1402
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/miaou-rear.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "16dc4836e334685a6ace59df4c513c1f5bd7c6f8f66abb1d8314341a84639097",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-wide-selkie-v3.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "8b6fee437448f75dac7a7cc3412afd96a8754debd49ec503d2ed742f5a5e7a93",
       "width": 1126,
-      "height": 1397,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1397
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/rae-dance.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "65a3a9f982c8355ebb1cdd9f9d0456d3cfc1aa2a7f8deaa1572f01de54d9a060",
       "width": 3840,
-      "height": 2560,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 2560
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/mark-portrait.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "388a8dd9967efb909f7b9328c1e19416b421bdcdbd09142d1ca27ea8ef1db5ad",
       "width": 612,
-      "height": 612,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 612
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/mark-wildrose-reference-sheet-v1.jpg": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "3737d51ffd48e78d898fcfd0eaf33e42bfee002d3e88d5b466409fa1e2037cb3",
       "width": 3600,
-      "height": 1490,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1490
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/miaou-left.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "b17fdd8aadf723f509259cfd0e9f82455ee42ea019dcafc343b1a577d889b3e1",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/wildrose-right.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "76c7257047ebec559c9618677696a0a8ad3e3ebb5ca17747bbb755765d508bd8",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-hands-real-face-v3.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "0b54c70fafd8e49ee804ccd15638522855c0f23a7a8e6afa296744c72f314c95",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/podcast-cover.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "61f1e1dc55e4d12b8c8d60dbe18e042f30ab538e164a7a20e34b4f12e69437f1",
       "width": 1280,
-      "height": 720,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 720
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/wildrose-rear.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "cef3a859d2aeed283804f5a78066668e517216c95f83273c86e53645e98479dd",
       "width": 1122,
-      "height": 1402,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1402
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/selkie-rear.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "803b57459eb134131882373a891c99551fd6871d9f4918aa04482fe01069e10e",
       "width": 1124,
-      "height": 1399,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1399
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/chloe-hands-original.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "231748a3619faa5437cc58e5dd545ff5fb2b8bbc35c4649832be122bf78934b2",
       "width": 1080,
-      "height": 1337,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1337
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/ancient-exe.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "01723c7cdca8d8f95ec10a9747809af07d65dc9a02847dad08e4e2247286e95e",
       "width": 1440,
-      "height": 959,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 959
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/flygerian-jeff.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "82f5c3cda256552a6897767a9241c4e24e525b260388533457a824ba325d11a0",
       "width": 1440,
-      "height": 960,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 960
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/rae-curtain-call.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "847f4e98827a65e931a8f048fb2652e54e2c0bad46f723b51e439ba59ee771b2",
       "width": 3840,
-      "height": 2560,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 2560
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/selkie-left.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "e181b3a37619d554758677f7aaeff28ddbf376f2d592fd1b1cb32c811b3a6b13",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/robert-margouleff.jpg": {
       "kind": "quoted_source",
       "source": "Mark Sandstorm, source work discussed in this spotlight. Primary links and date notes accompany images.",
       "sha256": "0088abd35a85c5494b4185f0f2c9003ebaebce39da1fa9a5e22892958bd4c660",
       "width": 1200,
-      "height": 800,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 800
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/wildrose-left.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "b5d791643415836c8405af4aa6d614b77a63230e9188409e9916c77ad226b603",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/mark-miaou-reference-sheet-v1.jpg": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "64a7f104add8e1243557e783b5964316a2b0a27914af46419bb604401ffe4c57",
       "width": 3600,
-      "height": 1490,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1490
     },
     "/journal/mark-sandstorm-before-the-music-starts/assets/references/miaou-right.png": {
       "kind": "ai_art",
       "source": "Mark Sandstorm photography; Chloe Starr subject and present-day styling direction. Exact selected portraits retained; new inferred reference angles separately credited.",
       "sha256": "682d40e515716857fe3dda5e22d41f695e0aa4c7675959fb2577cb621d1b8467",
       "width": 1127,
-      "height": 1396,
-      "author_release_approval": "Direct current-conversation approval of Mark spotlight and photos"
+      "height": 1396
     },
     "/journal/star-thief/star-thief-poster.jpg": {
       "kind": "ai_art",
@@ -6377,7 +6344,6 @@
       "sha256": "59b03b5856a473f957b90f3bfa2081a1c625d1714871816fe5c4251624013561",
       "width": 1672,
       "height": 941,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "e3aef4e7bca5382cd6d31047bdbc71afba1e5da146c351b3b4efee9c8df8c9bc"
     },
     "/journal/love-always-cally/assets/delusions-storyboard-v1.jpg": {
@@ -6386,7 +6352,6 @@
       "sha256": "a476bab52e5ab098a8dca06b051077338c0c17eaea67b6de69b06ae9a6f1a0e2",
       "width": 1448,
       "height": 1086,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "df341fb918f74b766abf18ca0a0d6863b49a734c12f72dfc52eb5fd3e54655ac"
     },
     "/journal/love-always-cally/assets/delusions-black-sheet-v1.jpg": {
@@ -6395,7 +6360,6 @@
       "sha256": "12a7c5962962b44c89e07aef5e493d1c07dd6de9a608afe74cbd3cff5fdfe96d",
       "width": 1800,
       "height": 2110,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "12a7c5962962b44c89e07aef5e493d1c07dd6de9a608afe74cbd3cff5fdfe96d"
     },
     "/journal/love-always-cally/assets/black-front-v1.jpg": {
@@ -6404,7 +6368,6 @@
       "sha256": "48ff5ba429b733da03a7a98aa4f820d12e26ee619cb46ad0e0b97af426ac5486",
       "width": 1199,
       "height": 1312,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "634dd6533d805719166b8c2f070a5ee8b43ed08f93066a90330106e0ceaeae5d"
     },
     "/journal/love-always-cally/assets/black-left-v1.jpg": {
@@ -6413,7 +6376,6 @@
       "sha256": "d1b08eaa3c581b47fe2239cc7da949edb32159445718548a668ddf77a1cad02b",
       "width": 1199,
       "height": 1312,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "0779e4009f26f48e6c124d539da9970b9477b6e6d5e3a2d86534e6967ca871e6"
     },
     "/journal/love-always-cally/assets/black-three-quarter-v1.jpg": {
@@ -6422,7 +6384,6 @@
       "sha256": "2a960b67b365a6b0acd7cd23c86a5692fe478fc8cd1cd18739f2f478ebcd1e8a",
       "width": 1199,
       "height": 1312,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "fbaa33dc1f5b8faee04d0f1201470596954eaebed4a5a0868e56684fb4ba0064"
     },
     "/journal/love-always-cally/assets/black-body-v1.jpg": {
@@ -6431,7 +6392,6 @@
       "sha256": "b94278095a174ca789bf3f51441e393cb1800de73f7b2f8f39d2ab929fb70407",
       "width": 1024,
       "height": 1536,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "5c1840cb558f62a4f3f82f46863433cc3f4881fdd75a15256d4d58ef033c08ec"
     },
     "/journal/love-always-cally/assets/black-back-v1.jpg": {
@@ -6440,7 +6400,6 @@
       "sha256": "bce8c5463667c56676d36da3eb5b8a786339492f2c42436b3b579f17ede19a89",
       "width": 1024,
       "height": 1536,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "19c3f3f99e04d0ce76e26828ef3732eaeb4ab6a69d0f596f99d28883089d21bf"
     },
     "/journal/love-always-cally/assets/delusions-zebra-sheet-v1.jpg": {
@@ -6449,7 +6408,6 @@
       "sha256": "ce1e18acd5e56071a9710ef950b8b5cb55d278f14006ef885dda29b6b87d1819",
       "width": 1800,
       "height": 1040,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "ce1e18acd5e56071a9710ef950b8b5cb55d278f14006ef885dda29b6b87d1819"
     },
     "/journal/love-always-cally/assets/zebra-front-v1.jpg": {
@@ -6458,7 +6416,6 @@
       "sha256": "afc0e5a7fb12497bc6969d6a6c0133605866c57a4c6f461d2e3e089e4156e8fd",
       "width": 1199,
       "height": 1312,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "a9ca83d300df3d9933cb33f2a097969ead8a1fe6e769e4ecc968c77c9fd8395e"
     },
     "/journal/love-always-cally/assets/zebra-left-v1.jpg": {
@@ -6467,7 +6424,6 @@
       "sha256": "7e7a4f750e1e358d3f341f52e1237c8c47b77c6aa9bf1fcd12f0ce6372211a77",
       "width": 1199,
       "height": 1312,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "5ada55982c6fe4e611b6e6fe9fdf56590076626509aa229433e181db16685989"
     },
     "/journal/love-always-cally/assets/zebra-three-quarter-v1.jpg": {
@@ -6476,7 +6432,6 @@
       "sha256": "ac8f387fdd4f76552712dfeed1c081f15a4256fce38c61ab24f62a016ef80cdf",
       "width": 1199,
       "height": 1312,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "c0af62b3a4779a8e1bca6fc8a400c22d670a4c91b6b185fd8439833d24790f78"
     },
     "/journal/love-always-cally/assets/delusions-sleep-sheet-v1.jpg": {
@@ -6485,7 +6440,6 @@
       "sha256": "c2b5a3ea0aae7960092495e557dd36acea872b4b6608714cd6d3d938eea54a69",
       "width": 1800,
       "height": 1040,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "c2b5a3ea0aae7960092495e557dd36acea872b4b6608714cd6d3d938eea54a69"
     },
     "/journal/love-always-cally/assets/sleep-front-v1.jpg": {
@@ -6494,7 +6448,6 @@
       "sha256": "61c0cc59daeabf9367081c6d8926eb6e37ed8b6414c1c49cc229798519c2485e",
       "width": 1086,
       "height": 1448,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "fdb9dfbd72882e375e22c7c9bf09449458694b7acd25ef6e04d70979c6d4ba1d"
     },
     "/journal/love-always-cally/assets/sleep-left-v1.jpg": {
@@ -6503,7 +6456,6 @@
       "sha256": "e18995af753d634da02cedccc90dc0fb3cb3ecb16f036036de0e34f0cf41decd",
       "width": 1086,
       "height": 1448,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "ec2cef1a0908131b7bd6d92e26c9c465d96fc60621c2c078f2e109135e0b8db4"
     },
     "/journal/love-always-cally/assets/sleep-three-quarter-v1.jpg": {
@@ -6512,7 +6464,6 @@
       "sha256": "8e6b7a2e057add71ee437e114f84e75a200856c5bd5f12d1463e7ad43f1c3de7",
       "width": 1086,
       "height": 1448,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "2093d5decd462fbb290b4da27f8d3ecc10d7ce52ff6be825f48e35e41bf897bf"
     },
     "/journal/love-always-cally/assets/delusions-floral-sheet-v1.jpg": {
@@ -6521,7 +6472,6 @@
       "sha256": "773568e971e007461c201a58dbf604d90aac90b2e07a7c6eba6bddc16681ac52",
       "width": 1800,
       "height": 1040,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "773568e971e007461c201a58dbf604d90aac90b2e07a7c6eba6bddc16681ac52"
     },
     "/journal/love-always-cally/assets/floral-period-v5.jpg": {
@@ -6530,7 +6480,6 @@
       "sha256": "0cedc28e34808a88db0fa13cc272349b9467383c2dd3581e85e2a3dc2b5d6b59",
       "width": 1498,
       "height": 1050,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "88e16f6c26156b4c4db80df214038d110976dea6de04c51fad16d40d3961c2e0"
     },
     "/journal/love-always-cally/assets/floral-front-neutral-v6.jpg": {
@@ -6539,7 +6488,6 @@
       "sha256": "6d5174131b041caf59ad0f7f9d753acdef1bd8e308cbf9d140e3e3a2d6fd34c7",
       "width": 1498,
       "height": 1050,
-      "author_release_approval": "Current conversation: look good just post and move to the next",
       "original_review_asset_sha256": "8ebc5c008385ad1d9bf84c8a665087c1ab83f17a765612fefaa0b8615f5e48d1"
     },
     "/journal/well-ill-let-you-go/assets/episode.png": {
