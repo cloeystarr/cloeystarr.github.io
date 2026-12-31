@@ -9551,6 +9551,16 @@
       "alt": "Chloe in the original black bob wig, white shutter glasses and striped top, arms raised against vertical stripes. Exact non-AI crop of the published photograph.",
       "method": "Exact non-AI rectangular crop of decoded original pixels. PNG lossless, no resizing, retouching, synthesis, color changes or copied facial features. Embedded source metadata omitted.",
       "rights": "Author requested this exact non-racy crop in her existing collaboration profile. Bounded in-article contextual reproduction only, no general license. Full original private. No external cover, standalone promotion, generator input, facial geometry, motion or new retouching."
+    },
+    "/journal/monika-makes-room-for-the-noise/assets/punk-rock-yoga-deck.jpeg": {
+      "kind": "quoted_source",
+      "sha256": "68fb07c0b557a559445ae7a103c736a7fc276ae8843629877bf04c90ce4a26d1",
+      "width": 2500,
+      "height": 1667,
+      "source": "Punk Rock Yoga deck shown in Monika Benkovic’s SpaceFace Creative portfolio; individual photo/illustrator credits unlisted.",
+      "source_url": "https://www.monikabenkovic.com/spaceface",
+      "reviewed": true,
+      "rights": "Unchanged contextual illustration of this specific portfolio project inside the artist profile only. No separate promotion, creator ownership, licensing or generator permission is inferred."
     }
   }
 }

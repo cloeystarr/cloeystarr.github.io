@@ -2,7 +2,7 @@
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/",
   "title": "Why Monika Benkovic waits to finish the roll",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "assets": [
     {
       "id": "monika-two-encounters",
@@ -59,7 +59,46 @@
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/",
       "release_scope": "Existing77website correction and matching native article only; separate social send unapproved."
+    },
+    {
+      "id": "monika-physical-punk-rock-yoga-deck",
+      "url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/assets/punk-rock-yoga-deck.jpeg",
+      "sha256": "68fb07c0b557a559445ae7a103c736a7fc276ae8843629877bf04c90ce4a26d1",
+      "width": 2500,
+      "height": 1667,
+      "alt": "Physical Punk Rock Yoga cards: Warrior Two and Warrior Three illustrations beside an instruction card.",
+      "role": "quoted-source-project",
+      "credit": "Punk Rock Yoga deck shown in Monika Benkovic’s SpaceFace Creative portfolio; individual photo/illustrator credits unlisted.",
+      "source_url": "https://www.monikabenkovic.com/spaceface",
+      "editorial_status": "final",
+      "platforms": [
+        "website"
+      ],
+      "article_url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/",
+      "rights": "Article-only contextual quotation of the physical project. No separate social cover, promotion or generator use."
     }
   ],
-  "source_scope": "Existing credited photographs and accepted studies remain in article discussion only. No new portrait/reference approval, standalone source-photograph reuse, music, film, medical outcome or booking claim."
+  "source_scope": "Existing credited photographs and accepted studies remain in article discussion only. No new portrait/reference approval, standalone source-photograph reuse, music, film, medical outcome or booking claim.",
+  "cover": {
+    "url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/assets/monika-portrait.webp",
+    "sha256": "f221e53be30bece23c9fb4ddb697bed5161fd8f563bcc28423dae1b2c19c0f53",
+    "width": 1200,
+    "height": 1800,
+    "alt": "Monika Benkovic lifts her arms among branches in a black-and-white portrait.",
+    "credit": "Monika Benkovic. Photograph by Karen Graham / Karen Melissa Photography.",
+    "crop": "Full frame, no facial or head crop.",
+    "reason": "Actual artist in an authored portrait from the session discussed. The subject is recognizable on a phone; the process diagrams remain within the essay.",
+    "rights": "Previously published credited portrait in a bounded linked website preview for this same article. No standalone third-party promotion or license expansion."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/monika-makes-room-for-the-noise/assets/monika-portrait.webp",
+    "sha256": "f221e53be30bece23c9fb4ddb697bed5161fd8f563bcc28423dae1b2c19c0f53",
+    "width": 1200,
+    "height": 1800,
+    "alt": "Monika Benkovic lifts her arms among branches in a black-and-white portrait.",
+    "credit": "Monika Benkovic. Photograph by Karen Graham / Karen Melissa Photography.",
+    "crop": "Full frame, no facial or head crop.",
+    "reason": "Actual artist in an authored portrait from the session discussed. The subject is recognizable on a phone; the process diagrams remain within the essay.",
+    "rights": "Previously published credited portrait in a bounded linked website preview for this same article. No standalone third-party promotion or license expansion."
+  }
 }
