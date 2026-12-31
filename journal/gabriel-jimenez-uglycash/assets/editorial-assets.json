@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/gabriel-jimenez-uglycash/",
+  "title": "Who gets the last word on what Gabriel Jiménez builds?",
+  "updated": "2026-12-31",
+  "cover": {
+    "url": "https://chloestarr.me/journal/gabriel-jimenez-uglycash/assets/gabriel-jimenez-press-portrait.png",
+    "sha256": "ec1f8a694d985b0df073517d129d62eb06bd9d8457738d2d8d886dd6ea28cd94",
+    "width": 800,
+    "height": 1200,
+    "alt": "Gabriel Jiménez, founder and CEO of UGLYCASH, in the portrait identified by Revista Fortuna.",
+    "credit": "Gabriel Jiménez. Portrait published by Revista Fortuna with Isela Osterroth’s July 30, 2025 article; photographer and capture date not credited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Actual founder portrait named by source caption and alt; complete original frame with no crop, synthesis or facial retouch. Replaces the table as first picture.",
+    "rights": "Contextual artist identification from the named Revista Fortuna news report within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/gabriel-jimenez-uglycash/assets/gabriel-jimenez-press-portrait.png",
+    "sha256": "ec1f8a694d985b0df073517d129d62eb06bd9d8457738d2d8d886dd6ea28cd94",
+    "width": 800,
+    "height": 1200,
+    "alt": "Gabriel Jiménez, founder and CEO of UGLYCASH, in the portrait identified by Revista Fortuna.",
+    "credit": "Gabriel Jiménez. Portrait published by Revista Fortuna with Isela Osterroth’s July 30, 2025 article; photographer and capture date not credited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Actual founder portrait named by source caption and alt; complete original frame with no crop, synthesis or facial retouch. Replaces the table as first picture.",
+    "rights": "Contextual artist identification from the named Revista Fortuna news report within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "assets": [
+    {
+      "id": "gabriel-design-routes",
+      "url": "https://chloestarr.me/journal/gabriel-jimenez-uglycash/assets/gabriel-design-routes.png",
+      "sha256": "9f43f48da468f6cd839803c3f54333bd14154bb3cf132cabf6eca2b5b010b91e",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Carlo Santi and Tristen Lerma describe street references entering UGLYCASH’s app. Punkable took company posters to La Serena landmarks and his wall.",
+      "role": "original-evidence-graphic",
+      "credit": "Diagram: Chloe Starr editorial studio. Sources: UGLYCASH design conversation and Punkable’s August 10, 2026 post.",
+      "source_urls": [
+        "https://www.linkedin.com/posts/uglycash_authenticity-as-our-design-system-with-gabriel-activity-7371646728564965376-v0Lu",
+        "https://x.com/0xPunki/status/2086939855007732007"
+      ],
+      "rights": "Original typographic comparison of two attributed creative accounts, not payment rails, causal proof, product governance or customer outcomes. No old rejected payment graphic/design crop or borrowed image input. Article repair scope; separate social sending remains unapproved.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/gabriel-jimenez-uglycash/",
+      "release_scope": "Existing article repair only; no separate social send approved."
+    }
+  ],
+  "source_scope": "Existing approved profile repair. Exact credited artist portrait for contextual article and linked collection/OG preview, one approved AI-assisted studio treatment at close, original source-linked diagram. No new AV, generation, spend, public social send, product recommendation or expanded license."
+}

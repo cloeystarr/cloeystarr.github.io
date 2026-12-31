@@ -9796,6 +9796,26 @@
       "source_url": "https://www.tearoots.org/about",
       "reviewed": true,
       "rights": "Unchanged contextual artist identification inside this existing profile and its matching linked website collection/OG preview only. Original source credit retained; no independent social advertisement, license expansion or generator input."
+    },
+    "/journal/gabriel-jimenez-uglycash/assets/gabriel-design-routes.png": {
+      "kind": "diagram",
+      "sha256": "9f43f48da468f6cd839803c3f54333bd14154bb3cf132cabf6eca2b5b010b91e",
+      "width": 1080,
+      "height": 1350,
+      "source": "Diagram: Chloe Starr editorial studio. Sources: UGLYCASH design conversation and Punkable’s August 10, 2026 post.",
+      "alt": "Carlo Santi and Tristen Lerma describe street references entering UGLYCASH’s app. Punkable took company posters to La Serena landmarks and his wall.",
+      "reviewed": true,
+      "rights": "Original typographic comparison of two attributed creative accounts, not payment rails, causal proof, product governance or customer outcomes. No old rejected payment graphic/design crop or borrowed image input. Article repair scope; separate social sending remains unapproved."
+    },
+    "/journal/gabriel-jimenez-uglycash/assets/gabriel-jimenez-press-portrait.png": {
+      "kind": "quoted_source",
+      "sha256": "ec1f8a694d985b0df073517d129d62eb06bd9d8457738d2d8d886dd6ea28cd94",
+      "width": 800,
+      "height": 1200,
+      "source": "Gabriel Jiménez. Portrait published by Revista Fortuna with Isela Osterroth’s July 30, 2025 article; photographer and capture date not credited.",
+      "source_url": "https://revistafortuna.com.mx/2025/07/30/llega-a-mexico-fintech-que-busca-reformar-acceso-financiero-con-stablecoins/",
+      "reviewed": true,
+      "rights": "Unchanged contextual artist identification inside this existing profile and its matching linked website collection/OG preview only. Original source credit retained; no independent social advertisement, license expansion or generator input."
     }
   }
 }
