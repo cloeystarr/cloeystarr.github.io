@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/jonyrose-had-plans/",
+  "title": "JonyRose, from studio receptionist to Austin Fashion Week winner",
+  "updated": "2026-12-31",
+  "cover": {
+    "url": "https://chloestarr.me/journal/jonyrose-had-plans/assets/jonyrose-model-fashify.jpg",
+    "sha256": "b5106201426b0fa0b8e78bc682f87660807d9c139dc325d476b805a60316d3fa",
+    "width": 366,
+    "height": 550,
+    "alt": "JonyRose, photographer and model, in her 2009 Fashify interview.",
+    "credit": "JonyRose. From Ania Noelle’s Fashify interview, 2009; separate photographer uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "The actual artist, already approved as this profile’s portrait. Preserve the recognizable person and native-size limit.",
+    "rights": "Existing published artist portrait retained within the same profile and its bounded linked website collection/OG preview. No standalone third-party photo promotion or generator input approval."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/jonyrose-had-plans/assets/jonyrose-model-fashify.jpg",
+    "sha256": "b5106201426b0fa0b8e78bc682f87660807d9c139dc325d476b805a60316d3fa",
+    "width": 366,
+    "height": 550,
+    "alt": "JonyRose, photographer and model, in her 2009 Fashify interview.",
+    "credit": "JonyRose. From Ania Noelle’s Fashify interview, 2009; separate photographer uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "The actual artist, already approved as this profile’s portrait. Preserve the recognizable person and native-size limit.",
+    "rights": "Existing published artist portrait retained within the same profile and its bounded linked website collection/OG preview. No standalone third-party photo promotion or generator input approval."
+  },
+  "assets": [
+    {
+      "id": "jonyrose-studio-roles",
+      "url": "https://chloestarr.me/journal/jonyrose-had-plans/assets/jonyrose-studio-roles.png",
+      "sha256": "c6f58beb3b2d2d293f094ede16b7fccaa154f0dae9124e1f04832050832e45a6",
+      "width": 1080,
+      "height": 1350,
+      "alt": "JonyRose described moving from a portrait studio’s reception desk into production and customer relations, with three years of hands-on training. She listed freelance photography, retouching, graphic design and modeling from 2007 and her own studio in 2009, when she won Austin Fashion Week’s People’s Choice photography award. Role dates can overlap.",
+      "role": "original-evidence-graphic",
+      "credit": "Original diagram by Chloe Starr editorial studio, based on JonyRose’s 2009 biography and Ania Noelle’s 2009 interview.",
+      "source_urls": [
+        "https://web.archive.org/web/20090430090114/http://www.jonyrose.com:80/about.htm",
+        "https://web.archive.org/web/20100110050246/http://www.fashify.com:80/blog/fashion-spotlight-interview-with-model-photographer-jonyrose/"
+      ],
+      "rights": "Original explanatory diagram of credited historical facts. No photography, tracing, footage, audio, personal correspondence or private likeness data used. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/jonyrose-had-plans/",
+      "release_scope": "Existing article repair only; no separate social send approved."
+    },
+    {
+      "id": "jonyrose-silver-character-sheet-v3",
+      "url": "https://chloestarr.me/journal/jonyrose-had-plans/assets/jonyrose-silver-character-sheet-v3.png",
+      "sha256": "41a4a60aa35459ad8a3cdb20e9d47e33cb110434b5f62c5f83597169f41556f0",
+      "role": "existing-approved-character-study",
+      "credit": "Character study based on photography by JonyRose. Model and character direction: Chloe Starr.",
+      "alt": "Existing character reference from Chloe and JonyRose’s collaboration; source angles and inferred views described in the article.",
+      "platforms": [
+        "website"
+      ],
+      "editorial_status": "previously-published",
+      "article_url": "https://chloestarr.me/journal/jonyrose-had-plans/",
+      "rights": "Existing article selection retained unchanged. Reconstructed views, not recovered originals; no new motion-input or separate promotional approval."
+    },
+    {
+      "id": "jonyrose-pink-character-sheet-v1",
+      "url": "https://chloestarr.me/journal/jonyrose-had-plans/assets/jonyrose-pink-character-sheet-v1.jpg",
+      "sha256": "0d900b0e87efa0703d4f50ed8638d61cc71c10c3cd02bd17cca0abde8df53f71",
+      "role": "existing-approved-character-study",
+      "credit": "Character study based on photography by JonyRose. Model and character direction: Chloe Starr.",
+      "alt": "Existing character reference from Chloe and JonyRose’s collaboration; source angles and inferred views described in the article.",
+      "platforms": [
+        "website"
+      ],
+      "editorial_status": "previously-published",
+      "article_url": "https://chloestarr.me/journal/jonyrose-had-plans/",
+      "rights": "Existing article selection retained unchanged. Reconstructed views, not recovered originals; no new motion-input or separate promotional approval."
+    },
+    {
+      "id": "jonyrose-pink-front-v1",
+      "url": "https://chloestarr.me/journal/jonyrose-had-plans/assets/jonyrose-pink-front-v1.png",
+      "sha256": "0ba435581964295f796ac85ba5c07bcabf125c74ba8846a647454930e280b3f6",
+      "role": "existing-approved-character-study",
+      "credit": "Character study based on photography by JonyRose. Model and character direction: Chloe Starr.",
+      "alt": "Existing character reference from Chloe and JonyRose’s collaboration; source angles and inferred views described in the article.",
+      "platforms": [
+        "website"
+      ],
+      "editorial_status": "previously-published",
+      "article_url": "https://chloestarr.me/journal/jonyrose-had-plans/",
+      "rights": "Existing article selection retained unchanged. Reconstructed views, not recovered originals; no new motion-input or separate promotional approval."
+    }
+  ],
+  "source_scope": "Existing published portraits/art and accepted character studies retained for the same artist profile; no standalone third-party photo promotion or generator reference-input approval. One existing approved TimeToPretend still reused unchanged from its public website route, no AV retrieval or closed-film work. New roles diagram is original factual typography with open-font license."
+}
