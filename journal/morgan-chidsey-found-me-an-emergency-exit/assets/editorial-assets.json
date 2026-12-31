@@ -1,73 +1,68 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/",
-  "title": "The lovers are the reference",
-  "updated": "2026-12-29",
+  "title": "The second time Morgan Chidsey photographs you",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-portrait.webp",
+    "sha256": "14933dd59f8a64d9005882d123b52fa3fa7880a21896f08d9681740d64533534",
+    "credit": "Morgan Chidsey in Celebrate Dallas, July 27, 2016. Photography credited to A Sea of Love; separate portrait photographer unlisted.",
+    "alt": "Morgan Chidsey in Celebrate Dallas, July 27, 2016. Photography credited to A Sea of Love; separate portrait photographer unlisted.",
+    "crop": "Full frame, original proportions",
+    "rights": "Existing same-article portrait use only; no new standalone distribution grant."
+  },
   "assets": [
     {
-      "id": "sheet0",
-      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-olive-character-sheet-v1.jpg",
-      "sha256": "93a2b0770d03169123ae53f7733332b7fa54f40e949f4ea8cb3a1614c9b3a003",
-      "width": 2400,
-      "height": 3140,
-      "role": "article-and-distribution",
-      "credit": "Chloe Starr character studies based on Morgan Chidsey originals",
-      "alt": "Olive. Character studies directed by Chloe Starr; source photography Morgan Chidsey.",
-      "platforms": [
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
-    },
-    {
-      "id": "sheet1",
-      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-black-cap-character-sheet-v1.jpg",
-      "sha256": "306f8ca1f3e067b258e978c513e52e2d29bf933b14354436c582124447d4460e",
-      "width": 2400,
-      "height": 3140,
-      "role": "article-and-distribution",
-      "credit": "Chloe Starr character studies based on Morgan Chidsey originals",
-      "alt": "Black cap. Character studies directed by Chloe Starr; source photography Morgan Chidsey.",
-      "platforms": [
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
-    },
-    {
-      "id": "og",
-      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-og.png",
-      "sha256": "b855cf015bfbda565256ba8787ea3245fdebfd8d4173b03589df81438a8ea146",
-      "width": 1200,
-      "height": 630,
-      "role": "share-preview",
-      "credit": "Morgan Chidsey",
-      "alt": "The lovers are the reference",
-      "platforms": [
-        "link-preview"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
-    },
-    {
-      "id": "reader-card",
-      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/reader-story-card.png",
-      "sha256": "7dda39ed95183b8d9c61663c21b5ea693a18b2bbb46708bc7a14661259e0600d",
+      "id": "morgan-chidsey-found-me-an-emergency-exit-morgan-return",
+      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-return.png",
+      "sha256": "8547ae4afe8bbd2f66d7127286e9af332e15995eae4a13a5e95b998c8463f6ef",
       "width": 1080,
-      "height": 1920,
-      "role": "article-reader-share-card",
-      "credit": "Photography A Sea of Love. Current Little Paintings portfolio; project date and models unlisted.",
-      "alt": "The lovers are the reference. Photography A Sea of Love. Current Little Paintings portfolio; project date and models unlisted.",
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Paula Wolf and Ethan Halliday returned to Morgan and Blake for an anniversary portrait. The photographers had edited their wedding pictures. The couple used an older photograph of Paula’s parents as a reference for their everyday selves. The two paths met at High Noon in Austin.",
+      "credit": "Original diagram by Chloe Starr editorial studio. D Weddings · Fall/Winter 2022. Paula Wolf and Ethan Halliday. No family photograph reproduced.",
+      "alt": "Paula Wolf and Ethan Halliday returned to Morgan and Blake for an anniversary portrait. The photographers had edited their wedding pictures. The couple used an older photograph of Paula’s parents as a reference for their everyday selves. The two paths met at High Noon in Austin.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
       "platforms": [
-        "Instagram Story"
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
       ],
       "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/",
-      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
+      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
+    },
+    {
+      "id": "morgan-chidsey-found-me-an-emergency-exit-morgan-distance",
+      "url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-distance.png",
+      "sha256": "00c55ff940a29ff46cd210642ba4c07c396059162670cbde3c4ef54f514ecb3a",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "A schematic wide frame contains tall vertical tree trunks and a low hammock. An orange rectangle marks a hypothetical closer view. That crop would emphasize the dress while losing most of the tall trees. This is an editorial interpretation of A Sea of Love’s photograph, not an alternative photograph made by the studio.",
+      "credit": "Original diagram by Chloe Starr editorial studio. A Sea of Love · undated portfolio photograph. Editorial framing interpretation. Orange rectangle: hypothetical close view.",
+      "alt": "A schematic wide frame contains tall vertical tree trunks and a low hammock. An orange rectangle marks a hypothetical closer view. That crop would emphasize the dress while losing most of the tall trees. This is an editorial interpretation of A Sea of Love’s photograph, not an alternative photograph made by the studio.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/morgan-chidsey-found-me-an-emergency-exit/"
     }
   ]
 }

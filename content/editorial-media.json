@@ -8058,7 +8058,8 @@
       "width": 1020,
       "height": 1275,
       "reviewed": true,
-      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval."
+      "method": "Original explanatory graphic; exact private restore inspected at native and phone size. No new portrait, image generation or production reference approval.",
+      "alt": "A dated practice: 2017 first collection; 2018 Bōdhi Jumper fit and pockets; 2022 two cuts in Cobalt; 2025 blindfolded class listing; 2026 investor pitch reported by its designer. The fundraising outcome is unknown."
     },
     "/journal/ariel-dubov-has-another-use-for-a-one-piece/assets/ariel-seeing-moving.png": {
       "kind": "diagram",
@@ -9406,6 +9407,28 @@
       "height": 1350,
       "reviewed": true,
       "alt": "Civilized took place at Vessel Gallery on November 21, 2013 at 7 pm. A November 25 news post credits Tiffany Stewart with styling For Here or To Go. A December 2 post describes a Mills MBA marketing collaboration. Post dates do not establish shoot or class dates.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-return.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. D Weddings · Fall/Winter 2022. Paula Wolf and Ethan Halliday. No family photograph reproduced.",
+      "treatment": "morgan-chidsey-found-me-an-emergency-exit-morgan-return-artist-first",
+      "sha256": "8547ae4afe8bbd2f66d7127286e9af332e15995eae4a13a5e95b998c8463f6ef",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Paula Wolf and Ethan Halliday returned to Morgan and Blake for an anniversary portrait. The photographers had edited their wedding pictures. The couple used an older photograph of Paula’s parents as a reference for their everyday selves. The two paths met at High Noon in Austin.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/morgan-chidsey-found-me-an-emergency-exit/assets/morgan-distance.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. A Sea of Love · undated portfolio photograph. Editorial framing interpretation. Orange rectangle: hypothetical close view.",
+      "treatment": "morgan-chidsey-found-me-an-emergency-exit-morgan-distance-artist-first",
+      "sha256": "00c55ff940a29ff46cd210642ba4c07c396059162670cbde3c4ef54f514ecb3a",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "A schematic wide frame contains tall vertical tree trunks and a low hammock. An orange rectangle marks a hypothetical closer view. That crop would emphasize the dress while losing most of the tall trees. This is an editorial interpretation of A Sea of Love’s photograph, not an alternative photograph made by the studio.",
       "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
     }
   }
