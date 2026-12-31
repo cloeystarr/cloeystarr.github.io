@@ -1,0 +1,77 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/",
+  "title": "A love spell that works on the wrong person",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "6abdbe759ad1fdc845e283c0ffa530e9bfb7dfbb0e483d0160b631dc545ef55d",
+    "dimensions": [
+      1440,
+      704
+    ],
+    "alt": "A red-haired woman looks out through blue glass and droplets.",
+    "editorial_reason": "Her gaze enclosed by the vessel relates the spell to its maker.",
+    "fit": "cover",
+    "position": "52% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/assets/edition-6abdbe759ad1fdc8.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/assets/edition-6abdbe759ad1fdc8.jpg",
+      "sha256": "6abdbe759ad1fdc845e283c0ffa530e9bfb7dfbb0e483d0160b631dc545ef55d",
+      "width": 1440,
+      "height": 704,
+      "alt": "A red-haired woman looks out through blue glass and droplets.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/assets/edition-03560d0033d17dbe.jpg",
+      "sha256": "03560d0033d17dbe56ac2f4ed1b7808dc89168af5c485d0341e8cd08dc68eb09",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 3. She unscrews a blue bottle. She lifts it above her head. The blue bottle tilts. A drop glints on her closed eyelid.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/assets/edition-d90a27dc28c464ce.jpg",
+      "sha256": "d90a27dc28c464ce455d06e0578b63ff66e2508a3ececb5b50835e56db4a44c8",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 3. She stands at a stone balcony. A courtyard drops away below her. She turns back into the wind.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/assets/edition-2b7533c9b4ce4138.jpg",
+      "sha256": "2b7533c9b4ce41380f942c6623f41027d4684694bee1bd40634634db928db594",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 3 of 3. She presses a hand to her chest. Her face appears in blue light. Her face is caught in a star-shaped glass bottle.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/assets/knock.jpg",
+      "sha256": "205e81de1a35dd31001a1217aea5e7ac71355f4e1af59997de24ccbd8d28d936",
+      "width": 1440,
+      "height": 704,
+      "alt": "Chloe raises her fist inside the cobalt glass star.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/could-we-be-in-love-on-the-same-day/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

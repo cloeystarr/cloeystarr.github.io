@@ -1,0 +1,66 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/well-ill-let-you-go/",
+  "title": "It takes some editing to make Oscar Wilde sound stupid",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "1faf0ce3723330fbd56ba4abdea658659668e2e7351491754e834af5760eede2",
+    "dimensions": [
+      768,
+      1024
+    ],
+    "alt": "Chloe looks back beside the outdoor staircase.",
+    "editorial_reason": "Retain the direct, withholding expression for an essay about judging a conversation.",
+    "fit": "cover",
+    "position": "50% 22%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/well-ill-let-you-go/assets/edition-1faf0ce3723330fb.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/well-ill-let-you-go/assets/edition-1faf0ce3723330fb.jpg",
+      "sha256": "1faf0ce3723330fbd56ba4abdea658659668e2e7351491754e834af5760eede2",
+      "width": 768,
+      "height": 1024,
+      "alt": "Chloe looks back beside the outdoor staircase.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/well-ill-let-you-go/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/well-ill-let-you-go/assets/edition-93dec29d253bbf9c.jpg",
+      "sha256": "93dec29d253bbf9c4f7844830b8ec07af380afdc3e959af1cc82b0aa84e22189",
+      "width": 1360,
+      "height": 2234,
+      "alt": "Manga page 1 of 2. Chloe glances sideways on a metal staircase. Platform heels rest on the steps. She looks down at the chain. A hand holds the brass clasp.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/well-ill-let-you-go/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/well-ill-let-you-go/assets/edition-c29e56efcf57344c.jpg",
+      "sha256": "c29e56efcf57344cc1bd8b5b8c24077e16094c205215d21af7688b06ca4f10d2",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 2. The clasp slips off the ring. Heels turn near an exit sign. Her feet climb the steps. One heel is still visible from below. The iris closes around a brass ring.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/well-ill-let-you-go/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/well-ill-let-you-go/assets/exit.jpg",
+      "sha256": "e7300c5d470c3ec222a05b9bf7020fc17eefb88d69d8b4c211acd0ea74219286",
+      "width": 768,
+      "height": 1024,
+      "alt": "Her heels are disappearing up the open staircase. The sign faces us.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/well-ill-let-you-go/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

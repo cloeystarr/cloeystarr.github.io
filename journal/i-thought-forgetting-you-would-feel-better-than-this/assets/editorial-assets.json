@@ -1,0 +1,77 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+  "title": "When the wound outlasts its story",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "21a5fa39839ddefb3f42472a04e1af2e817c3809eb2350a700725f1576c509bf",
+    "dimensions": [
+      1344,
+      768
+    ],
+    "alt": "Chloe looks up through branches that cross the tiny lights in her hair.",
+    "editorial_reason": "The held expression carries the lingering wound more clearly than a flower detail.",
+    "fit": "cover",
+    "position": "55% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-21a5fa39839ddefb.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-21a5fa39839ddefb.jpg",
+      "sha256": "21a5fa39839ddefb3f42472a04e1af2e817c3809eb2350a700725f1576c509bf",
+      "width": 1344,
+      "height": 768,
+      "alt": "Chloe looks up through branches that cross the tiny lights in her hair.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-cb43dd17987bf15f.jpg",
+      "sha256": "cb43dd17987bf15f8084a6adeb3f6c47914393da168492bee6fbdbcab00cb997",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 3. Chloe holds a length of thread in the woods. A needle lies in the leaves. Thread crosses her face.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-5642d0327e38f7ce.jpg",
+      "sha256": "5642d0327e38f7ce19cb3422e1c8ba097995f0d423a56ea2183ad18b28a9e013",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 3. Her fingers meet at the opening in her dress. A stitch goes in. She draws the thread taut. A branch cuts across the sky.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/open.jpg",
+      "sha256": "2002b3e39ddb037f1662cb4127e1f4a6b76fa4463fa6fee312209846dc57059d",
+      "width": 1344,
+      "height": 768,
+      "alt": "The forest is visible again through the seam.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-ede89206d48a17ff.jpg",
+      "sha256": "ede89206d48a17ffe972b600d1e4a3616d6ae1ef26d1257b011bed3cac595fbc",
+      "width": 1360,
+      "height": 2234,
+      "alt": "Manga page 3 of 3. From far above she is alone under the trees. She turns toward specks of light. The canopy closes overhead.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-thought-forgetting-you-would-feel-better-than-this/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

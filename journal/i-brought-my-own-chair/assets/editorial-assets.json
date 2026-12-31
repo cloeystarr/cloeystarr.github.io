@@ -1,0 +1,66 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/i-brought-my-own-chair/",
+  "title": "Missing someone you don’t want back",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "1b38a55cec86054296336b54d5c63fb6d161b7d2138a2b714cd3e023ae6781ff",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "alt": "Chloe faces her own shadow on the misted glass.",
+    "editorial_reason": "The shadow gives the wish for company an immediate counterpart.",
+    "fit": "cover",
+    "position": "50% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/i-brought-my-own-chair/assets/edition-1b38a55cec860542.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/i-brought-my-own-chair/assets/edition-1b38a55cec860542.jpg",
+      "sha256": "1b38a55cec86054296336b54d5c63fb6d161b7d2138a2b714cd3e023ae6781ff",
+      "width": 1280,
+      "height": 720,
+      "alt": "Chloe faces her own shadow on the misted glass.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/i-brought-my-own-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-brought-my-own-chair/assets/edition-6f73bb2e9c35caae.jpg",
+      "sha256": "6f73bb2e9c35caae5b0423f968e93476d1ce31f9333e0221e0bbf66e7b84c5a5",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 2. Chloe smiles into a shell held like a telephone. She takes the back of an empty chair. She pulls it across the room toward the glass tank. She sits down at the enclosure.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-brought-my-own-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-brought-my-own-chair/assets/edition-3588fbd3cad7139a.jpg",
+      "sha256": "3588fbd3cad7139a72ffa11a0dd71dca5fb26d04aba7cde616687fe1512e27c5",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 2. Her face meets the shadow on the glass. She looks down past a branch. A green snake rises to eye level. Their noses almost touch through the glass.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-brought-my-own-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-brought-my-own-chair/assets/still-202.jpg",
+      "sha256": "1b38a55cec86054296336b54d5c63fb6d161b7d2138a2b714cd3e023ae6781ff",
+      "width": 1280,
+      "height": 720,
+      "alt": "Chloe leans toward a human profile in the misted glass.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/i-brought-my-own-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

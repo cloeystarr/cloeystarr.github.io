@@ -1,0 +1,55 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/i-gave-myself-the-window/",
+  "title": "Who is left when the performance stops?",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "7c976f8a9ca58cf7acc95888fee95aa04b21a3dd1c591b263f816fccdf4cfa6c",
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "alt": "Chloe stands behind reflective glass in a green dress and crown.",
+    "editorial_reason": "The window stages the tension between display and a private self.",
+    "fit": "cover",
+    "position": "50% 46%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/i-gave-myself-the-window/assets/edition-7c976f8a9ca58cf7.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/i-gave-myself-the-window/assets/edition-7c976f8a9ca58cf7.jpg",
+      "sha256": "7c976f8a9ca58cf7acc95888fee95aa04b21a3dd1c591b263f816fccdf4cfa6c",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Chloe stands behind reflective glass in a green dress and crown.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/i-gave-myself-the-window/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-gave-myself-the-window/assets/edition-059e27876e3b235b.jpg",
+      "sha256": "059e27876e3b235b82887c582955e87f7315d36d9bcdf931c397c2f6c2573a53",
+      "width": 1360,
+      "height": 2234,
+      "alt": "Manga page 1 of 2. Chloe bows her head in the outdoor shower. She reaches up to pull the chain. A woman in green appears in the window. She looks up in the crowd.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-gave-myself-the-window/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-gave-myself-the-window/assets/edition-8ff68d16d83823e0.jpg",
+      "sha256": "8ff68d16d83823e051ee9927f7a3074adabbc9e7575d4eb4a31182fb924e146c",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 2. Her smile falls. Water hits a shoulder. Her hand grips her arm. A dark-haired woman turns in the water. She tips her head back. She turns to face us.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-gave-myself-the-window/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

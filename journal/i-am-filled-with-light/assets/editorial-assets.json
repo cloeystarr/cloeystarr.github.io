@@ -1,0 +1,77 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/i-am-filled-with-light/",
+  "title": "A spiritual life still needs a home",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "12c0c57f42350597df50dd7667a2747f9d51ba15ea440ed7fa0a936acd5e5726",
+    "dimensions": [
+      1344,
+      768
+    ],
+    "alt": "Chloe wears a red crown and holds a candle against the dark woods.",
+    "editorial_reason": "The finished Inanna scene connects a spiritual request with embodied need.",
+    "fit": "cover",
+    "position": "48% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/i-am-filled-with-light/assets/edition-12c0c57f42350597.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/i-am-filled-with-light/assets/edition-12c0c57f42350597.jpg",
+      "sha256": "12c0c57f42350597df50dd7667a2747f9d51ba15ea440ed7fa0a936acd5e5726",
+      "width": 1344,
+      "height": 768,
+      "alt": "Chloe wears a red crown and holds a candle against the dark woods.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/i-am-filled-with-light/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-am-filled-with-light/assets/edition-55173321b25c087e.jpg",
+      "sha256": "55173321b25c087e9a4141fa4402dac8cebf0fcd13d91121b965fa8bdfe1f507",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 3. Chloe in a white veil. She looks up. She gathers the veil against the light. She reaches toward the flame.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-am-filled-with-light/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-am-filled-with-light/assets/edition-317d03cb079c3028.jpg",
+      "sha256": "317d03cb079c302817b4d64fb4612394e56b9f6475c462eb0d03e1afb8d3e653",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 3. A reflection breaks into ripples. A blade appears below the water. Iridescent wings open beside the lake. A sword rises through the surface.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-am-filled-with-light/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/i-am-filled-with-light/assets/edition-48daa06786191846.jpg",
+      "sha256": "48daa06786191846c65aab637533cd223399ab38ffe43212801a5378829b7faf",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 3 of 3. She kneels with the sword. Light spreads through a translucent wing. She walks into the hills in white.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/i-am-filled-with-light/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/assets/editorial/i-am-filled-with-light/gold.jpg",
+      "sha256": "1301ad0a6e52f3328d933a371608d95977d17bdcaf0fdbcc9e0f50d536f8e01b",
+      "width": 1344,
+      "height": 768,
+      "alt": "Gold seen from behind, an iridescent wing crossing the landscape",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/i-am-filled-with-light/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

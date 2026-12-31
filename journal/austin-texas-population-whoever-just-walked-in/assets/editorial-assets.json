@@ -1,62 +1,77 @@
 {
-  "version": 1,
   "canonical_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/",
-  "title": "Austin, Texas, population whoever just walked in",
+  "title": "When being known becomes a trap",
   "updated": "2026-12-30",
+  "cover": {
+    "sha256": "7c4b020e88e65bdb356651e2f9434c701410d3defcd37d1afbf70f8904d88997",
+    "dimensions": [
+      1344,
+      768
+    ],
+    "alt": "Chloe glances toward the diner entrance over her coffee.",
+    "editorial_reason": "A person registering someone else entering supplies the social stakes.",
+    "fit": "cover",
+    "position": "50% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/edition-7c4b020e88e65bdb.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
   "assets": [
     {
-      "id": "austin-texas-population-whoever-just-walked-in-austin-subject",
-      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/austin-texas-population-whoever-just-walked-in-austin-subject.png",
-      "sha256": "cde154b38b2149fe34ec5a3f3ac5080cd9081713a3d4c14da56599a3a43fad1d",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "angle": "The girls know people and skip the line in the story. People know the speaker in the poem and she hides.",
-      "credit": "Original diagram by Chloe Starr editorial studio. The Austin story and Small Town (Poem 23) by Chloe Starr. December 2026. The story and the film depict different scenes.",
-      "alt": "The girls know people and skip the line in the story. People know the speaker in the poem and she hides.",
-      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
-      "platforms": [
-        "website",
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "formats": [
-        {
-          "width": 1080,
-          "height": 1350,
-          "crop": "Full frame; no type cropping."
-        }
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/"
+      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/edition-7c4b020e88e65bdb.jpg",
+      "sha256": "7c4b020e88e65bdb356651e2f9434c701410d3defcd37d1afbf70f8904d88997",
+      "width": 1344,
+      "height": 768,
+      "alt": "Chloe glances toward the diner entrance over her coffee.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     },
     {
-      "id": "austin-texas-population-whoever-just-walked-in-austin-pause",
-      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/austin-texas-population-whoever-just-walked-in-austin-pause.png",
-      "sha256": "86f832b0fcf8bd5d581684d316d5ff40819e980b959a1a7893cb5e93823e25c1",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "angle": "The original So with three periods leaves room for the list to continue. A proposed question mark sounds hostile to the writer.",
-      "credit": "Original diagram by Chloe Starr editorial studio. Austin dialogue as published in December 2026. The second reading is an experiment. The line has no prescribed duration.",
-      "alt": "The original So with three periods leaves room for the list to continue. A proposed question mark sounds hostile to the writer.",
-      "rights": "Original schematic or numerical diagram based on credited published sources. No photography, footage, soundtrack, tracing, private identity record or likeness material used. DM Sans SIL OFL included.",
-      "platforms": [
-        "website",
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "formats": [
-        {
-          "width": 1080,
-          "height": 1350,
-          "crop": "Full frame; no type cropping."
-        }
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/"
+      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/edition-b12af599e85ec692.jpg",
+      "sha256": "b12af599e85ec6925e7ef0da49d4a3cb4b9b8ea65ba0fbafc535a3192e287dfb",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 3. Chloe pauses over coffee in flowered sunglasses. She sits in the booth. A figure waves from the doorway.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/edition-af5decc9071caa0a.jpg",
+      "sha256": "af5decc9071caa0afae4e5ea0f24465165b8e9b8044c720bd70503cf2888e38d",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 3. She reaches across the table for a newspaper. She lifts the paper with both hands. Her feet shift under the table.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/edition-e7e7d107a54b166d.jpg",
+      "sha256": "e7e7d107a54b166dcb6f08649924e52f3d245837187b056c9abc68fff0c0f252",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 3 of 3. She hides her face behind the front page. The headline reads Chloe Starr goes incognito.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/assets/wave.jpg",
+      "sha256": "011ee5fe50456d9d19f54c6bb39979d7799cbbb4c034acc2a2902af65d19b268",
+      "width": 1344,
+      "height": 768,
+      "alt": "A woman in a mustard cardigan waves as a man follows her into the diner.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/austin-texas-population-whoever-just-walked-in/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     }
   ]
 }

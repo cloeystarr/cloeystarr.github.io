@@ -1,0 +1,55 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/",
+  "title": "The problem with making a beautiful moment last forever",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "3f306513cfbe6ff1c3d2e43d4a5de56205a4dbb4601f949533925e9ee137d7cc",
+    "dimensions": [
+      640,
+      832
+    ],
+    "alt": "Coffee pours into a floral cup inside a gold-framed collage.",
+    "editorial_reason": "Retain the pouring moment: the arrested action belongs to the essay about keeping a beautiful moment.",
+    "fit": "cover",
+    "position": "50% 25%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/assets/edition-3f306513cfbe6ff1.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/assets/edition-3f306513cfbe6ff1.jpg",
+      "sha256": "3f306513cfbe6ff1c3d2e43d4a5de56205a4dbb4601f949533925e9ee137d7cc",
+      "width": 640,
+      "height": 832,
+      "alt": "Coffee pours into a floral cup inside a gold-framed collage.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/assets/edition-87aff10ade974dc3.jpg",
+      "sha256": "87aff10ade974dc3f4564a2dccbf234c20e6584f2d427f79e40cd4a0c98034bf",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 2. A dark stream pours from the pot. Chloe holds a china cup and reaches for a pastry. She lifts the pastry. Milk sprays sideways.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/assets/edition-04cefff070d82188.jpg",
+      "sha256": "04cefff070d82188ba090033c24faf0a960455cbbee64b8815ed60f7f122afcb",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 2. Chloe sits on a bed beside a paper. A doll rests on the typewriter. She looks upward between the straps. She rests her cheek on one hand, waiting.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/coffee-photographs-become-a-film/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

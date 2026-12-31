@@ -1,63 +1,176 @@
 {
-  "version": 1,
   "canonical_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
-  "title": "You could’ve waited for me",
-  "updated": "2026-12-29",
+  "title": "Does a ghost owe you the courtesy of waiting?",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "b76bd14bfead02b2e24aad78525a46aaba26988734ec6f53beafe4dc5fdb6f99",
+    "dimensions": [
+      1440,
+      720
+    ],
+    "alt": "Chloe looks toward a sunlit doorway beside purple velvet.",
+    "editorial_reason": "The expression and empty doorway establish an absent companion.",
+    "fit": "cover",
+    "position": "38% 48%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-227.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
   "assets": [
     {
-      "id": "ghost-owning-owing",
-      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/ghost-owning-owing.png",
-      "sha256": "6eef92b9d9fdd4c6434063ed0d1036e6efd979d06f6769caeca7109eb3ce3d23",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "credit": "Two readings of i miss you ghost. Poem and film by Chloe Starr / OMPOM. Original diagram by Chloe Starr editorial studio. The written poem is unchanged.",
-      "source_url": "https://chloestarr.me/poetry/poem-15/",
-      "alt": "The first film reading, owning nothing, is compared with owing nothing, the manuscript wording and second reading. The letter n is highlighted. Both readings belong to the film; the written poem remains unchanged.",
-      "platforms": [
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "editorial_status": "final",
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-227.jpg",
+      "sha256": "b76bd14bfead02b2e24aad78525a46aaba26988734ec6f53beafe4dc5fdb6f99",
+      "width": 1440,
+      "height": 720,
+      "alt": "Chloe looks toward a sunlit doorway beside purple velvet.",
+      "role": "cover",
       "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
-      "release_scope": "Existing77repair website and identical native editions. No new separate social post approved."
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     },
     {
-      "id": "ghost-independent-steps",
-      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/ghost-independent-steps.png",
-      "sha256": "e08dffc191433697d0edcb9509a7aa459628d7360a91f0a008748f0530a6e52d",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "credit": "Chloe Starr / OMPOM production timing notes: heel pause at 5.625 seconds; barefoot trail at 6.375 and 7.125 seconds. These intervals are 0.75 seconds, or 18 frames at 24 fps. Diagram by Chloe Starr editorial studio.",
-      "source_url": "https://chloestarr.me/poetry/poem-15/",
-      "alt": "Her heels pause at 5.625 seconds; the barefoot trail continues at 6.375 and 7.125 seconds. Each of these two intervals is 0.75 seconds, or 18 frames at 24 frames per second. This is a pause; heels resume later in the film.",
-      "platforms": [
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
-      "release_scope": "Existing77repair website and identical native editions. No new separate social post approved."
-    },
-    {
-      "id": "existing-cover",
       "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/cover.jpg",
       "sha256": "a62b8d3631a1b37ed7154b615f7d7f1822c4502ed74e9ea61c9e6fc1aaabd9ea",
       "width": 1440,
       "height": 720,
-      "role": "existing-approved-article-cover",
-      "credit": "i miss you ghost, film by Chloe Starr / OMPOM. Original reference photography Amy V. Cooper; original hair and makeup Maggie Bosworth.",
-      "alt": "Chloe walks toward a bright doorway in i miss you ghost.",
-      "platforms": [
-        "website",
-        "link-preview"
-      ],
-      "editorial_status": "existing-published",
+      "alt": "Chloe walks past dark velvet toward a bright doorway.",
+      "role": "editorial-image",
       "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
-      "release_scope": "Reused in existing article context. No new portrait, photographic edit or separate social release."
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/manga-1.jpg",
+      "sha256": "06bce39b0fbd6f1cb0e789acf003d750b851eb0ca3f2036111e9b4fd60cc5314",
+      "width": 1200,
+      "height": 1440,
+      "alt": "A black stiletto beside a footprint. A woman walks toward a lighted door.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/ghost-owning-owing.png",
+      "sha256": "6eef92b9d9fdd4c6434063ed0d1036e6efd979d06f6769caeca7109eb3ce3d23",
+      "width": 1080,
+      "height": 1350,
+      "alt": "The first film reading, owning nothing, is compared with owing nothing, the manuscript wording and second reading. The letter n is highlighted. Both readings belong to the film; the written poem remains unchanged.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/manga-2.jpg",
+      "sha256": "34d45372b93ddb8b5e9c10f15db6bc32cba088845662d699bdfb958f4c358aff",
+      "width": 1200,
+      "height": 1440,
+      "alt": "She looks down at a trail of prints that goes on without her.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-161.jpg",
+      "sha256": "41e32832715dba22af165eed8d044a990919648ea423df420a2ffdc393a6c1c9",
+      "width": 1440,
+      "height": 720,
+      "alt": "Two cream boots stand behind the marks of bare feet in the velvet.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/ghost-independent-steps.png",
+      "sha256": "e08dffc191433697d0edcb9509a7aa459628d7360a91f0a008748f0530a6e52d",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Her heels pause at 5.625 seconds; the barefoot trail continues at 6.375 and 7.125 seconds. Each of these two intervals is 0.75 seconds, or 18 frames at 24 frames per second. This is a pause; heels resume later in the film.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-107.jpg",
+      "sha256": "fd6334da8159eb5421eb5c53a92736b905cf7776646c80794b7b1f0f331083c0",
+      "width": 1440,
+      "height": 720,
+      "alt": "Chloe looks down, silver light on her eyelids.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-227.jpg",
+      "sha256": "b76bd14bfead02b2e24aad78525a46aaba26988734ec6f53beafe4dc5fdb6f99",
+      "width": 1440,
+      "height": 720,
+      "alt": "She looks up toward the doorway.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-336.jpg",
+      "sha256": "ca8ac8e3498f5ea3ef9c3aeb7065742b62ccba49c85b9901bf686461707acb40",
+      "width": 1440,
+      "height": 720,
+      "alt": "Chloe runs toward the daylight in a dark room.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/manga-3.jpg",
+      "sha256": "a1d6240e3587ee1977e33284ef9885bd1eef272fbfb97131a26d686bf3b2806c",
+      "width": 1200,
+      "height": 1440,
+      "alt": "She runs toward the door. In the final drawing she is walking away.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-381.jpg",
+      "sha256": "0ca9d3f45d4a1e780a159161f0b108d4a1b3783c95e03c1de117160d14030011",
+      "width": 1440,
+      "height": 720,
+      "alt": "Her hand presses against the pale door beside the opening.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/still-650.jpg",
+      "sha256": "8e92c040d6a39c787975ff1605f958a3f20c204d5e6df81a6e40f11516f93279",
+      "width": 1440,
+      "height": 720,
+      "alt": "Her hand has turned palm up against the dark velvet.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/you-couldve-waited-for-me/assets/episode.png",
+      "sha256": "864f4027f16216f1bd64a263c49033d42e0c3b1acc16e08506a19882b37c09e7",
+      "width": 1280,
+      "height": 720,
+      "alt": "Chloe Starr and Ancient Witch in gold linework.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/you-couldve-waited-for-me/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     }
   ]
 }

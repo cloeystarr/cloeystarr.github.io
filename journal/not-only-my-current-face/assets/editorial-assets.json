@@ -1,0 +1,66 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/not-only-my-current-face/",
+  "title": "A mirror that remembers the future",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "7f0ab250b235b4d89a9dc0884c4448990c3db91b852dec525f9075ad617aeea1",
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "alt": "A woman in pink turns above her reflection in an ornate mirrored world.",
+    "editorial_reason": "Retain the finished image: the double and artificial world support the mirror essay.",
+    "fit": "contain",
+    "position": "50% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/not-only-my-current-face/assets/edition-7f0ab250b235b4d8.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/not-only-my-current-face/assets/edition-7f0ab250b235b4d8.jpg",
+      "sha256": "7f0ab250b235b4d89a9dc0884c4448990c3db91b852dec525f9075ad617aeea1",
+      "width": 1080,
+      "height": 1350,
+      "alt": "A woman in pink turns above her reflection in an ornate mirrored world.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/not-only-my-current-face/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/not-only-my-current-face/assets/edition-5abdc08615c0be6b.jpg",
+      "sha256": "5abdc08615c0be6b71fd0627e6d8fff500fad4d8e5b98fcd03845f028e183aca",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 3. A woman in magenta balances on a silver mirror. She stretches out her arms. A giant eye weeps into a pool.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/not-only-my-current-face/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/not-only-my-current-face/assets/edition-79dca39db8d4faeb.jpg",
+      "sha256": "79dca39db8d4faeb4eb4790e6e79e9192304959c68f61b4956ab287171f2e0d2",
+      "width": 1360,
+      "height": 2234,
+      "alt": "Manga page 2 of 3. Chloe looks at a white figure in her hands. Water flows from its body. A green dress floats in clouds. She reaches out above the clouds.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/not-only-my-current-face/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/not-only-my-current-face/assets/edition-b29d9b4022553c18.jpg",
+      "sha256": "b29d9b4022553c18d8abf9018e6727a79ab3d32a8773dd16323d46cea5d5198a",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 3 of 3. Chloe turns in the scalloped shell. She looks up from the shell.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/not-only-my-current-face/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

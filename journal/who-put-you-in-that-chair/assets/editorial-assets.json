@@ -1,86 +1,99 @@
 {
-  "version": 1,
   "canonical_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
   "title": "You can fix my spelling and still misread me",
   "updated": "2026-12-30",
+  "cover": {
+    "sha256": "afe7b022cb0f43baf73dce050ee15af50919a67d4b30ed750bc58bd5608195b5",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "alt": "Chloe crouches beside the red chair in burgundy boots.",
+    "editorial_reason": "Exact cover retained at the author’s direction; show the whole pose.",
+    "fit": "contain",
+    "position": "50% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/knees.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
   "assets": [
     {
-      "id": "grammar-manga-1",
-      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/manga-page-01.jpg",
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/knees.jpg",
+      "sha256": "afe7b022cb0f43baf73dce050ee15af50919a67d4b30ed750bc58bd5608195b5",
+      "width": 800,
+      "height": 1200,
+      "alt": "Chloe crouches beside the red chair in burgundy boots.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/player.jpg",
+      "sha256": "6a15567e747ab7cf771d7b67b3268534dfbc4384bc36913dfed7275608855678",
+      "width": 800,
+      "height": 1200,
+      "alt": "Red velvet chair seen beyond the performer’s braids; poster for Grammar.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/edition-2c41fc18f6bb49bb.jpg",
       "sha256": "2c41fc18f6bb49bb416d4f7fc7cc8179865bad899c8c635a7e3dcdf833237ab6",
       "width": 1200,
       "height": 2000,
-      "role": "production-manga",
-      "angle": "Color manga page one: airborne boots, a glance, the opening lamp, a crouch and a leap establish response to a cue.",
-      "credit": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
       "alt": "Color manga page one: airborne boots, a glance, the opening lamp, a crouch and a leap establish response to a cue.",
-      "rights": "Chloe Starr, OMPOM; exact author-approved article and same-article syndication. Separate promotion and downstream provider uses require their own clearance.",
-      "editorial_status": "author-approved for this article",
+      "role": "manga",
       "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
-      "platforms": [
-        "website",
-        "Medium same article",
-        "Substack web-only same article"
-      ],
-      "formats": [
-        {
-          "width": 1200,
-          "height": 2000,
-          "crop": "Full page; no panel or text cropping."
-        }
-      ]
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     },
     {
-      "id": "grammar-manga-2",
-      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/manga-page-02.jpg",
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/edition-6731f6f3849b7ef2.jpg",
       "sha256": "6731f6f3849b7ef28108ec746fa55e56e24e5fe628b170233d893d84b1fc4ae2",
       "width": 1200,
       "height": 2000,
-      "role": "production-manga",
-      "angle": "Color manga page two: an empty chair, then the view from inside it, followed by the performer crouching under the lamp’s gaze.",
-      "credit": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
       "alt": "Color manga page two: an empty chair, then the view from inside it, followed by the performer crouching under the lamp’s gaze.",
-      "rights": "Chloe Starr, OMPOM; exact author-approved article and same-article syndication. Separate promotion and downstream provider uses require their own clearance.",
-      "editorial_status": "author-approved for this article",
+      "role": "manga",
       "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
-      "platforms": [
-        "website",
-        "Medium same article",
-        "Substack web-only same article"
-      ],
-      "formats": [
-        {
-          "width": 1200,
-          "height": 2000,
-          "crop": "Full page; no panel or text cropping."
-        }
-      ]
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     },
     {
-      "id": "grammar-manga-3",
-      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/manga-page-03.jpg",
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/knees.jpg",
+      "sha256": "afe7b022cb0f43baf73dce050ee15af50919a67d4b30ed750bc58bd5608195b5",
+      "width": 800,
+      "height": 1200,
+      "alt": "The performer’s knees bend in preparation.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/heels.jpg",
+      "sha256": "9311d724e1b110a76dc672ceeadb85c83bb5e0b8a2b792369871ae0114a48152",
+      "width": 800,
+      "height": 1200,
+      "alt": "Both burgundy boots remain planted on the runway.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/who-put-you-in-that-chair/assets/edition-70fb745ef4f1f47e.jpg",
       "sha256": "70fb745ef4f1f47e9a74f2098f67f3748b4421f8f7807181383b1ec53d4040bb",
       "width": 1200,
       "height": 2000,
-      "role": "production-manga",
-      "angle": "Color manga page three: the performer remains standing as light passes over her head; a clap is followed by the closing lamp and a direct look.",
-      "credit": "Color manga for Grammar. Poem and direction by Chloe Starr. Photography inspiration by Ariel Dubov. OMPOM.",
       "alt": "Color manga page three: the performer remains standing as light passes over her head; a clap is followed by the closing lamp and a direct look.",
-      "rights": "Chloe Starr, OMPOM; exact author-approved article and same-article syndication. Separate promotion and downstream provider uses require their own clearance.",
-      "editorial_status": "author-approved for this article",
+      "role": "manga",
       "article_url": "https://chloestarr.me/journal/who-put-you-in-that-chair/",
-      "platforms": [
-        "website",
-        "Medium same article",
-        "Substack web-only same article"
-      ],
-      "formats": [
-        {
-          "width": 1200,
-          "height": 2000,
-          "crop": "Full page; no panel or text cropping."
-        }
-      ]
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/",
+  "title": "The trouble with a lover made to order",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "d02bc1d6bce123c9a0a70b88d20b2a7bde1c914f5f05a8578d5d41ce7b6126e0",
+    "dimensions": [
+      1536,
+      864
+    ],
+    "alt": "Chloe faces the man formed from sand by the water.",
+    "editorial_reason": "The human and constructed lover make the central relationship visible together.",
+    "fit": "cover",
+    "position": "50% 48%",
+    "scale": 1.22,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/assets/edition-d02bc1d6bce123c9.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/assets/edition-d02bc1d6bce123c9.jpg",
+      "sha256": "d02bc1d6bce123c9a0a70b88d20b2a7bde1c914f5f05a8578d5d41ce7b6126e0",
+      "width": 1536,
+      "height": 864,
+      "alt": "Chloe faces the man formed from sand by the water.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/assets/sand-1.jpg",
+      "sha256": "0f90004e48b44783e17b118bbdfdd52bdac63179fde186c4a3b8652a5d2a688d",
+      "width": 1120,
+      "height": 1930,
+      "alt": "Sand Study, page 1 of 3. Grains cling to Chloe’s lip. She studies the smooth patch beneath the sand man’s nose and pinches sand between her chipped nails.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/assets/sand-2.jpg",
+      "sha256": "8e87beffc374ef164eafe1f2085361529e9ef6b97c297a8075ce3d3cd8025ed1",
+      "width": 1120,
+      "height": 1930,
+      "alt": "Sand Study, page 2 of 3. Chloe presses the sand into place and traces the line between his lips. Kneeling on the beach, she leans toward him.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/assets/sand-3.jpg",
+      "sha256": "b1de2ecf31f406bda3a432b69ac7a2a47ac2d36e687654908e5d84b975e318cf",
+      "width": 1120,
+      "height": 1930,
+      "alt": "Sand Study, page 3 of 3. The kiss takes his mouth away. As the sand falls, Chloe reaches up with another pinch.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/assets/still-530.jpg",
+      "sha256": "d091b01e89b6d04bffc8c2ea5cd21c8612f8506080c48aa40f373874cf31885a",
+      "width": 1536,
+      "height": 864,
+      "alt": "Chloe sits alone on a rock ledge above the surf. A pale seam runs down the cliff on the right.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/do-i-have-something-on-my-lip/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

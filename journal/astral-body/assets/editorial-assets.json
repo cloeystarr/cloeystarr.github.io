@@ -1,57 +1,110 @@
 {
-  "version": 1,
   "canonical_url": "https://chloestarr.me/journal/astral-body/",
-  "title": "You don’t remember talking to me",
-  "updated": "2026-12-29",
+  "title": "How much of my life have I missed?",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "dce5d0eea24169fe9e73ae64216c8f16ccb88551235d3617415b0b86562e477a",
+    "dimensions": [
+      1440,
+      810
+    ],
+    "alt": "Two silver-clad versions of Chloe meet at the shoulder.",
+    "editorial_reason": "The two selves and the touch make the alternate-life question visible.",
+    "fit": "cover",
+    "position": "50% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/astral-body/assets/still-624.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
   "assets": [
     {
-      "id": "two-witnesses",
-      "url": "https://chloestarr.me/journal/astral-body/assets/two-witnesses.png",
-      "sha256": "2381f823e7a42f7b7cc8e78719a7f1c6ab2ee745f1d5fe827fb783f647fd51bb",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "credit": "Chloe Starr editorial studio; Two works by Chloe Starr: the fictional Breath of Fire, within her Prometheus Rising paper, and Poem 35. The diagram compares their different uses of an encounter.",
-      "alt": "In Breath of Fire a stranger speaks to the cyclist, giving her evidence of her existence. In Astral Body the speaker remembers a visit but the person addressed has no memory of speaking. The visitor is identified as a double.",
-      "platforms": [
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/astral-body/"
+      "url": "https://chloestarr.me/journal/astral-body/assets/still-624.jpg",
+      "sha256": "dce5d0eea24169fe9e73ae64216c8f16ccb88551235d3617415b0b86562e477a",
+      "width": 1440,
+      "height": 810,
+      "alt": "Two silver-clad versions of Chloe meet at the shoulder.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     },
     {
-      "id": "touch",
-      "url": "https://chloestarr.me/journal/astral-body/assets/touch.png",
-      "sha256": "cdb85ed7a9bcaf87c55ade089274f0a632b031bab4bdf9f20792097e7ed1e4a4",
-      "width": 1080,
-      "height": 1350,
-      "role": "original-evidence-graphic",
-      "credit": "Chloe Starr editorial studio; Astral Body sound design, from the released production notes and companion transcript. Cue order only: the opening heel strike is slowed to quarter speed, then heard more softly on the other side. No measured interval is implied.",
-      "alt": "A heel strike from the beginning plays at quarter speed. On the right, a hand rises to a shoulder. The same sound arrives softer on the left where the second woman closes her eyes. Order only, not measured delay.",
-      "platforms": [
-        "LinkedIn",
-        "X",
-        "Instagram"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/astral-body/"
-    },
-    {
-      "id": "og",
-      "url": "https://chloestarr.me/journal/astral-body/assets/astral-og-20261230.png",
-      "sha256": "4b7571b81b899805abe569bdbaf9643c686bdded92a4b894d1b47b0115d9af28",
+      "url": "https://chloestarr.me/journal/astral-body/assets/manga-1.jpg",
+      "sha256": "285a11b1479ec46f8e44e0f7b3338b2e6812bca9f9f1b97a1b8b2b17a62bd04d",
       "width": 1200,
-      "height": 630,
-      "role": "share-preview",
-      "credit": "Original diagram and editorial layout by Chloe Starr editorial studio.",
-      "alt": "You don’t remember talking to me",
-      "platforms": [
-        "link-preview"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/astral-body/"
+      "height": 2352,
+      "alt": "Page 1. Silver heels stop on violet marble. One more tap. A woman turns to listen.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/astral-body/assets/manga-2.jpg",
+      "sha256": "c9122e4cb9184518096cf738c7505f5abc50402cf88776c490547aa5ce801039",
+      "width": 1200,
+      "height": 2352,
+      "alt": "Page 2. She watches an amber spot float off her shoulder and begins to walk.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/astral-body/assets/manga-3.jpg",
+      "sha256": "1e4fddfee2c8fffc69651c1713590fb0b1e22438e6325ed5de753d1bade154da",
+      "width": 1200,
+      "height": 2352,
+      "alt": "Page 3. From above, a white figure crosses a long shadow. From below, a heel passes overhead. Light appears ahead.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/astral-body/assets/manga-4.jpg",
+      "sha256": "c9181fec1dace46ca2809f726d67300af5a15ffaf2c6544b935e7e77c998f5fd",
+      "width": 1200,
+      "height": 2352,
+      "alt": "Page 4. A circle crosses the columns. A silver heel disappears. Fingers and a shadow meet in the light.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/astral-body/assets/manga-5.jpg",
+      "sha256": "5ffb8f75f884a80f464928934d5f148043f2e590758501082dd53e8af547aff4",
+      "width": 1200,
+      "height": 2352,
+      "alt": "Page 5. She touches the column, looks up and sees her double looking back across the gallery.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/astral-body/assets/manga-6.jpg",
+      "sha256": "2ad0ef51d2edec1ff9be98aefd31044b7fb0f79bd615f941d7abc39a1b93afa2",
+      "width": 1200,
+      "height": 2352,
+      "alt": "Page 6. The other woman glances back and disappears. The light settles on the watcher’s neck.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/astral-body/assets/still-624.jpg",
+      "sha256": "dce5d0eea24169fe9e73ae64216c8f16ccb88551235d3617415b0b86562e477a",
+      "width": 1440,
+      "height": 810,
+      "alt": "The woman on the right touches her own shoulder. The woman on the left closes her eyes as her shoulder lights up.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/astral-body/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
     }
   ]
 }

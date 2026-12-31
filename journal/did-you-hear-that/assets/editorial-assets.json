@@ -1,0 +1,66 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/did-you-hear-that/",
+  "title": "When the voice in the walls sounds like your own",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "b1e9044e9a00972e641a3745823e4660941d338f03561dec4f28fbb6b9a6ec19",
+    "dimensions": [
+      1344,
+      768
+    ],
+    "alt": "Chloe turns toward a sound in the dim room.",
+    "editorial_reason": "A listening face introduces the uncertainty of the voice.",
+    "fit": "cover",
+    "position": "50% 50%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/did-you-hear-that/assets/edition-b1e9044e9a00972e.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/did-you-hear-that/assets/edition-b1e9044e9a00972e.jpg",
+      "sha256": "b1e9044e9a00972e641a3745823e4660941d338f03561dec4f28fbb6b9a6ec19",
+      "width": 1344,
+      "height": 768,
+      "alt": "Chloe turns toward a sound in the dim room.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/did-you-hear-that/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/did-you-hear-that/assets/edition-4b9ad73be542001a.jpg",
+      "sha256": "4b9ad73be542001a4711715740066a4fa566950c5137920aa2b76c6b8558a5f1",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 2. Chloe listens in a steel lift. She follows a sound. Her profile turns toward the wall. Her fist taps the metal.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/did-you-hear-that/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/did-you-hear-that/assets/edition-60004247adcb05f4.jpg",
+      "sha256": "60004247adcb05f413d80608fa727c4203d36be673b42ffb8e4d3728eca35bb7",
+      "width": 1360,
+      "height": 2234,
+      "alt": "Manga page 2 of 2. Both arms hang down while the shadow still raises its fist. She looks sideways. Her eyes shift again. A silhouette raises a finger to its lips. She looks straight ahead.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/did-you-hear-that/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/did-you-hear-that/assets/turn.jpg",
+      "sha256": "b1e9044e9a00972e641a3745823e4660941d338f03561dec4f28fbb6b9a6ec19",
+      "width": 1344,
+      "height": 768,
+      "alt": "Chloe turns with her mouth slightly open.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/did-you-hear-that/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}

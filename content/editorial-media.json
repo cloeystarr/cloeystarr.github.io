@@ -107,7 +107,8 @@
     "monika-makes-room-for-the-noise",
     "jetta-blaine-past-the-candles",
     "sarah-knapik-close-the-journal",
-    "mark-sandstorm-before-the-music-starts"
+    "mark-sandstorm-before-the-music-starts",
+    "numb"
   ],
   "assets": {
     "/journal/oliver-caspersen-has-another-part-for-me/assets/venusian-published-thumbnail.jpg": {
@@ -8831,6 +8832,526 @@
       "author_release_approval": "2026-12-30",
       "method": "Frame from The Iron Price by Chloe Starr and OMPOM. ImageGen and H3 Max.",
       "scope": "The Iron Price website edition and associated poem. Poster also used on Portals and for article sharing."
+    },
+    "/journal/did-you-hear-that/assets/edition-b1e9044e9a00972e.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1344,
+      "height": 768,
+      "sha256": "b1e9044e9a00972e641a3745823e4660941d338f03561dec4f28fbb6b9a6ec19",
+      "reviewed": true,
+      "alt": "Chloe turns toward a sound in the dim room.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/did-you-hear-that/assets/edition-4b9ad73be542001a.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "4b9ad73be542001a4711715740066a4fa566950c5137920aa2b76c6b8558a5f1",
+      "reviewed": true,
+      "alt": "Manga page 1 of 2. Chloe listens in a steel lift. She follows a sound. Her profile turns toward the wall. Her fist taps the metal.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/did-you-hear-that/assets/edition-60004247adcb05f4.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2234,
+      "sha256": "60004247adcb05f413d80608fa727c4203d36be673b42ffb8e4d3728eca35bb7",
+      "reviewed": true,
+      "alt": "Manga page 2 of 2. Both arms hang down while the shadow still raises its fist. She looks sideways. Her eyes shift again. A silhouette raises a finger to its lips. She looks straight ahead.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/not-only-my-current-face/assets/edition-7f0ab250b235b4d8.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7f0ab250b235b4d89a9dc0884c4448990c3db91b852dec525f9075ad617aeea1",
+      "reviewed": true,
+      "alt": "A woman in pink turns above her reflection in an ornate mirrored world.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/not-only-my-current-face/assets/edition-5abdc08615c0be6b.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "5abdc08615c0be6b71fd0627e6d8fff500fad4d8e5b98fcd03845f028e183aca",
+      "reviewed": true,
+      "alt": "Manga page 1 of 3. A woman in magenta balances on a silver mirror. She stretches out her arms. A giant eye weeps into a pool.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/not-only-my-current-face/assets/edition-79dca39db8d4faeb.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2234,
+      "sha256": "79dca39db8d4faeb4eb4790e6e79e9192304959c68f61b4956ab287171f2e0d2",
+      "reviewed": true,
+      "alt": "Manga page 2 of 3. Chloe looks at a white figure in her hands. Water flows from its body. A green dress floats in clouds. She reaches out above the clouds.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/not-only-my-current-face/assets/edition-b29d9b4022553c18.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "b29d9b4022553c18d8abf9018e6727a79ab3d32a8773dd16323d46cea5d5198a",
+      "reviewed": true,
+      "alt": "Manga page 3 of 3. Chloe turns in the scalloped shell. She looks up from the shell.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/coffee-photographs-become-a-film/assets/edition-3f306513cfbe6ff1.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 640,
+      "height": 832,
+      "sha256": "3f306513cfbe6ff1c3d2e43d4a5de56205a4dbb4601f949533925e9ee137d7cc",
+      "reviewed": true,
+      "alt": "Coffee pours into a floral cup inside a gold-framed collage.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/coffee-photographs-become-a-film/assets/edition-87aff10ade974dc3.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "87aff10ade974dc3f4564a2dccbf234c20e6584f2d427f79e40cd4a0c98034bf",
+      "reviewed": true,
+      "alt": "Manga page 1 of 2. A dark stream pours from the pot. Chloe holds a china cup and reaches for a pastry. She lifts the pastry. Milk sprays sideways.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/coffee-photographs-become-a-film/assets/edition-04cefff070d82188.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "04cefff070d82188ba090033c24faf0a960455cbbee64b8815ed60f7f122afcb",
+      "reviewed": true,
+      "alt": "Manga page 2 of 2. Chloe sits on a bed beside a paper. A doll rests on the typewriter. She looks upward between the straps. She rests her cheek on one hand, waiting.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/austin-texas-population-whoever-just-walked-in/assets/edition-7c4b020e88e65bdb.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1344,
+      "height": 768,
+      "sha256": "7c4b020e88e65bdb356651e2f9434c701410d3defcd37d1afbf70f8904d88997",
+      "reviewed": true,
+      "alt": "Chloe glances toward the diner entrance over her coffee.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/austin-texas-population-whoever-just-walked-in/assets/edition-b12af599e85ec692.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "b12af599e85ec6925e7ef0da49d4a3cb4b9b8ea65ba0fbafc535a3192e287dfb",
+      "reviewed": true,
+      "alt": "Manga page 1 of 3. Chloe pauses over coffee in flowered sunglasses. She sits in the booth. A figure waves from the doorway.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/austin-texas-population-whoever-just-walked-in/assets/edition-af5decc9071caa0a.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "af5decc9071caa0afae4e5ea0f24465165b8e9b8044c720bd70503cf2888e38d",
+      "reviewed": true,
+      "alt": "Manga page 2 of 3. She reaches across the table for a newspaper. She lifts the paper with both hands. Her feet shift under the table.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/austin-texas-population-whoever-just-walked-in/assets/edition-e7e7d107a54b166d.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "e7e7d107a54b166dcb6f08649924e52f3d245837187b056c9abc68fff0c0f252",
+      "reviewed": true,
+      "alt": "Manga page 3 of 3. She hides her face behind the front page. The headline reads Chloe Starr goes incognito.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-gave-myself-the-window/assets/edition-7c976f8a9ca58cf7.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7c976f8a9ca58cf7acc95888fee95aa04b21a3dd1c591b263f816fccdf4cfa6c",
+      "reviewed": true,
+      "alt": "Chloe stands behind reflective glass in a green dress and crown.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-gave-myself-the-window/assets/edition-059e27876e3b235b.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2234,
+      "sha256": "059e27876e3b235b82887c582955e87f7315d36d9bcdf931c397c2f6c2573a53",
+      "reviewed": true,
+      "alt": "Manga page 1 of 2. Chloe bows her head in the outdoor shower. She reaches up to pull the chain. A woman in green appears in the window. She looks up in the crowd.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-gave-myself-the-window/assets/edition-8ff68d16d83823e0.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "8ff68d16d83823e051ee9927f7a3074adabbc9e7575d4eb4a31182fb924e146c",
+      "reviewed": true,
+      "alt": "Manga page 2 of 2. Her smile falls. Water hits a shoulder. Her hand grips her arm. A dark-haired woman turns in the water. She tips her head back. She turns to face us.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-21a5fa39839ddefb.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1344,
+      "height": 768,
+      "sha256": "21a5fa39839ddefb3f42472a04e1af2e817c3809eb2350a700725f1576c509bf",
+      "reviewed": true,
+      "alt": "Chloe looks up through branches that cross the tiny lights in her hair.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-cb43dd17987bf15f.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "cb43dd17987bf15f8084a6adeb3f6c47914393da168492bee6fbdbcab00cb997",
+      "reviewed": true,
+      "alt": "Manga page 1 of 3. Chloe holds a length of thread in the woods. A needle lies in the leaves. Thread crosses her face.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-5642d0327e38f7ce.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "5642d0327e38f7ce19cb3422e1c8ba097995f0d423a56ea2183ad18b28a9e013",
+      "reviewed": true,
+      "alt": "Manga page 2 of 3. Her fingers meet at the opening in her dress. A stitch goes in. She draws the thread taut. A branch cuts across the sky.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-thought-forgetting-you-would-feel-better-than-this/assets/edition-ede89206d48a17ff.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2234,
+      "sha256": "ede89206d48a17ffe972b600d1e4a3616d6ae1ef26d1257b011bed3cac595fbc",
+      "reviewed": true,
+      "alt": "Manga page 3 of 3. From far above she is alone under the trees. She turns toward specks of light. The canopy closes overhead.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/edition-6abdbe759ad1fdc8.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1440,
+      "height": 704,
+      "sha256": "6abdbe759ad1fdc845e283c0ffa530e9bfb7dfbb0e483d0160b631dc545ef55d",
+      "reviewed": true,
+      "alt": "A red-haired woman looks out through blue glass and droplets.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/edition-03560d0033d17dbe.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "03560d0033d17dbe56ac2f4ed1b7808dc89168af5c485d0341e8cd08dc68eb09",
+      "reviewed": true,
+      "alt": "Manga page 1 of 3. She unscrews a blue bottle. She lifts it above her head. The blue bottle tilts. A drop glints on her closed eyelid.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/edition-d90a27dc28c464ce.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "d90a27dc28c464ce455d06e0578b63ff66e2508a3ececb5b50835e56db4a44c8",
+      "reviewed": true,
+      "alt": "Manga page 2 of 3. She stands at a stone balcony. A courtyard drops away below her. She turns back into the wind.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-we-be-in-love-on-the-same-day/assets/edition-2b7533c9b4ce4138.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "2b7533c9b4ce41380f942c6623f41027d4684694bee1bd40634634db928db594",
+      "reviewed": true,
+      "alt": "Manga page 3 of 3. She presses a hand to her chest. Her face appears in blue light. Her face is caught in a star-shaped glass bottle.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-am-filled-with-light/assets/edition-12c0c57f42350597.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1344,
+      "height": 768,
+      "sha256": "12c0c57f42350597df50dd7667a2747f9d51ba15ea440ed7fa0a936acd5e5726",
+      "reviewed": true,
+      "alt": "Chloe wears a red crown and holds a candle against the dark woods.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-am-filled-with-light/assets/edition-55173321b25c087e.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "55173321b25c087e9a4141fa4402dac8cebf0fcd13d91121b965fa8bdfe1f507",
+      "reviewed": true,
+      "alt": "Manga page 1 of 3. Chloe in a white veil. She looks up. She gathers the veil against the light. She reaches toward the flame.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-am-filled-with-light/assets/edition-317d03cb079c3028.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "317d03cb079c302817b4d64fb4612394e56b9f6475c462eb0d03e1afb8d3e653",
+      "reviewed": true,
+      "alt": "Manga page 2 of 3. A reflection breaks into ripples. A blade appears below the water. Iridescent wings open beside the lake. A sword rises through the surface.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-am-filled-with-light/assets/edition-48daa06786191846.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "48daa06786191846c65aab637533cd223399ab38ffe43212801a5378829b7faf",
+      "reviewed": true,
+      "alt": "Manga page 3 of 3. She kneels with the sword. Light spreads through a translucent wing. She walks into the hills in white.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/do-i-have-something-on-my-lip/assets/edition-d02bc1d6bce123c9.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1536,
+      "height": 864,
+      "sha256": "d02bc1d6bce123c9a0a70b88d20b2a7bde1c914f5f05a8578d5d41ce7b6126e0",
+      "reviewed": true,
+      "alt": "Chloe faces the man formed from sand by the water.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-brought-my-own-chair/assets/edition-1b38a55cec860542.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1b38a55cec86054296336b54d5c63fb6d161b7d2138a2b714cd3e023ae6781ff",
+      "reviewed": true,
+      "alt": "Chloe faces her own shadow on the misted glass.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-brought-my-own-chair/assets/edition-6f73bb2e9c35caae.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "6f73bb2e9c35caae5b0423f968e93476d1ce31f9333e0221e0bbf66e7b84c5a5",
+      "reviewed": true,
+      "alt": "Manga page 1 of 2. Chloe smiles into a shell held like a telephone. She takes the back of an empty chair. She pulls it across the room toward the glass tank. She sits down at the enclosure.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/i-brought-my-own-chair/assets/edition-3588fbd3cad7139a.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "3588fbd3cad7139a72ffa11a0dd71dca5fb26d04aba7cde616687fe1512e27c5",
+      "reviewed": true,
+      "alt": "Manga page 2 of 2. Her face meets the shadow on the glass. She looks down past a branch. A green snake rises to eye level. Their noses almost touch through the glass.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-2b173239cc1fde30.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 768,
+      "height": 1024,
+      "sha256": "2b173239cc1fde307dc9fb6c20e8aa29989fb0611fdcc5fbdc1d9d7f4227443f",
+      "reviewed": true,
+      "alt": "Chloe grips the satin jumpsuit and cries out against a red background.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-be006a510ef8d193.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "be006a510ef8d193a57c427d3439a161a9d0c164805ff69ec7b3de2548855bf0",
+      "reviewed": true,
+      "alt": "Manga page 1 of 2. A black stiletto touches the red runway. Chloe walks forward alone. The runway narrows around her. The image flashes white.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-ce3d239a01d240c6.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "ce3d239a01d240c66aeca39444f147189285e81a0a5d57caff11a8ff3d84d39a",
+      "reviewed": true,
+      "alt": "Manga page 2 of 2. From above a spotlight holds her in a disk. She faces down into the light. Cutlery appears at her sides. The spotlight becomes a dinner plate. Chloe pulls the satin jumpsuit away from her body and screams.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/well-ill-let-you-go/assets/edition-1faf0ce3723330fb.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 768,
+      "height": 1024,
+      "sha256": "1faf0ce3723330fbd56ba4abdea658659668e2e7351491754e834af5760eede2",
+      "reviewed": true,
+      "alt": "Chloe looks back beside the outdoor staircase.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/well-ill-let-you-go/assets/edition-93dec29d253bbf9c.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2234,
+      "sha256": "93dec29d253bbf9c4f7844830b8ec07af380afdc3e959af1cc82b0aa84e22189",
+      "reviewed": true,
+      "alt": "Manga page 1 of 2. Chloe glances sideways on a metal staircase. Platform heels rest on the steps. She looks down at the chain. A hand holds the brass clasp.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/well-ill-let-you-go/assets/edition-c29e56efcf57344c.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1360,
+      "height": 2232,
+      "sha256": "c29e56efcf57344cc1bd8b5b8c24077e16094c205215d21af7688b06ca4f10d2",
+      "reviewed": true,
+      "alt": "Manga page 2 of 2. The clasp slips off the ring. Heels turn near an exit sign. Her feet climb the steps. One heel is still visible from below. The iris closes around a brass ring.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/who-put-you-in-that-chair/assets/edition-2c41fc18f6bb49bb.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1200,
+      "height": 2000,
+      "sha256": "2c41fc18f6bb49bb416d4f7fc7cc8179865bad899c8c635a7e3dcdf833237ab6",
+      "reviewed": true,
+      "alt": "Color manga page one: airborne boots, a glance, the opening lamp, a crouch and a leap establish response to a cue.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/who-put-you-in-that-chair/assets/edition-6731f6f3849b7ef2.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1200,
+      "height": 2000,
+      "sha256": "6731f6f3849b7ef28108ec746fa55e56e24e5fe628b170233d893d84b1fc4ae2",
+      "reviewed": true,
+      "alt": "Color manga page two: an empty chair, then the view from inside it, followed by the performer crouching under the lamp’s gaze.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/who-put-you-in-that-chair/assets/edition-70fb745ef4f1f47e.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1200,
+      "height": 2000,
+      "sha256": "70fb745ef4f1f47e9a74f2098f67f3748b4421f8f7807181383b1ec53d4040bb",
+      "reviewed": true,
+      "alt": "Color manga page three: the performer remains standing as light passes over her head; a clap is followed by the closing lamp and a direct look.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-c397710bd6ddcde0.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 960,
+      "height": 590,
+      "sha256": "c397710bd6ddcde03862b17ee3fc93ea02157629072186b99ca09008a0baeb02",
+      "reviewed": true,
+      "alt": "Two women lean toward each other across the tea table.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-e5fb0e4798d3e96b.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 960,
+      "height": 590,
+      "sha256": "e5fb0e4798d3e96b7227560a6ce47a3abd72d4416d8c6fab402c67ac1220d078",
+      "reviewed": true,
+      "alt": "Numb: the released film",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-4482c1551b9253bd.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1000,
+      "height": 1490,
+      "sha256": "4482c1551b9253bd0b62482f6b9d971c2267ab2395653d911818ce53b3bdc9b9",
+      "reviewed": true,
+      "alt": "Cream boots cross the carpet to the woman in red.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-c4f24171548ee8c2.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1000,
+      "height": 1490,
+      "sha256": "c4f24171548ee8c2dddf6914b1952df1dc7ced0732ec34bffc017b90f181ad8c",
+      "reviewed": true,
+      "alt": "Two women lean over the table. “i’m on nothing”",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-c5cecdaf9a99c5ee.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1000,
+      "height": 1318,
+      "sha256": "c5cecdaf9a99c5ee3bf011803380318264931ea78fa7c6f957716c2559c43382",
+      "reviewed": true,
+      "alt": "Dark hair passes between us and the chair. The guest vanishes.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-10c1b392753435f9.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 960,
+      "height": 590,
+      "sha256": "10c1b392753435f960189d470e51cbb19ec9c74b40c547a6e4c696dcfac9b899",
+      "reviewed": true,
+      "alt": "The second chair, the rose and the brass spoon.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-7f5a412d290dec2a.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1000,
+      "height": 1490,
+      "sha256": "7f5a412d290dec2aa43dc4aaffdf121ce5d361f5fe2c6bb51171b1ca9160fb25",
+      "reviewed": true,
+      "alt": "The table from above. Lipstick on the cup. “and i feel numb”",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-3c62d8136ef2c502.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 960,
+      "height": 590,
+      "sha256": "3c62d8136ef2c502d15cee9dca47a86792d802ba3c0c2858e82beec86a18f2db",
+      "reviewed": true,
+      "alt": "A lipstick mark on the rim of the cup.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-5ec59eb18c7fddf4.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 1000,
+      "height": 1490,
+      "sha256": "5ec59eb18c7fddf43d0e21e6ab5b100d248808d90aeaf1a05ef72de66425520f",
+      "reviewed": true,
+      "alt": "Chloe looks sideways and lifts a curl away from her ear.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
+    },
+    "/journal/numb/assets/edition-0ed8f1844ab4a274.jpg": {
+      "kind": "ai_art",
+      "source": "Chloe Starr / OMPOM; finished poetry-film artwork and original collaborators credited in article.",
+      "width": 400,
+      "height": 600,
+      "sha256": "0ed8f1844ab4a2745c37e0fce3cae4a76f6cbebd532a1599987bda45c0930c80",
+      "reviewed": true,
+      "alt": "A floating rose hat and a pair of teacups.",
+      "method": "Existing finished authored poetry-film artwork or exact static export of an author-approved manga page. Same approved essay publication; no new production."
     }
   }
 }

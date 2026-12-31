@@ -1,0 +1,66 @@
+{
+  "canonical_url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/",
+  "title": "When a scene decides what you’re worth",
+  "updated": "2026-12-30",
+  "cover": {
+    "sha256": "2b173239cc1fde307dc9fb6c20e8aa29989fb0611fdcc5fbdc1d9d7f4227443f",
+    "dimensions": [
+      768,
+      1024
+    ],
+    "alt": "Chloe grips the satin jumpsuit and cries out against a red background.",
+    "editorial_reason": "The visible performance of distress introduces the cost of being appraised.",
+    "fit": "cover",
+    "position": "50% 16%",
+    "scale": 1,
+    "credit": "Film/art by Chloe Starr; original collaborators and source photography remain credited in the linked essay.",
+    "url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-2b173239cc1fde30.jpg",
+    "editorial_status": "author-approved for this essay and matching syndication"
+  },
+  "assets": [
+    {
+      "url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-2b173239cc1fde30.jpg",
+      "sha256": "2b173239cc1fde307dc9fb6c20e8aa29989fb0611fdcc5fbdc1d9d7f4227443f",
+      "width": 768,
+      "height": 1024,
+      "alt": "Chloe grips the satin jumpsuit and cries out against a red background.",
+      "role": "cover",
+      "article_url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-be006a510ef8d193.jpg",
+      "sha256": "be006a510ef8d193a57c427d3439a161a9d0c164805ff69ec7b3de2548855bf0",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 1 of 2. A black stiletto touches the red runway. Chloe walks forward alone. The runway narrows around her. The image flashes white.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/assets/waist.jpg",
+      "sha256": "60099d5d901137baaca390739e34c82e5e5b08fbca5b31bcd7317bd7c06fc083",
+      "width": 768,
+      "height": 1024,
+      "alt": "Both hands lie flat on the gathered waist.",
+      "role": "editorial-image",
+      "article_url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    },
+    {
+      "url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/assets/edition-ce3d239a01d240c6.jpg",
+      "sha256": "ce3d239a01d240c66aeca39444f147189285e81a0a5d57caff11a8ff3d84d39a",
+      "width": 1360,
+      "height": 2232,
+      "alt": "Manga page 2 of 2. From above a spotlight holds her in a disk. She faces down into the light. Cutlery appears at her sides. The spotlight becomes a dinner plate. Chloe pulls the satin jumpsuit away from her body and screams.",
+      "role": "manga",
+      "article_url": "https://chloestarr.me/journal/could-you-say-that-again-in-front-of-everybody/",
+      "editorial_status": "author-approved same-article publication",
+      "rights": "Chloe Starr / OMPOM; original source collaborators credited in essay. No new provider or standalone-promotion permission."
+    }
+  ]
+}
