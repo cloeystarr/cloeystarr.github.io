@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/jetta-blaine-past-the-candles/",
+  "title": "What does a facilitator owe you after a ceremony?",
+  "updated": "2026-12-31",
+  "cover": {
+    "url": "https://chloestarr.me/journal/jetta-blaine-past-the-candles/assets/jetta-tree.jpg",
+    "sha256": "96a500d057001393344120024aeab807051f2812dbc21f1c2a7089922bb2ca2f",
+    "width": 1000,
+    "height": 667,
+    "alt": "Jetta Blaine seated among the branches of a sunlit tree.",
+    "credit": "Jetta Blaine. Portrait published on her website; photographer and capture date unverified.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Exact previously published environmental portrait from Jetta Blaine’s website. Full source frame retained with the named subject’s face visible; replaces the group opening.",
+    "rights": "Contextual artist identification from her own website within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/jetta-blaine-past-the-candles/assets/jetta-tree.jpg",
+    "sha256": "96a500d057001393344120024aeab807051f2812dbc21f1c2a7089922bb2ca2f",
+    "width": 1000,
+    "height": 667,
+    "alt": "Jetta Blaine seated among the branches of a sunlit tree.",
+    "credit": "Jetta Blaine. Portrait published on her website; photographer and capture date unverified.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Exact previously published environmental portrait from Jetta Blaine’s website. Full source frame retained with the named subject’s face visible; replaces the group opening.",
+    "rights": "Contextual artist identification from her own website within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "assets": [
+    {
+      "id": "jetta-learning-to-teaching",
+      "url": "https://chloestarr.me/journal/jetta-blaine-past-the-candles/assets/jetta-learning-to-teaching.png",
+      "sha256": "ca5c3d3c76ec1be774eb4e860e8a05e7dbb4cef119c3040bd7c79e4777b0040b",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Blaine lists yoga, massage, coaching and somatics training. A 2025 workshop announcement and 2026 panel listing follow.",
+      "role": "original-evidence-graphic",
+      "credit": "Diagram: Chloe Starr editorial studio. Sources: Blaine’s biography, workshop announcement and conference listing.",
+      "source_urls": [
+        "https://www.jettablaine.com/about",
+        "https://www.moonflowerkambo.com/events/kambo-practitioners-intro-to-trauma-informed-care-workshop"
+      ],
+      "source_notes": [
+        "2026 BEYOND Wonderland program, Austin; indexed original speaker listing and preview checked December 31, 2026. Original URLs subsequently returned 404. Planned listing only, no observed attendance."
+      ],
+      "rights": "Original typographic reading of self-reported training and public event announcements; no independent credential verification or observed attendance.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/jetta-blaine-past-the-candles/",
+      "release_scope": "Existing article repair only; no separate social send approved."
+    }
+  ],
+  "source_scope": "Exact existing environmental portrait and gathering photograph for contextual discussion, with source credit. Original career/teaching diagram distinguishes self-reported training from event announcements; no clinical result, safety claim or participation represented."
+}

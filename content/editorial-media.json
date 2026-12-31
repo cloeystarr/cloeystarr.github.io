@@ -5241,18 +5241,17 @@
       "width": 1279,
       "height": 853,
       "reviewed": "2026-12-19",
-      "method": "Unaltered source excerpt except web format and size; no generated likeness",
-      "author_release_approval": "Chloe explicitly requests autonomous Jetta story and site, Medium, web-only Substack publication, no emails or notifications."
+      "method": "Unaltered source excerpt except web format and size; no generated likeness"
     },
     "/journal/jetta-blaine-past-the-candles/assets/jetta-tree.jpg": {
       "kind": "quoted_source",
-      "source": "Jetta Blaine public website, selected source photograph discussed in profile. Photographer not stated on inspected page; not Chloe attendance evidence.",
       "sha256": "96a500d057001393344120024aeab807051f2812dbc21f1c2a7089922bb2ca2f",
       "width": 1000,
       "height": 667,
-      "reviewed": "2026-12-19",
-      "method": "Unaltered source excerpt except web format and size; no generated likeness",
-      "author_release_approval": "Chloe explicitly requests autonomous Jetta story and site, Medium, web-only Substack publication, no emails or notifications."
+      "source": "Jetta Blaine. Portrait published on her website; photographer and capture date unverified.",
+      "source_url": "https://www.jettablaine.com/",
+      "reviewed": true,
+      "rights": "Unchanged contextual artist identification inside this existing profile and its matching linked website collection/OG preview only. Original source credit retained; no independent social advertisement, license expansion or generator input."
     },
     "/journal/sarah-knapik-close-the-journal/assets/sarah-portrait.jpg": {
       "kind": "quoted_source",
@@ -9845,6 +9844,16 @@
       "alt": "Knapik described mirrored snakes, a church named Altar of the Heart, and Julie Stevens’ retreat center.",
       "reviewed": true,
       "rights": "Original typographic editorial reading of the attributed January 2025 account."
+    },
+    "/journal/jetta-blaine-past-the-candles/assets/jetta-learning-to-teaching.png": {
+      "kind": "diagram",
+      "sha256": "ca5c3d3c76ec1be774eb4e860e8a05e7dbb4cef119c3040bd7c79e4777b0040b",
+      "width": 1080,
+      "height": 1350,
+      "source": "Diagram: Chloe Starr editorial studio. Sources: Blaine’s biography, workshop announcement and conference listing.",
+      "alt": "Blaine lists yoga, massage, coaching and somatics training. A 2025 workshop announcement and 2026 panel listing follow.",
+      "reviewed": true,
+      "rights": "Original typographic reading of self-reported training and public event announcements; no independent credential verification or observed attendance."
     }
   }
 }
