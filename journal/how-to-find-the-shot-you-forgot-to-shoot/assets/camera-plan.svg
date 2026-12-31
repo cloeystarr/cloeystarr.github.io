@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="940" viewBox="0 0 1360 940">
+<title>Two Weeks Later — New Year’s Eve • staging rehearsal</title>
+<defs>
+<marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#edbeb2"/></marker>
+<g id="C"><circle r="34" fill="#a63847" stroke="#ffb2a5"/><text y="7" text-anchor="middle">CL</text></g>
+<g id="K"><circle r="34" fill="#202838" stroke="#ced9ec"/><text y="7" text-anchor="middle">CH</text></g>
+<g id="cam"><path d="M-15 8H15V-8H-15ZM-9 -10L-16 -22H16L9 -10Z" fill="#efca93"/></g>
+<style>
+text{font-family:Arial,sans-serif;font-size:19px;fill:#f3e7dc}.title{font-family:Georgia,serif;font-size:54px}.tag{font-size:15px;letter-spacing:3px;fill:#e9b57c}.heading{font-family:Georgia,serif;font-size:29px}.dir{fill:none;stroke:#edbeb2;stroke-width:2.5;marker-end:url(#a)}.line{stroke:#51494b;stroke-width:1}.fov{fill:#efca93;opacity:.11}.ghost{stroke:#837273;stroke-dasharray:6 6;fill:none}</style>
+</defs>
+<rect width="1360" height="940" fill="#12151c"/>
+<text x="56" y="60" class="tag">NEW YEAR’S EVE   /   CAMERA PLAN     •     65</text>
+<text x="54" y="128" class="title">Two Weeks Later</text>
+<use href="#C" x="848" y="87"/><text x="897" y="94">Cloey</text><use href="#K" x="1044" y="87"/><text x="1092" y="94">Chris</text><use href="#cam" x="1215" y="94"/><text x="1246" y="94">Lens</text>
+<path class="line" d="M55 162H1305 M55 535H1305 M55 861H1305 M449 188V507M907 188V507"/>
+<g transform="translate(60,211)"><text class="tag">01    /    THEATER   •   OVERHEAD</text><text y="43" class="heading">She stops the signal</text>
+<path class="fov" d="M165 201L22 61H325Z"/><use href="#cam" x="165" y="217"/>
+<use href="#K" x="83" y="104"/><use href="#C" x="253" y="104"/>
+<path class="dir" d="M220 86Q176 58 130 86 M109 130Q149 167 171 138M226 129L177 138"/>
+<path stroke="#e7c894" stroke-width="4" d="M35 240H298"/><text x="0" y="280">From the screen, her glove enters leftward.</text></g>
+<g transform="translate(474,211)"><text class="tag">02    /    FLIGHT   •   OVERHEAD</text><text y="43" class="heading">Carry the turn through</text>
+<use href="#C" x="188" y="142"/><use href="#K" x="71" y="142"/><circle class="ghost" cx="312" cy="142" r="34"/>
+<path class="dir" d="M77 104C135 49 253 49 303 104"/><path class="dir" d="M139 131L109 137 M233 149L269 149"/>
+<use href="#cam" x="188" y="232"/><text y="280">He crosses behind her and exits right.</text></g>
+<g transform="translate(934,211)"><text class="tag">03    /    MOONLIGHT   •   REVERSE</text><text y="43" class="heading">Let the eyes answer</text>
+<path class="fov" d="M84 224L211 70L334 149Z M278 224L24 149L151 70Z"/>
+<use href="#K" x="86" y="116"/><use href="#C" x="276" y="116"/>
+<path class="dir" d="M127 108L234 108 M235 125L127 125"/>
+<use href="#cam" transform="translate(84,219) rotate(60)"/><use href="#cam" transform="translate(278,219) rotate(-60)"/>
+<text y="280">Use the roll to cross the axis first.</text></g>
+<text class="tag" x="60" y="581">04    /    ELEVATION AND CONTACT    •    THREE CHANGES TO VERIFY</text>
+<path class="ghost" d="M62 776H1302"/>
+<g transform="translate(63,634)"><text class="heading">Waist support</text>
+<path class="dir" d="M18 128L18 50 M245 128L245 50"/><use href="#K" x="82" y="69"/><use href="#C" x="180" y="69"/>
+<path stroke="#d7e4f6" fill="none" stroke-width="8" d="M82 111L117 131H186"/><text y="182">Hold height through the crossing.</text></g>
+<g transform="translate(475,634)"><text class="heading">Hand to cheek</text><use href="#K" x="82" y="69"/><use href="#C" x="189" y="69"/>
+<path stroke="#be4b58" fill="none" stroke-width="8" d="M191 114Q138 147 108 89"/><text y="182">Finish the reach before the reverse.</text></g>
+<g transform="translate(933,634)"><text class="heading">Contact and release</text><use href="#K" x="101" y="69"/><use href="#C" x="170" y="69"/>
+<path class="dir" d="M59 69H10 M212 69H266"/><text y="182">Show separation before departure.</text></g>
+<text x="57" y="905" class="tag">SAN FRANCISCO     /     CAMERA PLAN     •     OMPOM</text></svg>

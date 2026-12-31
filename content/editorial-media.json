@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "policy": "Every standalone editorial photograph, including supporting images and photographic video previews, requires an executed AI treatment and visual review. Existing AI art and exact quoted source/interface/diagram records retain their source integrity. Unknown or changed assets require review.",
   "routes": [
+    "how-to-find-the-shot-you-forgot-to-shoot",
     "the-iron-price",
     "anthony-altamore-sent-the-pictures",
     "who-gets-a-copy",
@@ -9581,6 +9582,162 @@
       "alt": "JonyRose described moving from a portrait studio’s reception desk into production and customer relations, with three years of hands-on training. She listed freelance photography, retouching, graphic design and modeling from 2007 and her own studio in 2009, when she won Austin Fashion Week’s People’s Choice photography award. Role dates can overlap.",
       "reviewed": true,
       "rights": "Original explanatory diagram of credited historical facts. No photography, tracing, footage, audio, personal correspondence or private likeness data used. DM Sans SIL OFL included."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/the-blindfold.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1fb043afa3d041b461d82a2d5823e13ca3480c40e910769d10c07799f5aff0ab",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/the-wrist.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "172c97e4fa34fe45d484cd8730486d8f0b1571d101ba763df33861bad02e9688",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/the-turn.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "fbd8776e9649e1fc9c6c6f3495a2e4c92c4b8791180caeb330f7d1cd1457507c",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/the-moon.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "977badbd0691a8eb9c6ae46d27fbdf4d40838899a1c407bb1484e76ff79e77a2",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/theater.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 724,
+      "height": 2172,
+      "sha256": "f5408c5d364fa96f16d9a79a07cc06b34105d9779cdd02b953dae53c627936ac",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/the-signal.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1774,
+      "height": 887,
+      "sha256": "cf274cf6370903d36c268fdcba3766f115efbcccb149f32ae1181e8f7bd1b68e",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/oxblood.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "65208bf5b729fd695fed340eec6b5349b2b699764c1c6d0e3c4ad121afe5cc2d",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/white-stole.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "81cb81ff86f0e558c52086ea93d077e7da01aaf716077b521bd4f06742d51079",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/profile.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "3f1b525b1f2cba128aed7aa8c6bbec4e18c11ba14ab2004b4f683a90d8f539a0",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/lowered.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "6009a90adb3c9bc3ce8de7a4fee8ad6da64bf1599cfe8f06580b5ec245092b70",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/moonlight.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "18b2836ad200025cce195c398259efe33bc482c36c6c7e7f84c51aac9727df13",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/chris.png": {
+      "kind": "ai_art",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "6cd04bf16f8bc810fdf2e5747a08340e14944534c10ffd137196002057c33218",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "Two Weeks Later. Original AI production art by Chloe Starr and OMPOM.",
+      "scope": "Journal essay and Portals preview."
+    },
+    "/journal/how-to-find-the-shot-you-forgot-to-shoot/assets/camera-plan.svg": {
+      "kind": "diagram",
+      "source": "https://chloestarr.me/journal/how-to-find-the-shot-you-forgot-to-shoot/",
+      "width": 1360,
+      "height": 940,
+      "sha256": "adbe761e4bba47cf46def3f62a61c79938f48716b3327611eec849a939609849",
+      "reviewed": true,
+      "review_date": "2026-12-31",
+      "author_release_approval": "2026-12-31",
+      "method": "OMPOM camera plan",
+      "scope": "Journal essay and Portals preview."
     }
   }
 }
