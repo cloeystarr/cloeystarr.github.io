@@ -1,8 +1,23 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/cathy-sunu-and-the-300-pound-fashion-shoot/",
-  "title": "A headpiece for a McLaren",
+  "title": "Cathy Sunu’s most unlikely fashion model is a McLaren",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-fold.png",
+    "sha256": "4a4ca193589e1b0c31f1bb29452abed0a019bbc6ab3c02000cc4b6b28684b77c",
+    "credit": "Original paper-and-light explanatory diagram by Chloe Starr editorial studio. An illustration of contrast, not a reconstruction of Cathy Sunu’s McLaren set.",
+    "alt": "A flat white sheet becomes a ridge with one face toward the window and one turned away. Repeated ridges produce alternating light and shadow. This paper exercise illustrates contrast, not the construction of the McLaren wing.",
+    "crop": "Full frame, original proportions",
+    "rights": "Original studio explanatory graphic; no third-party photograph as external cover."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/cathy-sunu-and-the-300-pound-fashion-shoot/assets/cathy-portrait.png",
+    "sha256": "25f6f3cb027b6a62f49571848209a3dd383622dde59319aff963d05b14733fee",
+    "credit": "Cathy Sunu. From her official biography.",
+    "alt": "Portrait of Cathy Sunu from her official biography",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
   "assets": [
     {
       "id": "cathy-sunu-and-the-300-pound-fashion-shoot-cathy-flowers",

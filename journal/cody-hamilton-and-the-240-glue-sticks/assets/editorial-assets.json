@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/",
+  "title": "Cody Hamilton went from spelling out “French Press” to building a brewer",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/assets/cody-two-influences.png",
+    "sha256": "87590599d86963b4d840a268760a4c60df3a617855da9070880e1f031a4f273f",
+    "credit": "Original diagram by Chloe Starr editorial studio. cody-hamilton.com/about · undated biography. Howard Bryman · Daily Coffee News · May 13, 2026. Two accounts; no inferred causal link.",
+    "alt": "Cody’s photographer biography names surrealist painting as an influence without identifying a particular painter. His May 2026 interview names the Trinity One’s weighted-plunger mechanics as an influence on Pipp. These are two separately documented influences, not a claim that one caused the other.",
+    "crop": "Full frame, original proportions",
+    "rights": "Original studio explanatory graphic; no third-party photograph as external cover."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/assets/cody-2026.jpg",
+    "sha256": "ba71b026c02a4e544c40080d7c877a1c639a17cf7e8ad05269602978293808ac",
+    "credit": "Cody Hamilton, at right, at World of Coffee San Diego, April 2026. Published by Daily Coffee News; portrait photographer not named in its caption. Source · View full size",
+    "alt": "Cody Hamilton, at right, at World of Coffee San Diego, April 2026. Published by Daily Coffee News; portrait photographer not named in its caption.",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
+  "assets": [
+    {
+      "id": "cody-hamilton-and-the-240-glue-sticks-cody-two-influences",
+      "url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/assets/cody-two-influences.png",
+      "sha256": "87590599d86963b4d840a268760a4c60df3a617855da9070880e1f031a4f273f",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Cody’s photographer biography names surrealist painting as an influence without identifying a particular painter. His May 2026 interview names the Trinity One’s weighted-plunger mechanics as an influence on Pipp. These are two separately documented influences, not a claim that one caused the other.",
+      "credit": "Original diagram by Chloe Starr editorial studio. cody-hamilton.com/about · undated biography. Howard Bryman · Daily Coffee News · May 13, 2026. Two accounts; no inferred causal link.",
+      "alt": "Cody’s photographer biography names surrealist painting as an influence without identifying a particular painter. His May 2026 interview names the Trinity One’s weighted-plunger mechanics as an influence on Pipp. These are two separately documented influences, not a claim that one caused the other.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/"
+    },
+    {
+      "id": "cody-hamilton-and-the-240-glue-sticks-cody-picture-machine",
+      "url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/assets/cody-picture-machine.png",
+      "sha256": "a4b4cfe4783b88650b51cc8cd054fcc8e7ed00e66e0f3b6dc754e4d3c7862cb3",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "In the French Press photograph, coffee beans spell the name of a brewing method. In April 2026, Pipp prototypes demonstrated a way to brew coffee repeatedly. The comparison is editorial, not Cody’s stated theory of his career.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Cody Hamilton · Brew Methods portfolio. Howard Bryman · Daily Coffee News · May 2026. Critical comparison; no product endorsement.",
+      "alt": "In the French Press photograph, coffee beans spell the name of a brewing method. In April 2026, Pipp prototypes demonstrated a way to brew coffee repeatedly. The comparison is editorial, not Cody’s stated theory of his career.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/cody-hamilton-and-the-240-glue-sticks/"
+    }
+  ]
+}

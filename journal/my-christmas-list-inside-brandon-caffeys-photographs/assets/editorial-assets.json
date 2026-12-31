@@ -1,8 +1,23 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/",
-  "title": "The other half of Brandon Caffey’s portfolio",
+  "title": "Brandon Caffey’s parallel lives in fashion and tech",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-years.png",
+    "sha256": "f29fcaf3c1d5b1165ba5eb3fe5da2b3043d05ee529f282689e16472f486ba0b3",
+    "credit": "Original diagram by Chloe Starr editorial studio. Dated collaboration records and UC Berkeley Extension interview, June 30, 2025. Distinct events, not continuous employment.",
+    "alt": "Waypoint Homes and Salesforce in 2009 precede a 2014 reshoot proposal and 2016 portfolio publication. Photography correspondence and technical studies both appear in 2020; an Autodesk role starts in 2021. Discrete dated records do not show continuous employment.",
+    "crop": "Full frame, original proportions",
+    "rights": "Original studio explanatory graphic; no third-party photograph as external cover."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/my-christmas-list-inside-brandon-caffeys-photographs/assets/brandon-portrait.jpg",
+    "sha256": "e1a0549cd58b9590dcfaaf41ac3b49721bd240cae34cc037692cbee6e80907b0",
+    "credit": "Brandon Caffey. Portrait published by Berkeley Extension; photographer uncredited. · Lori Gray / Berkeley Extension / June 30, 2025",
+    "alt": "Brandon Caffey. Portrait published by Berkeley Extension; photographer uncredited.",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
   "assets": [
     {
       "id": "my-christmas-list-inside-brandon-caffeys-photographs-brandon-key",
