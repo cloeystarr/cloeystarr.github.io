@@ -1,8 +1,24 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/",
-  "title": "Jennifer gave the devil a roommate",
+  "title": "Jennifer Rehnay’s devil has a first-child problem",
   "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-portrait.jpg",
+    "sha256": "8c8e46d2879637c53c461d86224be3e8f1126f2e56c6ae017d1032969461f919",
+    "credit": "Jennifer Rehnay. Portrait from Chloe’s archive; photographer unconfirmed.",
+    "alt": "Jennifer Rehnay smiling in a pink dress",
+    "crop": "Full frame, original proportions",
+    "reason": "The actual author of the novels being discussed. Preserve native resolution and full-frame identity rather than a generic fantasy image.",
+    "rights": "Existing approved studio art or bounded credited same-article linked website preview only. No standalone third-party promotion or license expansion."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/assets/jennifer-portrait.jpg",
+    "sha256": "8c8e46d2879637c53c461d86224be3e8f1126f2e56c6ae017d1032969461f919",
+    "credit": "Jennifer Rehnay, author of The Last Seraph and The First Guardian.",
+    "alt": "Jennifer Rehnay smiling in a pink dress",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
   "assets": [
     {
       "id": "jennifer-listening-cues",
@@ -42,6 +58,5 @@
       "article_url": "https://chloestarr.me/journal/jennifer-gave-the-devil-a-roommate/",
       "release_scope": "Existing77repair website and matching native article only; separate social sends unapproved."
     }
-  ],
-  "source_scope": "Original interview/preview remains publisher-hosted. No media download, new film, music, reference input or likeness. Existing cover concepts/portraits stay only in article discussion; not standalone assets."
+  ]
 }

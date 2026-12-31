@@ -9529,6 +9529,17 @@
       "rights": "Bounded in-article identification and criticism, not owner license. No standalone promotion, external cover or generator input.",
       "method": "Exact published pixels, contextual use assessment in private source. No retouch or new likeness.",
       "alt": "Angela Zumwalt in a silicone mermaid tail, reclining on a yellow Lions Club tube with one hand in the water. Photograph by Larry Castillo."
+    },
+    "/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-stage.png": {
+      "kind": "diagram",
+      "source": "Original diagram by Chloe Starr editorial studio. Steven Branstetter · Past Meets Present. Public set-designer call · checked Dec 30, 2026. Proposed actions, not a performed set plan.",
+      "treatment": "steven-branstetter-had-notes-on-my-clothes-steven-stage-artist-first",
+      "sha256": "0c06bdfd22da93bc7ef9bedbb59fbaeb63fc5a1dafa1efe493ba29b3fb95bd7d",
+      "width": 1080,
+      "height": 1350,
+      "reviewed": true,
+      "alt": "Steven Branstetter’s proposed Past Meets Present staging freezes a lunch-counter scene into a living diorama and packs a classroom into boxes in real time. Two different uses of the audience’s attention. This is an explanatory comparison, not the actual set design.",
+      "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
     }
   }
 }

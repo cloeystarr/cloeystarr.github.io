@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/steven-branstetter-had-notes-on-my-clothes/",
+  "title": "Steven Branstetter’s play won’t let the scenery sit still",
+  "updated": "2026-12-30",
+  "cover": {
+    "url": "https://chloestarr.me/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-portrait.webp",
+    "sha256": "d3f5468abe988f38a6b2575e83f309e07cc543c297eb95f8e77a5afe4e202916",
+    "credit": "Steven Branstetter. Portrait from his official studio website; separate photographer uncredited.",
+    "alt": "Steven Branstetter",
+    "crop": "Full frame, original proportions",
+    "reason": "Recognizable actual artist, directly identified with the play and portrait-practice story. Full frame, no staged production image implied.",
+    "rights": "Existing approved studio art or bounded credited same-article linked website preview only. No standalone third-party promotion or license expansion."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-portrait.webp",
+    "sha256": "d3f5468abe988f38a6b2575e83f309e07cc543c297eb95f8e77a5afe4e202916",
+    "credit": "Steven Branstetter. Steven B Studios ↗.",
+    "alt": "Steven Branstetter",
+    "rights": "Existing same-article portrait only, no standalone promotion."
+  },
+  "assets": [
+    {
+      "id": "steven-branstetter-had-notes-on-my-clothes-steven-stage",
+      "url": "https://chloestarr.me/journal/steven-branstetter-had-notes-on-my-clothes/assets/steven-stage.png",
+      "sha256": "0c06bdfd22da93bc7ef9bedbb59fbaeb63fc5a1dafa1efe493ba29b3fb95bd7d",
+      "width": 1080,
+      "height": 1350,
+      "role": "original-evidence-graphic",
+      "angle": "Steven Branstetter’s proposed Past Meets Present staging freezes a lunch-counter scene into a living diorama and packs a classroom into boxes in real time. Two different uses of the audience’s attention. This is an explanatory comparison, not the actual set design.",
+      "credit": "Original diagram by Chloe Starr editorial studio. Steven Branstetter · Past Meets Present. Public set-designer call · checked Dec 30, 2026. Proposed actions, not a performed set plan.",
+      "alt": "Steven Branstetter’s proposed Past Meets Present staging freezes a lunch-counter scene into a living diorama and packs a classroom into boxes in real time. Two different uses of the audience’s attention. This is an explanatory comparison, not the actual set design.",
+      "rights": "Original typography and explanatory shapes. No photographs, music, private correspondence, anatomy or film frames reproduced. Existing article-only source rights are unchanged.",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame"
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/steven-branstetter-had-notes-on-my-clothes/"
+    }
+  ]
+}
