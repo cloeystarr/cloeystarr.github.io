@@ -2880,19 +2880,27 @@
       "kind": "quoted_source",
       "sha256": "c19eedd84b209d9e0993d9792a7b4b692d8db5aca107e1c04650d665c353ea82",
       "source": "Katy Shayne / Shayne Stroud, recovered two-image skate spread",
-      "reviewed": "2026-12-14",
-      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "reviewed": false,
+      "method": "Retired from current public use under the author’s standing privacy direction. Exact original preserved privately; no public reuse or generation-input approval.",
       "width": 838,
-      "height": 550
+      "height": 550,
+      "release_eligibility": "excluded",
+      "reuse_allowed": false,
+      "retired_from_current_website": "2026-12-31",
+      "reason": "Standing author direction keeps racy photographic originals out of public articles and promotional reuse."
     },
     "/journal/katy-shayne-kept-the-strange-part/assets/bicycle.jpg": {
       "kind": "quoted_source",
       "sha256": "00baefe4b0b3502b3761a1ed8d49db2334ac7e529d35f0cf4799fe8e1db78d01",
       "source": "Katy Shayne, original bicycle mixed-media work",
-      "reviewed": "2026-12-14",
-      "method": "Specific intact artist work discussed in the approved spotlight; preserve original source art, composition and creators. Explicit approval of exact illustrated package and visual podcast December 14. No AI redraw of quoted artist work.",
+      "reviewed": false,
+      "method": "Retired from current public use under the author’s standing privacy direction. Exact original preserved privately; no public reuse or generation-input approval.",
       "width": 687,
-      "height": 859
+      "height": 859,
+      "release_eligibility": "excluded",
+      "reuse_allowed": false,
+      "retired_from_current_website": "2026-12-31",
+      "reason": "Standing author direction keeps racy photographic originals out of public articles and promotional reuse."
     },
     "/journal/katy-shayne-kept-the-strange-part/assets/feature.jpg": {
       "kind": "quoted_source",
@@ -9738,6 +9746,36 @@
       "author_release_approval": "2026-12-31",
       "method": "OMPOM camera plan",
       "scope": "Journal essay and Portals preview."
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/katy-project-credits.png": {
+      "kind": "diagram",
+      "sha256": "4cea8a274aa16f64b6ffb171d243278b8ee3636f188e58fb7d6d9c2c2ac488e7",
+      "width": 1080,
+      "height": 1350,
+      "source": "Original comparison by Chloe Starr editorial studio, based on H. Lorenzo’s credited productions.",
+      "alt": "Katy Shayne’s H. Lorenzo credits differ by project: Chet Lo, 2022 archive, photography, direction and styling; Stephen Jones, date unstated, photography and production, with sculptor Lucia Farrow and interviewer Kai Todt; Sánchez-Kane, June 18, 2025, production, with photography by Jester Bulnes and interview by Kai Todt. Chet Lo model Brooks Ginnan and makeup @blakeuppp are separately credited.",
+      "reviewed": true,
+      "rights": "Original factual credit comparison. No photographs, music, tracing, archive frames or private source material. DM Sans SIL OFL included."
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/katy-changed-attention.png": {
+      "kind": "diagram",
+      "sha256": "9d2030f8a75a49bd25f172e4adf9afba907c226b97218e0f576e652c46753622",
+      "width": 1080,
+      "height": 1350,
+      "source": "Original comparison by Chloe Starr editorial studio, based on Katy Shayne’s 2014 CHAPTER89 and 2022 DRECK interviews.",
+      "alt": "In 2014 Katy Shayne described paid work funding tools and personal experiments. In 2022 she described daily fashion work changing her eye for people, clothes and discarded objects. The comparison follows her two dated descriptions.",
+      "reviewed": true,
+      "rights": "Original explanatory comparison of credited public interviews. No photos, tracing, private source data, music or footage. DM Sans SIL OFL included."
+    },
+    "/journal/katy-shayne-kept-the-strange-part/assets/katy-shayne-elle-portrait.png": {
+      "kind": "quoted_source",
+      "sha256": "b5b85a3bc56c43e4a181721f9830c2089d69819782f6f3919e15333ed6a8ff96",
+      "width": 480,
+      "height": 482,
+      "source": "Katy Shayne. ELLE, January 29, 2016, courtesy of Instagram. Individual photographer uncredited.",
+      "source_url": "https://www.elle.com/fashion/accessories/news/g27645/clergerie-girls/",
+      "reviewed": true,
+      "rights": "Unchanged contextual artist identification inside this existing profile and its matching linked website collection/OG preview only. Original source credit retained; no independent social advertisement, license expansion or generator input."
     }
   }
 }

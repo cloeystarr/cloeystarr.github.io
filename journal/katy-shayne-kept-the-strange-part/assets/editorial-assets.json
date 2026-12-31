@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/",
+  "title": "What photographing clothes taught Katy Shayne to see",
+  "updated": "2026-12-31",
+  "cover": {
+    "url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/assets/katy-shayne-elle-portrait.png",
+    "sha256": "b5b85a3bc56c43e4a181721f9830c2089d69819782f6f3919e15333ed6a8ff96",
+    "width": 480,
+    "height": 482,
+    "alt": "Katy Shayne in a gold outfit, lying among colorful cut-paper stars and shoe images.",
+    "credit": "Katy Shayne. ELLE, January 29, 2016, courtesy of Instagram; individual photographer uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "The actual artist explicitly identified by ELLE in 2016, with original collage/pose fully retained. Preserve native-size limit; do not crop her head.",
+    "rights": "Contextual artist identification from her named ELLE profile within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/assets/katy-shayne-elle-portrait.png",
+    "sha256": "b5b85a3bc56c43e4a181721f9830c2089d69819782f6f3919e15333ed6a8ff96",
+    "width": 480,
+    "height": 482,
+    "alt": "Katy Shayne in a gold outfit, lying among colorful cut-paper stars and shoe images.",
+    "credit": "Katy Shayne. ELLE, January 29, 2016, courtesy of Instagram; individual photographer uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "The actual artist explicitly identified by ELLE in 2016, with original collage/pose fully retained. Preserve native-size limit; do not crop her head.",
+    "rights": "Contextual artist identification from her named ELLE profile within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "assets": [
+    {
+      "id": "katy-project-credits",
+      "url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/assets/katy-project-credits.png",
+      "sha256": "4cea8a274aa16f64b6ffb171d243278b8ee3636f188e58fb7d6d9c2c2ac488e7",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Katy Shayne’s H. Lorenzo credits differ by project: Chet Lo, 2022 archive, photography, direction and styling; Stephen Jones, date unstated, photography and production, with sculptor Lucia Farrow and interviewer Kai Todt; Sánchez-Kane, June 18, 2025, production, with photography by Jester Bulnes and interview by Kai Todt. Chet Lo model Brooks Ginnan and makeup @blakeuppp are separately credited.",
+      "role": "original-evidence-graphic",
+      "credit": "Original comparison by Chloe Starr editorial studio, based on H. Lorenzo’s credited productions.",
+      "source_urls": [
+        "https://www.hlorenzo.com/pages/features-archive-2022",
+        "https://www.hlorenzo.com/pages/stephenjones_infocus",
+        "https://www.hlorenzo.com/pages/infocus_sanchezkane"
+      ],
+      "rights": "Original factual credit comparison. No photographs, music, tracing, archive frames or private source material. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/",
+      "release_scope": "Existing article repair only; no separate social send approved."
+    },
+    {
+      "id": "katy-changed-attention",
+      "url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/assets/katy-changed-attention.png",
+      "sha256": "9d2030f8a75a49bd25f172e4adf9afba907c226b97218e0f576e652c46753622",
+      "width": 1080,
+      "height": 1350,
+      "alt": "In 2014 Katy Shayne described paid work funding tools and personal experiments. In 2022 she described daily fashion work changing her eye for people, clothes and discarded objects. The comparison follows her two dated descriptions.",
+      "role": "original-evidence-graphic",
+      "credit": "Original comparison by Chloe Starr editorial studio, based on Katy Shayne’s 2014 CHAPTER89 and 2022 DRECK interviews.",
+      "source_urls": [
+        "https://chapter89magazine.com/2014/09/30/katy-shayne/",
+        "https://shark-blue-ndbx.squarespace.com/dreck-magazine/2022/03/25/katy-shayne-creates-imagery-that-will-break-through-your-comfort-zones"
+      ],
+      "rights": "Original explanatory comparison of credited public interviews. No photos, tracing, private source data, music or footage. DM Sans SIL OFL included.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/",
+      "release_scope": "Existing article repair only; no separate social send approved."
+    },
+    {
+      "id": "katy-character-sheet-v2",
+      "url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/assets/katy-character-sheet-v2.png",
+      "sha256": "ad030e50ba1b8635d1b482870690eecf11c1d6cf904b6dcf875e696c34b7fa29",
+      "role": "existing-approved-character-study",
+      "credit": "Character study based on photography by Katy Shayne. Model and character direction: Chloe Starr.",
+      "alt": "Existing character reference from Chloe and Katy Shayne’s collaboration; source angles and inferred views described in the article.",
+      "platforms": [
+        "website"
+      ],
+      "editorial_status": "previously-published",
+      "article_url": "https://chloestarr.me/journal/katy-shayne-kept-the-strange-part/",
+      "rights": "Existing article selection retained unchanged. Reconstructed views, not recovered originals; no new motion-input or separate promotional approval."
+    }
+  ],
+  "source_scope": "Six existing images retained unchanged for this profile, including the covered character study. One unchanged ELLE artist portrait for contextual identification and the linked website preview only. Two original comparisons based on public interviews and project credits, with an open font license. No new character or photo generation, music or video retrieval, reference inputs, independent promotion or license expansion."
+}
