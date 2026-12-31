@@ -9540,6 +9540,17 @@
       "reviewed": true,
       "alt": "Steven Branstetter’s proposed Past Meets Present staging freezes a lunch-counter scene into a living diorama and packs a classroom into boxes in real time. Two different uses of the audience’s attention. This is an explanatory comparison, not the actual set design.",
       "method": "Original explanatory diagram. No photographs, footage, faces or music used. Source links and limits accompany the article."
+    },
+    "/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-striped-black-wig-actual-crop.png": {
+      "kind": "quoted_source",
+      "source": "Photography: Andrew Chan. Hair: Allen Ruiz. Makeup: Maris Malone Calderon. Exact non-AI crop of the portfolio photograph uploaded August 8, 2009. Capture date unverified.",
+      "sha256": "b6d7c3275851367ac3e448c00c499c48a7cbfa2ac63b37577ed148c0e0611b7d",
+      "width": 800,
+      "height": 620,
+      "reviewed": true,
+      "alt": "Chloe in the original black bob wig, white shutter glasses and striped top, arms raised against vertical stripes. Exact non-AI crop of the published photograph.",
+      "method": "Exact non-AI rectangular crop of decoded original pixels. PNG lossless, no resizing, retouching, synthesis, color changes or copied facial features. Embedded source metadata omitted.",
+      "rights": "Author requested this exact non-racy crop in her existing collaboration profile. Bounded in-article contextual reproduction only, no general license. Full original private. No external cover, standalone promotion, generator input, facial geometry, motion or new retouching."
     }
   }
 }

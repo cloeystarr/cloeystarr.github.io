@@ -2,7 +2,7 @@
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/",
   "title": "Andrew Chan, from paper dolls to YETI’s photo customizer",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "cover": {
     "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-gold-paper-doll.png",
     "sha256": "6f4bf9c3a150fa4d28ddf3f6b6c4674f6ea40399399d71232dbb534513498be2",
@@ -77,6 +77,32 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/"
+    },
+    {
+      "id": "andrew-actual-striped-black-wig-crop",
+      "url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/assets/andrew-striped-black-wig-actual-crop.png",
+      "sha256": "b6d7c3275851367ac3e448c00c499c48a7cbfa2ac63b37577ed148c0e0611b7d",
+      "width": 800,
+      "height": 620,
+      "role": "article-only-original-crop",
+      "angle": "The actual specifically requested striped look, attributed to Andrew and the original hair/makeup team.",
+      "credit": "The striped look. Photography: Andrew Chan. Hair: Allen Ruiz. Makeup: Maris Malone Calderon. Exact crop of the published photograph, without AI or any new retouching.",
+      "alt": "Chloe in the original black bob wig, white shutter glasses and striped top, arms raised against vertical stripes. Exact non-AI crop of the published photograph.",
+      "editorial_status": "final-exact-author-requested-crop",
+      "platforms": [
+        "website",
+        "Medium",
+        "Substack"
+      ],
+      "article_url": "https://chloestarr.me/journal/andrew-chan-has-given-the-dog-a-chair/",
+      "rights": "Author requested this exact non-racy crop in her existing collaboration profile. Bounded in-article contextual reproduction only, no general license. Full original private. No external cover, standalone promotion, generator input, facial geometry, motion or new retouching.",
+      "source_crop_box": [
+        0,
+        0,
+        800,
+        620
+      ],
+      "unchanged_decoded_source_pixels": true
     }
   ],
   "historical_variants": "Earlier title-bearing previews remain in the prior publication record; they are not current distribution exports."
