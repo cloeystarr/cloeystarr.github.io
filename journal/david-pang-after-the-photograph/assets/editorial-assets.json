@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "canonical_url": "https://chloestarr.me/journal/david-pang-after-the-photograph/",
+  "title": "David Pang publishes poetry one envelope at a time",
+  "updated": "2026-12-31",
+  "cover": {
+    "url": "https://chloestarr.me/journal/david-pang-after-the-photograph/assets/david-tearoots-team-portrait.png",
+    "sha256": "15f102e01872efcf7c4bceb1a47f64179138fddcedf71afb85566dc48eb3ac70",
+    "width": 1199,
+    "height": 731,
+    "alt": "David T. Pang speaking into a microphone beside a framed photograph at a gallery.",
+    "credit": "David T. Pang, executive director of Tea Roots. Source: Tea Roots team biography; photographer and capture date uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Actual artist identified by the source team entry and embedded David Pang name/role. Full original gallery frame and head preserved; replaces synthetic portrait.",
+    "rights": "Contextual artist identification from his named Tea Roots team biography within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/david-pang-after-the-photograph/assets/david-tearoots-team-portrait.png",
+    "sha256": "15f102e01872efcf7c4bceb1a47f64179138fddcedf71afb85566dc48eb3ac70",
+    "width": 1199,
+    "height": 731,
+    "alt": "David T. Pang speaking into a microphone beside a framed photograph at a gallery.",
+    "credit": "David T. Pang, executive director of Tea Roots. Source: Tea Roots team biography; photographer and capture date uncredited.",
+    "crop": "Full source frame; no head or face crop.",
+    "reason": "Actual artist identified by the source team entry and embedded David Pang name/role. Full original gallery frame and head preserved; replaces synthetic portrait.",
+    "rights": "Contextual artist identification from his named Tea Roots team biography within this corrected article and its bounded linked website collection/OG preview. Source credit retained; no standalone third-party advertisement, licensing or generator input approval."
+  },
+  "assets": [
+    {
+      "id": "david-publishing-roles",
+      "url": "https://chloestarr.me/journal/david-pang-after-the-photograph/assets/david-publishing-roles.png",
+      "sha256": "28ac20a819dec8831351ee1da71de9e204735e36a057fd82fd3594508aa1fb49",
+      "width": 1080,
+      "height": 1350,
+      "alt": "David Pang’s publishing network gives different collaborators different roles: Mariela de la Paz cover art and his feature writing in 1999; artists, his foreword and Eric Murphy’s curatorial statement in 2017; Miles Constable’s image and Shima Robinson’s poetry in 2025; David’s 2019 source photographs and Chloe Starr’s later independent poem and film.",
+      "role": "original-evidence-graphic",
+      "credit": "Original source-linked editorial comparison by Chloe Starr studio. Sources: Mariela de la Paz publications; La Raíz Mygration catalogue; Miles Constable’s 2025 portfolio; Chloe Starr film credits.",
+      "source_urls": [
+        "https://www.marieladelapaz.com/new-pagepublications-and-press",
+        "https://www.laraizmagazine.com/mygration.html",
+        "https://mconstable-artist.com/2025",
+        "https://chloestarr.me/journal/i-am-filled-with-light/"
+      ],
+      "rights": "Original factual typographic diagram. No borrowed artwork, private archive photograph or geometry. Existing article correction; separate promotional sends not approved.",
+      "platforms": [
+        "website",
+        "LinkedIn",
+        "X",
+        "Instagram"
+      ],
+      "formats": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "crop": "Full frame; do not crop typography."
+        }
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/david-pang-after-the-photograph/",
+      "release_scope": "Existing article repair only; no separate social send approved."
+    },
+    {
+      "id": "david-green-character-sheet-v3",
+      "url": "https://chloestarr.me/journal/david-pang-after-the-photograph/assets/david-green-character-sheet-v3.png",
+      "sha256": "52403005220e3be67246351d8ec11996f74e93b1df170c489abcd7d9206ab194",
+      "role": "existing-approved-character-study",
+      "credit": "Character study based on photography by David T. Pang. Model and character direction: Chloe Starr.",
+      "alt": "Existing character reference from Chloe and David T. Pang’s collaboration; source angles and inferred views described in the article.",
+      "platforms": [
+        "website"
+      ],
+      "editorial_status": "previously-published",
+      "article_url": "https://chloestarr.me/journal/david-pang-after-the-photograph/",
+      "rights": "Existing article selection retained unchanged. Reconstructed views, not recovered originals; no new motion-input or separate promotional approval."
+    }
+  ],
+  "source_scope": "Actual artist portrait from named TeaRoots team entry, contextual article and matching linked website preview only; unknown photographer/date stated. Existing covered garden photograph, wildfire card and accepted reconstructed sheet unchanged. Original factual role diagram separate from source artworks. No synthetic portrait, racy source, private correspondence, geometry, new generation or newAV work."
+}

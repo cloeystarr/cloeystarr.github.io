@@ -9776,6 +9776,26 @@
       "source_url": "https://www.elle.com/fashion/accessories/news/g27645/clergerie-girls/",
       "reviewed": true,
       "rights": "Unchanged contextual artist identification inside this existing profile and its matching linked website collection/OG preview only. Original source credit retained; no independent social advertisement, license expansion or generator input."
+    },
+    "/journal/david-pang-after-the-photograph/assets/david-publishing-roles.png": {
+      "kind": "diagram",
+      "sha256": "28ac20a819dec8831351ee1da71de9e204735e36a057fd82fd3594508aa1fb49",
+      "width": 1080,
+      "height": 1350,
+      "source": "Original source-linked editorial comparison by Chloe Starr studio. Sources: Mariela de la Paz publications; La Raíz Mygration catalogue; Miles Constable’s 2025 portfolio; Chloe Starr film credits.",
+      "alt": "David Pang’s publishing network gives different collaborators different roles: Mariela de la Paz cover art and his feature writing in 1999; artists, his foreword and Eric Murphy’s curatorial statement in 2017; Miles Constable’s image and Shima Robinson’s poetry in 2025; David’s 2019 source photographs and Chloe Starr’s later independent poem and film.",
+      "reviewed": true,
+      "rights": "Original factual typographic diagram. No borrowed artwork, private archive photograph or geometry. Existing article correction; separate promotional sends not approved."
+    },
+    "/journal/david-pang-after-the-photograph/assets/david-tearoots-team-portrait.png": {
+      "kind": "quoted_source",
+      "sha256": "15f102e01872efcf7c4bceb1a47f64179138fddcedf71afb85566dc48eb3ac70",
+      "width": 1199,
+      "height": 731,
+      "source": "David T. Pang, executive director of Tea Roots. Source: Tea Roots team biography; photographer and capture date uncredited.",
+      "source_url": "https://www.tearoots.org/about",
+      "reviewed": true,
+      "rights": "Unchanged contextual artist identification inside this existing profile and its matching linked website collection/OG preview only. Original source credit retained; no independent social advertisement, license expansion or generator input."
     }
   }
 }
