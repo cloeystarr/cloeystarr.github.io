@@ -9802,6 +9802,18 @@
       "alt": "Blaine lists yoga, massage, coaching and somatics training. A 2025 workshop announcement and 2026 panel listing follow.",
       "reviewed": true,
       "rights": "Original typographic reading of self-reported training and public event announcements; no independent credential verification or observed attendance."
+    },
+    "/journal/anthony-altamore-sent-the-pictures/assets/anthony-altamore-portrait.png": {
+      "kind": "quoted_source",
+      "source": "Anthony Altamore, from his own portfolio Info page, image archived May 26, 2015. Photographer unlisted.",
+      "source_url": "https://web.archive.org/web/20150202203208/http://anthonyaltamore.com/info/",
+      "sha256": "b9d4699d5308edc6af995e445889c59be4e6909232fdaa8cae7fa32556a2bb2e",
+      "width": 471,
+      "height": 600,
+      "reviewed": true,
+      "alt": "Anthony Altamore holding a camera in a black-and-white portrait.",
+      "rights": "Quoted contextual identification and criticism in existing Anthony Altamore artist profile. Exact portrait region only; source biography and contact details remain out. No standalone advertising, generator input, unrelated platform or motion use.",
+      "method": "Exact lossless crop of the portrait region in artist’s own illustrated biography. No retouch, AI, enlargement, facial change or bio/contact text included. Source was archived May 26, 2015; capture date unverified."
     }
   }
 }

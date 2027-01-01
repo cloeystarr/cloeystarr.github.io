@@ -1,8 +1,8 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/",
-  "title": "Our LA stylist, backstage at Red Rocks",
-  "updated": "2026-12-29",
+  "title": "What Anthony Altamore wanted from a fashion model",
+  "updated": "2027-01-01",
   "assets": [
     {
       "id": "resale-flow",
@@ -51,36 +51,29 @@
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
-    },
-    {
-      "id": "og",
-      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/anthony-og.png",
-      "sha256": "a60bc6407c10f8da83e94ff678bfe2c778c74a1833fa1072e62e356bf89969e3",
-      "width": 1200,
-      "height": 630,
-      "role": "share-preview",
-      "credit": "Article-specific OG layout using the exact credited article artwork",
-      "platforms": [
-        "link-preview"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/"
-    },
-    {
-      "id": "reader-card",
-      "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/reader-story-card.png",
-      "sha256": "7fffa06923c594371c9d50a8a0ae878a95972023d331c60d7d2967fd7588c70e",
-      "width": 1080,
-      "height": 1920,
-      "role": "article-reader-share-card",
-      "credit": "Emily Swenson preparing Sierra Ferrell at Red Rocks. Photography Glenn Ross, published by Sage Studio.",
-      "alt": "Our LA stylist, backstage at Red Rocks. Emily Swenson preparing Sierra Ferrell at Red Rocks. Photography Glenn Ross, published by Sage Studio.",
-      "platforms": [
-        "Instagram Story"
-      ],
-      "editorial_status": "final",
-      "article_url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/",
-      "rights_scope": "Credited contextual article sharing; no blanket license to third-party photography or new generator input."
     }
-  ]
+  ],
+  "cover": {
+    "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/anthony-altamore-portrait.png",
+    "sha256": "b9d4699d5308edc6af995e445889c59be4e6909232fdaa8cae7fa32556a2bb2e",
+    "width": 471,
+    "height": 600,
+    "alt": "Anthony Altamore holding a camera in a black-and-white portrait.",
+    "credit": "Anthony Altamore, from his own portfolio Info page, image archived May 26, 2015. Photographer unlisted.",
+    "crop": "Exact portrait region from source composite; no retouch or enlargement.",
+    "rights": "Quoted contextual identification and criticism in existing Anthony Altamore artist profile. Exact portrait region only; source biography and contact details remain out. No standalone advertising, generator input, unrelated platform or motion use.",
+    "reason": "The actual named photographer is the subject. Contextual portrait from his own biography replaces the collaborator-first cover. No source contact text reproduced."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/anthony-altamore-sent-the-pictures/assets/anthony-altamore-portrait.png",
+    "sha256": "b9d4699d5308edc6af995e445889c59be4e6909232fdaa8cae7fa32556a2bb2e",
+    "width": 471,
+    "height": 600,
+    "alt": "Anthony Altamore holding a camera in a black-and-white portrait.",
+    "credit": "Anthony Altamore, from his own portfolio Info page, image archived May 26, 2015. Photographer unlisted.",
+    "crop": "Exact portrait region from source composite; no retouch or enlargement.",
+    "rights": "Quoted contextual identification and criticism in existing Anthony Altamore artist profile. Exact portrait region only; source biography and contact details remain out. No standalone advertising, generator input, unrelated platform or motion use.",
+    "reason": "The actual named photographer is the subject. Contextual portrait from his own biography replaces the collaborator-first cover. No source contact text reproduced."
+  },
+  "source_preview_limit": "Portrait is contextual artist identification in this article and linked collection/native previews only. No standalone advertisement, source-input or extra release clearance."
 }
