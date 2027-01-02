@@ -1,0 +1,60 @@
+{
+  "canonical": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/",
+  "title": "At ten, Marco Joachim made a rough cut for a Bruce Lee movie",
+  "updated": "2027-01-01",
+  "cover": {
+    "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/marco-joachim-kennedy-center-portrait.jpg",
+    "sha256": "73e2a4223ab0bea383f11ec2f670765d551689efc8e3a38e65a96a78c50326ce",
+    "width": 530,
+    "height": 397,
+    "alt": "Marco Joachim in a dark cap, singing into a microphone and playing an acoustic guitar in front of a red curtain.",
+    "credit": "Marco Joachim performing at the Kennedy Center, from his own portfolio. Photographer and capture date unlisted.",
+    "crop": "Unchanged full frame, displayed at or below native size.",
+    "rights": "Bounded contextual artist identification and criticism in his existing profile and its linked collection/native previews. Artist site marks photographs copyright Marco Joachim. No contrary source restriction located on this source. Separate LMTV restriction remains untouched. No independent advertising, generator input, motion, audio or music use.",
+    "reason": "An identified performance portrait from the artist’s own portfolio introduces the person before film and album work."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/marco-joachim-kennedy-center-portrait.jpg",
+    "sha256": "73e2a4223ab0bea383f11ec2f670765d551689efc8e3a38e65a96a78c50326ce",
+    "width": 530,
+    "height": 397,
+    "alt": "Marco Joachim in a dark cap, singing into a microphone and playing an acoustic guitar in front of a red curtain.",
+    "credit": "Marco Joachim performing at the Kennedy Center, from his own portfolio. Photographer and capture date unlisted.",
+    "crop": "Unchanged full frame, displayed at or below native size.",
+    "rights": "Bounded contextual artist identification and criticism in his existing profile and its linked collection/native previews. Artist site marks photographs copyright Marco Joachim. No contrary source restriction located on this source. Separate LMTV restriction remains untouched. No independent advertising, generator input, motion, audio or music use.",
+    "reason": "An identified performance portrait from the artist’s own portfolio introduces the person before film and album work."
+  },
+  "assets": [
+    {
+      "id": "songville",
+      "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/songville.jpg",
+      "sha256": "181b94c20b4e1d251efc8bc3315c6de70f7b192f3a740c9401e2edbdde707a40",
+      "role": "Existing source work in the article; retain attached creator credits."
+    },
+    {
+      "id": "poster",
+      "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/green-hornet-poster.jpg",
+      "sha256": "64e9c9c5342fbbf1aa4e96b605132701750f9443c9034e692f503717e907a0e6",
+      "role": "Existing source work in the article; retain attached creator credits."
+    },
+    {
+      "id": "cover",
+      "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/hidden-symphonies.jpg",
+      "sha256": "01047d5ca7e42bbe7a005af58af866f277a0cf79332c87947212c399cb7bdd44",
+      "role": "Existing source work in the article; retain attached creator credits."
+    },
+    {
+      "id": "wanda",
+      "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/wanda-still.jpg",
+      "sha256": "bb841cc23d989e4d789636376dcf9de263240641fcc1e00f05468e911ea66e70",
+      "role": "Existing source work in the article; retain attached creator credits."
+    },
+    {
+      "id": "marcaso",
+      "url": "https://chloestarr.me/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/marcaso-page-4.jpg",
+      "sha256": "775a746aa2266bb917d2f63e2df0448ec7c988973ac3d96aa7ed5aae4ff7b0c1",
+      "role": "Existing source work in the article; retain attached creator credits."
+    }
+  ],
+  "source_preview_limit": "Artist portrait is contextual identification for this article and linked collection/native previews. Other images retain existing article-specific rights. No independent advertising or generator input."
+}

@@ -9814,6 +9814,18 @@
       "alt": "Anthony Altamore holding a camera in a black-and-white portrait.",
       "rights": "Quoted contextual identification and criticism in existing Anthony Altamore artist profile. Exact portrait region only; source biography and contact details remain out. No standalone advertising, generator input, unrelated platform or motion use.",
       "method": "Exact lossless crop of the portrait region in artist’s own illustrated biography. No retouch, AI, enlargement, facial change or bio/contact text included. Source was archived May 26, 2015; capture date unverified."
+    },
+    "/journal/marco-joachim-cut-bruce-lee-on-the-machine-that-cut-wanda/assets/marco-joachim-kennedy-center-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Marco Joachim performing at the Kennedy Center, from his own portfolio. Photographer and capture date unlisted.",
+      "source_url": "https://web.archive.org/web/20250712110201id_/http://marcojoachim.com/",
+      "sha256": "73e2a4223ab0bea383f11ec2f670765d551689efc8e3a38e65a96a78c50326ce",
+      "width": 530,
+      "height": 397,
+      "reviewed": true,
+      "alt": "Marco Joachim in a dark cap, singing into a microphone and playing an acoustic guitar in front of a red curtain.",
+      "rights": "Bounded contextual artist identification and criticism in his existing profile and its linked collection/native previews. Artist site marks photographs copyright Marco Joachim. No contrary source restriction located on this source. Separate LMTV restriction remains untouched. No independent advertising, generator input, motion, audio or music use.",
+      "method": "Unchanged full frame from the identified artist’s own public portfolio. No retouch, AI, crop or enlargement. Source capture date is unverified; saved page archived July 2025."
     }
   }
 }
