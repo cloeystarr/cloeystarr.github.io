@@ -1,8 +1,8 @@
 {
   "version": 1,
   "canonical_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/",
-  "title": "Make a horror scene from Tara Swan’s portraits",
-  "updated": "2026-12-29",
+  "title": "Whose dream is Tara Swan photographing?",
+  "updated": "2027-01-01",
   "assets": [
     {
       "id": "tara-discovery",
@@ -39,19 +39,72 @@
       "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
     },
     {
-      "id": "tara-sequence-og",
-      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-sequence-og.png",
-      "sha256": "dd6e6ad55d2afd3584737bc5f46e53740f44d2fe45d357e84aec31edb2554e1f",
-      "width": 1200,
-      "height": 630,
-      "role": "share-preview",
-      "credit": "Editorial cover by Chloe Starr studio using a complete previously published portrait by Tara Swan; model Chloe Starr. Image is displayed as artist work, not used as a generation or identity reference.",
-      "alt": "Make a horror scene from Tara Swan’s portraits. A fully framed woodland portrait of Chloe Starr beside an invitation to try both shot orders.",
+      "id": "tara-dream",
+      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-out-of-a-dream.jpg",
+      "sha256": "207209e91f2995315cbd4bef9075d1c72fd676ebdb4955041acb8a5a6827d2c5",
+      "width": 1080,
+      "height": 722,
+      "alt": "Out of a Dream. Photography Tara Swan; settings by Meow Wolf artists. Posted November 5, 2019. Models @kinzy_sgh and @burgers_works; makeup @burgers_works.",
+      "credit": "Out of a Dream. Photography Tara Swan; settings by Meow Wolf artists. Posted November 5, 2019. Models @kinzy_sgh and @burgers_works; makeup @burgers_works. Artist portfolio ↗",
+      "role": "existing-article-work",
       "platforms": [
-        "link-preview"
+        "website"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
+    },
+    {
+      "id": "tara-queen",
+      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-hail-the-queen.jpg",
+      "sha256": "ece0722a81f8edcf90520feb8a32a6b946f62514c183716b3e16749ef0cd7f6a",
+      "width": 800,
+      "height": 1194,
+      "alt": "Hail the Queen. Photography Tara Swan / Dream Capture Images; model Ismatu. Uploaded January 14, 2020. Headpiece designer and exact shoot date unlisted.",
+      "credit": "Hail the Queen. Photography Tara Swan / Dream Capture Images; model Ismatu. Uploaded January 14, 2020. Headpiece designer and exact shoot date unlisted. Artist portfolio ↗",
+      "role": "existing-article-work",
+      "platforms": [
+        "website"
+      ],
+      "editorial_status": "final",
+      "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
+    },
+    {
+      "id": "tara-study",
+      "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-character-sheet-v2.png",
+      "sha256": "87c7fb1c5f40855e16ec89be63984415a0f9da2c26fd5c52f8149c7833005f30",
+      "width": 2400,
+      "height": 2400,
+      "alt": "Chloe: front, left profile, right profile and rear head-and-shoulders reference",
+      "credit": "Chloe Starr, four-angle character study. Original photography: Tara Swan. Identity-reference photography: Taschka Turnquist.",
+      "role": "existing-article-work",
+      "platforms": [
+        "website"
       ],
       "editorial_status": "final",
       "article_url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/"
     }
-  ]
+  ],
+  "cover": {
+    "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-swan-lotus-elan-portrait.jpg",
+    "sha256": "00a435ace9f7db8da976e18a80e9084acbf16cd6efa477517d8780496ae0c955",
+    "width": 1181,
+    "height": 886,
+    "alt": "Tara Swan standing outdoors beside the gray Arabian horse Lotus Elan, holding his lead rope.",
+    "credit": "Tara Swan with Lotus Elan. Los Altos Hills Horsemen’s Association newsletter, January 8, 2021, page 5. Photographer unlisted.",
+    "crop": "Unchanged full frame, displayed at or below native size.",
+    "rights": "Quoted source portrait for contextual artist identification and criticism in existing profile and linked collection/native previews only. Camera credit unlisted. No standalone advertising, generator or motion use.",
+    "reason": "The identified artist and her horse introduce a practice that joins nature, film photography and constructed scenes. Full source frame retained."
+  },
+  "article_portrait": {
+    "url": "https://chloestarr.me/journal/tara-swan-and-the-red-bathtub/assets/tara-swan-lotus-elan-portrait.jpg",
+    "sha256": "00a435ace9f7db8da976e18a80e9084acbf16cd6efa477517d8780496ae0c955",
+    "width": 1181,
+    "height": 886,
+    "alt": "Tara Swan standing outdoors beside the gray Arabian horse Lotus Elan, holding his lead rope.",
+    "credit": "Tara Swan with Lotus Elan. Los Altos Hills Horsemen’s Association newsletter, January 8, 2021, page 5. Photographer unlisted.",
+    "crop": "Unchanged full frame, displayed at or below native size.",
+    "rights": "Quoted source portrait for contextual artist identification and criticism in existing profile and linked collection/native previews only. Camera credit unlisted. No standalone advertising, generator or motion use.",
+    "reason": "The identified artist and her horse introduce a practice that joins nature, film photography and constructed scenes. Full source frame retained."
+  },
+  "source_preview_limit": "Artist portrait is contextual identification for this article and linked collection/native previews. Other images retain existing article-specific rights. No independent advertising or generator input."
 }

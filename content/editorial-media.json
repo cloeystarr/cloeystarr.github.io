@@ -9826,6 +9826,18 @@
       "alt": "Marco Joachim in a dark cap, singing into a microphone and playing an acoustic guitar in front of a red curtain.",
       "rights": "Bounded contextual artist identification and criticism in his existing profile and its linked collection/native previews. Artist site marks photographs copyright Marco Joachim. No contrary source restriction located on this source. Separate LMTV restriction remains untouched. No independent advertising, generator input, motion, audio or music use.",
       "method": "Unchanged full frame from the identified artist’s own public portfolio. No retouch, AI, crop or enlargement. Source capture date is unverified; saved page archived July 2025."
+    },
+    "/journal/tara-swan-and-the-red-bathtub/assets/tara-swan-lotus-elan-portrait.jpg": {
+      "kind": "quoted_source",
+      "source": "Tara Swan with Lotus Elan. Los Altos Hills Horsemen’s Association newsletter, January 8, 2021, page 5. Photographer unlisted.",
+      "source_url": "https://lahha.org/wp-content/uploads/2021/04/lahha_2021_newsletter.pdf#page=5",
+      "sha256": "00a435ace9f7db8da976e18a80e9084acbf16cd6efa477517d8780496ae0c955",
+      "width": 1181,
+      "height": 886,
+      "reviewed": true,
+      "alt": "Tara Swan standing outdoors beside the gray Arabian horse Lotus Elan, holding his lead rope.",
+      "rights": "Quoted source portrait for contextual artist identification and criticism in existing profile and linked collection/native previews only. Camera credit unlisted. No standalone advertising, generator or motion use.",
+      "method": "Exact unchanged lower photograph from the named source caption in January2021newsletterp5. Identity corroborated by own co-modelcredit and primary named-horse owner/breeder record. No AI, crop, enlargement or face comparison."
     }
   }
 }
